@@ -149,11 +149,11 @@ ${days.map(row).join('')}
 };
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><title>Swim & Skate</title><style>
-@page { size: letter; margin: 0.4in; }
+@page { size: letter; margin: 0.5in; }
 * { box-sizing: border-box; }
 html, body { margin: 0; color: #000; }
 body { font-family: "Avenir Next Condensed", "Arial Narrow", sans-serif; font-weight: 500; }
-.page { width: 7.7in; height: 10.2in; overflow: hidden; display: flex; flex-direction: column; font-size: 10pt; line-height: 1.22; }
+.page { width: 7.5in; height: 9.9in; overflow: hidden; display: flex; flex-direction: column; font-size: 10pt; line-height: 1.22; }
 .page + .page { break-before: page; }
 
 header { display: flex; justify-content: space-between; align-items: flex-end; padding-bottom: .35em; border-bottom: 3px solid #000; }
