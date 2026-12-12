@@ -1,10 +1,10 @@
 #!/bin/bash
 # One command to refresh everything; safe to run from cron.
-#   fetch (unattended: stops on a bot check, never tries to get past it) -> parse -> auto-decide new
+#   fetch (unattended: stops if a page doesn't load normally) -> parse -> auto-decide new
 #   activity names -> apply City notices -> parse -> verify -> PDF -> web page -> commit + push.
 # Publishes nothing unless verify passes.
 # Usage: scripts/update.sh [--no-fetch] [--no-push] [--days 35]
-# Exit codes: 0 ok, 3 bot check (run `npm run fetch` yourself), anything else = failed check.
+# Exit codes: 0 ok, 3 page didn't load (run `npm run fetch` yourself), anything else = failed check.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"   # cron has a bare PATH

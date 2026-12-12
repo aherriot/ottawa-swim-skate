@@ -1,6 +1,5 @@
 # Daily: re-check the committed data and redeploy the web page to GitHub Pages.
-# This job does NOT fetch from ottawa.ca (its bot protection blocks unattended cloud runners, and we
-# don't try to get around it). New data comes from `npm run update` on your own machine, which pushes.
+# This job does NOT fetch from ottawa.ca. New data comes from `npm run update` on your own machine, which pushes.
 # If the saved schedules are getting old, this job opens an issue to remind you.
 name: Build and deploy site
 on:
@@ -43,7 +42,7 @@ jobs:
           TITLE="Schedules are getting old: run npm run update"
           OPEN=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number --jq '.[0].number')
           if [ "$AGE" -gt 5 ]; then
-            BODY="The saved City pages are from $SNAP ($AGE days ago). Run \`npm run update\` (or \`npm run fetch\` if there's a bot check) on your machine; it pushes and this closes on the next run."
+            BODY="The saved City pages are from $SNAP ($AGE days ago). Run \`npm run update\` on your machine; it pushes and this closes on the next run."
             if [ -z "$OPEN" ]; then gh issue create --title "$TITLE" --body "$BODY"; else gh issue comment "$OPEN" --body "Still $AGE days old ($SNAP)."; fi
           elif [ -n "$OPEN" ]; then gh issue close "$OPEN" --comment "Fresh data from $SNAP. Closing."; fi
       - uses: actions/upload-pages-artifact@v3

@@ -7,8 +7,8 @@ for Kanata, Stittsville, Carp, Bells Corners. One row per day; swims split into 
 
 `scripts/update.sh` does everything and only publishes if every check passes:
 
-1. `fetch --unattended` saves the City pages. If a bot check appears it **stops** (exit code 3) and never tries
-   to get past it; run `npm run fetch` yourself, complete the check in the window, then `npm run update -- --no-fetch`.
+1. `fetch --unattended` saves the City pages. If a page doesn't load normally it **stops** (exit code 3);
+   run `npm run fetch` yourself, sort it out in the window, then `npm run update -- --no-fetch`.
 2. `parse`, then **`autodecide`**: new activity names are decided at once using the rules in
    `config/activities.json` → `_rules` (no lane, aquafit, women-only, 50+/seniors, therapeutic, figure skating,
    hockey/ice sports, hot tub, lessons). Anything else is **shown**, marked `"auto": true`. To remove one, set `"show": false`.
@@ -28,14 +28,14 @@ The fetch opens a visible Chrome window, so run it while you're logged in to the
 
 `.github/workflows/pages.yml` runs on every push and daily at 5:15 am Ottawa time. It re-runs `verify` on
 the committed data, rebuilds `site/`, deploys it to Pages, and opens an issue if the saved schedules are more
-than 5 days old (closing it once fresh data is pushed). It does not fetch from ottawa.ca: the City's bot
-protection blocks unattended cloud runners, and this project doesn't try to get around it.
+than 5 days old (closing it once fresh data is pushed). It does not fetch from ottawa.ca; new data comes
+from `npm run update` on your own machine.
 
 ## Step by step (what update does)
 
 1. `npm run fetch` — opens a visible Chrome window and saves each facility page to `snapshots/<today>/`
-   (HTML, text, screenshot, `_manifest.json` with time saved + sha256). If a bot check appears, complete it
-   in the window and press Enter in the terminal. `npm run fetch -- --force` re-saves pages already saved today.
+   (HTML, text, screenshot, `_manifest.json` with time saved + sha256). If a page doesn't load normally, sort it
+   out in the window and press Enter in the terminal. `npm run fetch -- --force` re-saves pages already saved today.
 2. `npm run parse` — reads the newest snapshot offline and reports:
    - **Changes since the last snapshot** (sessions added/removed, newly posted tables, new notices) → `out/changes.md`
    - **Suggested overrides** read from notices outside the tables (added skates, cancellations, closures),

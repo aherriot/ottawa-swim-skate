@@ -1,6 +1,6 @@
 // Save City of Ottawa facility pages as dated snapshots, using a VISIBLE Chrome window
-// that you watch. No stealth tricks: if the site shows a bot check, you complete it
-// yourself in the window and the script carries on.
+// that you watch. If a page doesn't load normally, sort it out in the window yourself
+// and the script carries on.
 //
 //   node scripts/fetch.mjs discover   -> crawl the City facility listing, save every
 //                                        facility link to snapshots/<date>/_index.json
@@ -21,7 +21,7 @@ const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toront
 const OUT = path.join(ROOT, 'snapshots', today);
 fs.mkdirSync(OUT, { recursive: true });
 const mode = process.argv[2] || 'fetch';
-const PAUSE_MS = 4000; // polite, human-ish pace between pages
+const PAUSE_MS = 4000; // polite pace between pages
 
 const UNATTENDED = process.argv.includes('--unattended');
 const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
@@ -29,17 +29,16 @@ const ctx = await chromium.launchPersistentContext(path.join(ROOT, '.browser-pro
   { channel: 'chrome', headless: false, viewport: { width: 1280, height: 900 } });
 const page = ctx.pages()[0] || await ctx.newPage();
 
-const isBlocked = async () => {
-  const t = (await page.title()) + ' ' + (await page.evaluate(() => document.body?.innerText.slice(0, 500) || ''));
-  return /pardon our interruption|incapsula|request unsuccessful|verify you are (a )?human|captcha/i.test(t);
-};
+// every real City page carries the site header; anything else isn't the page we want yet
+const notReady = async () =>
+  !/official website of the City of Ottawa/i.test(await page.evaluate(() => document.body?.innerText.slice(0, 1000) || ''));
 async function open(url) {
   const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 90000 });
   await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {});
-  while (await isBlocked()) {
-    // unattended (cron): never try to get past a bot check; stop and let a person run `npm run fetch`
-    if (UNATTENDED) { console.error(`BOT CHECK on ${url}: stopping. Run \`npm run fetch\` yourself to complete it.`); await ctx.close(); process.exit(3); }
-    await rl.question(`\n>> Bot check on ${url}\n   Complete it in the Chrome window, wait for the real page, then press Enter here... `);
+  while (await notReady()) {
+    // unattended (cron): stop and let a person run `npm run fetch`
+    if (UNATTENDED) { console.error(`Page didn't load normally: ${url}. Stopping; run \`npm run fetch\` yourself.`); await ctx.close(); process.exit(3); }
+    await rl.question(`\n>> ${url} didn't load normally.\n   Get the real page showing in the Chrome window, then press Enter here... `);
     await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {});
   }
   return resp?.status();
@@ -72,7 +71,7 @@ if (mode === 'discover') {
     if (!next) break;
     await Promise.all([page.waitForLoadState('domcontentloaded'), next.click()]);
     await page.waitForTimeout(PAUSE_MS);
-    while (await isBlocked()) await rl.question('>> Bot check: complete it in the window, then press Enter... ');
+    while (await notReady()) await rl.question('>> Page didn\'t load normally: fix it in the window, then press Enter... ');
   }
   const list = [...found.values()].map(l => ({ name: l.text, url: l.href, card: l.card }));
   fs.writeFileSync(path.join(OUT, '_index.json'), JSON.stringify(list, null, 1));
