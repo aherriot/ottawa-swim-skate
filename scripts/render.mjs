@@ -150,15 +150,16 @@ ${days.map(row).join('')}
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><title>Swim & Skate</title><style>
 @page { size: letter; margin: 0.5in; }
+${[['Regular',400],['Medium',500],['SemiBold',600],['Bold',700]].map(([n, w]) => `@font-face { font-family: "Barlow Condensed"; font-weight: ${w}; src: url("file://${path.join(ROOT, 'fonts', `BarlowCondensed-${n}.ttf`)}"); }`).join('\n')}
 * { box-sizing: border-box; }
 html, body { margin: 0; color: #000; }
-body { font-family: "Avenir Next Condensed", "Arial Narrow", sans-serif; font-weight: 500; }
+body { font-family: "Avenir Next Condensed", "Barlow Condensed", sans-serif; font-weight: 500; }
 .page { width: 7.5in; height: 9.9in; overflow: hidden; display: flex; flex-direction: column; font-size: 10pt; line-height: 1.22; }
 .page + .page { break-before: page; }
 
 header { display: flex; justify-content: space-between; align-items: flex-end; padding-bottom: .35em; border-bottom: 3px solid #000; }
 .ttl { display: flex; align-items: baseline; gap: .45em; white-space: nowrap; }
-.ttl .h { font: 700 2.9em/1 "DIN Condensed", "Avenir Next Condensed", sans-serif; letter-spacing: .01em; text-transform: uppercase; }
+.ttl .h { font: 700 2.9em/1 "DIN Condensed", "Avenir Next Condensed", "Barlow Condensed", sans-serif; letter-spacing: .01em; text-transform: uppercase; }
 .ttl .r { font-size: 2em; font-weight: 400; }
 .sub { text-align: right; font-size: .78em; line-height: 1.35; color: #222; }
 
@@ -179,7 +180,7 @@ tbody.day.we { border-top: 2.5px solid #000; }
 tbody.day:last-of-type { border-bottom: 1px solid #000; }
 th.dt { vertical-align: top; text-align: left; padding: .35em .3em .3em 0; }
 th.dt .w { display: block; font-size: .78em; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; }
-th.dt .n { display: block; font: 700 2.3em/.95 "DIN Condensed", sans-serif; }
+th.dt .n { display: block; font: 700 2.3em/.95 "DIN Condensed", "Barlow Condensed", sans-serif; }
 th.dt .m { display: block; font-size: .72em; text-transform: uppercase; letter-spacing: .08em; }
 tbody.we th.dt .w { background: #000; color: #fff; display: inline-block; padding: 0 .25em; }
 td.band { vertical-align: top; padding: .45em .45em .4em; border-left: 1px solid #bbb; }

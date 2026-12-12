@@ -27,5 +27,5 @@ node scripts/web.mjs --from "$FROM"
 git add -A
 if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
 git commit -q -m "Update $FROM: snapshot $(node -p 'require("./data/sessions.json").snapshot')"
-[ $PUSH = 1 ] && git push -q
+if [ $PUSH = 1 ]; then git pull -q --rebase && git push -q; fi   # the daily GitHub job and your machine both push
 echo "== done"

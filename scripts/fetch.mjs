@@ -8,7 +8,7 @@
 //
 // Output per page: snapshots/<date>/<slug>.html  (raw HTML as served)
 //                  snapshots/<date>/<slug>.txt   (visible text, for review)
-//                  snapshots/<date>/<slug>.png   (full-page screenshot: what you saw)
+//                  snapshots/<date>/<slug>.png   (full-page screenshot: what you saw; not committed)
 //                  snapshots/<date>/_manifest.json (URL, time saved, HTTP status, sha256)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -30,8 +30,9 @@ const ctx = await chromium.launchPersistentContext(path.join(ROOT, '.browser-pro
 const page = ctx.pages()[0] || await ctx.newPage();
 
 // every real City page carries the site header; anything else isn't the page we want yet
+// (the header breaks "...of the" / "City of Ottawa" over two lines, hence \s+)
 const notReady = async () =>
-  !/official website of the City of Ottawa/i.test(await page.evaluate(() => document.body?.innerText.slice(0, 1000) || ''));
+  !/official\s+website\s+of\s+the\s+City\s+of\s+Ottawa/i.test(await page.evaluate(() => document.body?.innerText.slice(0, 1000) || ''));
 async function open(url) {
   const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 90000 });
   await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {});
