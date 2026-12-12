@@ -1,0 +1,188 @@
+{
+ "_comment": "Changes announced in notices outside the schedule tables (reviewed by Claude 2026-12-11 from the saved pages). quote and dateQuote must appear word-for-word in the snapshot, and dateQuote must cover date, or parse.mjs reports a problem.",
+ "overrides": [
+  {
+   "facility": "JCA",
+   "action": "add",
+   "date": "2026-12-21",
+   "dateQuote": "Monday, December 21",
+   "quote": "Monday, December 21 Family Skate, noon to 12:50 pm",
+   "activity": "Family Skate",
+   "time": "noon to 12:50 pm"
+  },
+  {
+   "facility": "JCA",
+   "action": "add",
+   "date": "2026-12-21",
+   "dateQuote": "Monday, December 21",
+   "quote": "Family Skate, noon to 12:50 pm Public Skate, 1 to 1:50 pm",
+   "activity": "Public Skate",
+   "time": "1 to 1:50 pm"
+  },
+  {
+   "facility": "BCA",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26 All drop-in skating and ice sports, cancelled.",
+   "kind": "rink"
+  },
+  {
+   "facility": "BCA",
+   "action": "add",
+   "date": "2026-12-29",
+   "dateQuote": "Tuesday, December 29",
+   "quote": "Tuesday, December 29 Family Skate, 2 to 2:50 pm",
+   "activity": "Family Skate",
+   "time": "2 to 2:50 pm"
+  },
+  {
+   "facility": "BCA",
+   "action": "add",
+   "date": "2026-12-29",
+   "dateQuote": "Tuesday, December 29",
+   "quote": "Family Skate, 2 to 2:50 pm Public Skate, 3 to 3:50 pm",
+   "activity": "Public Skate",
+   "time": "3 to 3:50 pm"
+  },
+  {
+   "facility": "CRP",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "dateQuote": "Friday, December 25",
+   "quote": "Friday, December 25 All drop-in skating and ice sports, cancelled",
+   "kind": "rink"
+  },
+  {
+   "facility": "JLA",
+   "action": "cancel",
+   "date": "2026-12-22",
+   "dateQuote": "Tuesday, December 22",
+   "quote": "Tuesday, December 22 Hockey 60+, cancelled",
+   "activity": "Hockey 60+"
+  },
+  {
+   "facility": "JLA",
+   "action": "cancel",
+   "date": "2026-12-29",
+   "dateQuote": "Tuesday, December 29",
+   "quote": "Tuesday, December 29 Hockey 60+, cancelled",
+   "activity": "Hockey 60+"
+  },
+  {
+   "facility": "RRC",
+   "action": "cancel-all",
+   "date": "2026-12-11",
+   "dateQuote": "until Sunday, December 13",
+   "quote": "The pool and all pool programs are closed until further notice.",
+   "kind": "pool",
+   "note": "pool closed \"until further notice\""
+  },
+  {
+   "facility": "RRC",
+   "action": "cancel-all",
+   "date": "2026-12-12",
+   "dateQuote": "until Sunday, December 13",
+   "quote": "The pool and all pool programs are closed until further notice.",
+   "kind": "pool",
+   "note": "pool closed \"until further notice\""
+  },
+  {
+   "facility": "RRC",
+   "action": "cancel-all",
+   "date": "2026-12-13",
+   "dateQuote": "until Sunday, December 13",
+   "quote": "The pool and all pool programs are closed until further notice.",
+   "kind": "pool",
+   "note": "pool closed \"until further notice\""
+  },
+  {
+   "facility": "KLC",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "dateQuote": "Friday, December 25",
+   "quote": "Friday, December 25, closed",
+   "kind": "all"
+  },
+  {
+   "facility": "KLC",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "kind": "all"
+  },
+  {
+   "facility": "GRC",
+   "action": "cancel-all",
+   "date": "2026-12-24",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "kind": "all"
+  },
+  {
+   "facility": "PRC",
+   "action": "cancel-all",
+   "date": "2026-12-24",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "kind": "all"
+  },
+  {
+   "facility": "GRC",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "kind": "all"
+  },
+  {
+   "facility": "PRC",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "kind": "all"
+  },
+  {
+   "facility": "GRC",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "kind": "all"
+  },
+  {
+   "facility": "PRC",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "kind": "all"
+  },
+  {
+   "facility": "GRC",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "kind": "all"
+  },
+  {
+   "facility": "PRC",
+   "action": "cancel-all",
+   "date": "2026-12-31",
+   "dateQuote": "Thursday, December 31 and Friday, January 1",
+   "quote": "Thursday, December 31 and Friday, January 1, closed",
+   "kind": "all"
+  },
+  {
+   "facility": "PRC",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "dateQuote": "Thursday, December 31 and Friday, January 1",
+   "quote": "Thursday, December 31 and Friday, January 1, closed",
+   "kind": "all"
+  }
+ ]
+}

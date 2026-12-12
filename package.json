@@ -1,0 +1,21 @@
+{
+  "name": "ottawa-swim-skate",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "discover": "node scripts/fetch.mjs discover",
+    "fetch": "node scripts/fetch.mjs",
+    "parse": "node scripts/parse.mjs",
+    "verify": "node scripts/verify.mjs",
+    "render": "node scripts/render.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  },
+  "private": true
+}

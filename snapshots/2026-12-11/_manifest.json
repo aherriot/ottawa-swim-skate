@@ -1,0 +1,90 @@
+{
+ "kanata-leisure-centre-and-wave-pool": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/recreation-facilities/facility-listing/kanata-leisure-centre-and-wave-pool",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
+  "status": 200,
+  "savedAt": "2026-12-11T23:44:31.561Z",
+  "sha256": "cf360f363b8455560876125ba4cc7f6f0bd1e16a53473cabdaf5a180b917f479",
+  "textChars": 1484
+ },
+ "play-free-drop-activities": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/special-offers/play-free/play-free-drop-activities",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/drop-activities/free-offers/play-free-drop-activities",
+  "status": 200,
+  "savedAt": "2026-12-11T23:44:38.648Z",
+  "sha256": "058f0a18a5b76072309d491762773012b8f8f74eaf1f3620019c89a24d551c79",
+  "textChars": 1481
+ },
+ "jack-charron-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
+  "status": 200,
+  "savedAt": "2026-12-11T23:55:25.405Z",
+  "sha256": "35483020d429142b90f4e643dd55a7fe1475f5ee32baef043b19677192b2b301",
+  "textChars": 898
+ },
+ "tony-graham-recreation-complex-kanata": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
+  "status": 200,
+  "savedAt": "2026-12-11T23:55:31.508Z",
+  "sha256": "5198be8007aed39e72454170d61284f18202d14b4c0958fff4328c377e73e8c6",
+  "textChars": 1617
+ },
+ "richcraft-recreation-complex-kanata": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
+  "status": 200,
+  "savedAt": "2026-12-11T23:55:37.317Z",
+  "sha256": "8f1f81fdd6f4b6664f2a479211fdef30cb8c4155c1d20407303b3a8b50c036dc",
+  "textChars": 1957
+ },
+ "john-g-mlacak-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
+  "status": 200,
+  "savedAt": "2026-12-11T23:55:44.327Z",
+  "sha256": "87f994ac984a2f4c32549b57097d26df9142cc9773ea37d592696b527fd72b87",
+  "textChars": 1274
+ },
+ "cardelrec-recreation-complex-goulbourn": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
+  "status": 200,
+  "savedAt": "2026-12-11T23:55:50.114Z",
+  "sha256": "68b1ede994f683390eb7bd849c5b564b1b18489350bdfb9a4140ffa1ba7b6411",
+  "textChars": 1905
+ },
+ "johnny-leroux-stittsville-community-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
+  "status": 200,
+  "savedAt": "2026-12-11T23:55:56.142Z",
+  "sha256": "efe18fa70797406d9743f0b717ae2cfb5c8efd58c12ce86e3ee72e35ec71dc35",
+  "textChars": 935
+ },
+ "w-erskine-johnston-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
+  "status": 200,
+  "savedAt": "2026-12-11T23:56:03.024Z",
+  "sha256": "2d481185301938948eabffca10ff7fdeb71c19ae90b2b42b6db8c76e1833d109",
+  "textChars": 1001
+ },
+ "bell-centennial-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
+  "status": 200,
+  "savedAt": "2026-12-11T23:56:09.416Z",
+  "sha256": "3cdc6b46a65c7644585bee7ae455b1d42dca1aa0b9b28e1142389f4664d63344",
+  "textChars": 989
+ },
+ "pinecrest-recreation-complex": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/pinecrest-recreation-complex",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/pinecrest-recreation-complex",
+  "status": 200,
+  "savedAt": "2026-12-11T23:56:16.655Z",
+  "sha256": "feccf5d7862aa01c18301df2fd7787ae6edcccc3f13758a04c0ad5d8208cf1d6",
+  "textChars": 1972
+ }
+}

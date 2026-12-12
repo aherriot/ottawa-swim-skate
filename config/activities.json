@@ -1,0 +1,195 @@
+{
+ "_comment": "Your decisions about each activity name as the City writes it. show:true puts it on the sheet. New names found by parse.mjs are listed in out/new-activities.md until you decide.",
+ "Public swim": {
+  "show": true,
+  "kind": "pool",
+  "label": "Public",
+  "style": "pub",
+  "decided": "starter set (you asked for public swim)"
+ },
+ "Lane swim": {
+  "show": false,
+  "decided": "you said 2026-12-11: drop all lane swims"
+ },
+ "Wave swim": {
+  "show": true,
+  "kind": "pool",
+  "label": "Waves",
+  "style": "wave",
+  "decided": "starter set (you asked for waves)"
+ },
+ "Preschool swim": {
+  "show": true,
+  "kind": "pool",
+  "label": "Preschool",
+  "style": "pre",
+  "decided": "you confirmed 2026-12-11"
+ },
+ "Hot tub and sauna": {
+  "show": false,
+  "decided": "you said 2026-12-11: don't care about hot tub or sauna"
+ },
+ "Aquafit - Deep": {
+  "show": false,
+  "decided": "you said 2026-12-11: no aquafit"
+ },
+ "Aquafit - Shallow": {
+  "show": false,
+  "decided": "you said 2026-12-11: no aquafit"
+ },
+ "Aquafit - Combo": {
+  "show": false,
+  "decided": "you said 2026-12-11: no aquafit"
+ },
+ "Aquafit Shallow/Deep Combo": {
+  "show": false,
+  "decided": "you said 2026-12-11: no aquafit"
+ },
+ "Women Only Family Swim": {
+  "show": false,
+  "decided": "you said 2026-12-11: no women-only swimming"
+ },
+ "Sauna": {
+  "show": false,
+  "decided": "you said 2026-12-11: no hot tub or sauna"
+ },
+ "Public swim with slide": {
+  "show": true,
+  "kind": "pool",
+  "label": "Public",
+  "style": "pub",
+  "decided": "you said 2026-12-11 (slide or not: no need to distinguish)"
+ },
+ "Public swim with no slide": {
+  "show": true,
+  "kind": "pool",
+  "label": "Public",
+  "style": "pub",
+  "decided": "you said 2026-12-11 (slide or not: no need to distinguish)"
+ },
+ "Public swim - leisure pool only": {
+  "show": true,
+  "kind": "pool",
+  "label": "Public (kids pool)",
+  "style": "pre",
+  "decided": "you said 2026-12-11 (public swim variants yes; you originally asked about kids-pool-only)"
+ },
+ "Preschool swim - leisure pool only": {
+  "show": true,
+  "kind": "pool",
+  "label": "Preschool",
+  "style": "pre",
+  "decided": "you said 2026-12-11 (preschool swim yes)"
+ },
+ "Lane swim - reduced": {
+  "show": false,
+  "decided": "you said 2026-12-11: drop all lane swims"
+ },
+ "Lane Swim – Older Adult": {
+  "show": false,
+  "decided": "you said 2026-12-11: nothing older/seniors-only"
+ },
+ "50 + Swim": {
+  "show": false,
+  "decided": "you said 2026-12-11: nothing older/seniors-only"
+ },
+ "Therapeutic Pool": {
+  "show": false,
+  "decided": "you said 2026-12-11: no therapeutic"
+ },
+ "Alternate needs swim": {
+  "show": false,
+  "decided": "you said 2026-12-11: no alternate needs swim"
+ },
+ "Public skating": {
+  "show": true,
+  "kind": "rink",
+  "label": "Public",
+  "style": "pub",
+  "decided": "you said 2026-12-11"
+ },
+ "Public Skate": {
+  "show": true,
+  "kind": "rink",
+  "label": "Public",
+  "style": "pub",
+  "decided": "you said 2026-12-11"
+ },
+ "Family skating": {
+  "show": true,
+  "kind": "rink",
+  "label": "Family",
+  "style": "fam",
+  "decided": "you said 2026-12-11"
+ },
+ "Family Skate": {
+  "show": true,
+  "kind": "rink",
+  "label": "Family",
+  "style": "fam",
+  "decided": "you said 2026-12-11"
+ },
+ "Adult Skate": {
+  "show": true,
+  "kind": "rink",
+  "label": "Adult",
+  "style": "lane",
+  "decided": "you said 2026-12-11 (adult fine, not 50+)"
+ },
+ "50+ Skate": {
+  "show": false,
+  "decided": "you said 2026-12-11: not 50+/seniors"
+ },
+ "Adult 50+ skating": {
+  "show": false,
+  "decided": "you said 2026-12-11: not 50+/seniors"
+ },
+ "Figure skating": {
+  "show": false,
+  "decided": "you said 2026-12-11: no figure skating"
+ },
+ "Figure skating (6+)": {
+  "show": false,
+  "decided": "you said 2026-12-11: no figure skating"
+ },
+ "18+ Pick-up hockey": {
+  "show": false,
+  "decided": "you said 2026-12-11: no hockey"
+ },
+ "Pick-up hockey 18+": {
+  "show": false,
+  "decided": "you said 2026-12-11: no hockey"
+ },
+ "Pick-Up Hockey 35+": {
+  "show": false,
+  "decided": "you said 2026-12-11: no hockey"
+ },
+ "Pick-up hockey 50+": {
+  "show": false,
+  "decided": "you said 2026-12-11: no hockey"
+ },
+ "Youth hockey (13+)": {
+  "show": false,
+  "decided": "you said 2026-12-11: no hockey"
+ },
+ "Hockey 60+": {
+  "show": false,
+  "decided": "you said 2026-12-11: no hockey"
+ },
+ "Hockey 35+": {
+  "show": false,
+  "decided": "you said 2026-12-11: no hockey"
+ },
+ "Hockey 50+": {
+  "show": false,
+  "decided": "you said 2026-12-11: no hockey"
+ },
+ "Stick and puck youth and adult (13+)": {
+  "show": false,
+  "decided": "you said 2026-12-11: ice sports: no (answered \"No hockey\", nothing selected)"
+ },
+ "Ringette (10 to 14 years)": {
+  "show": false,
+  "decided": "you said 2026-12-11: ice sports: no (answered \"No hockey\", nothing selected)"
+ }
+}

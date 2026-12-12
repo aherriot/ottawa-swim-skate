@@ -1,0 +1,90 @@
+{
+ "_comment": "Facilities to snapshot. Approved by you 2026-12-11. exclude:true = not fetched or shown.",
+ "facilities": [
+  {
+   "code": "KLC",
+   "name": "Kanata Leisure Centre and Wave Pool",
+   "area": "Kanata",
+   "address": "70 Aird Place, K2L 4C9",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
+   "short": "Kanata Leisure"
+  },
+  {
+   "code": "JCA",
+   "name": "Jack Charron Arena",
+   "area": "Kanata",
+   "address": "10 McKitrick Drive, K2L 1T7",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
+   "short": "Jack Charron"
+  },
+  {
+   "code": "TGR",
+   "name": "Tony Graham Recreation Complex – Kanata",
+   "area": "Kanata",
+   "address": "100 Charlie Rogers Place, K2V 1A2",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
+   "short": "Tony Graham"
+  },
+  {
+   "code": "RRC",
+   "name": "Richcraft Recreation Complex – Kanata",
+   "area": "Kanata North",
+   "address": "4101 Innovation Drive, K2K 0J3",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
+   "short": "Richcraft"
+  },
+  {
+   "code": "MLA",
+   "name": "John G. Mlacak Centre",
+   "area": "Kanata North",
+   "address": "2500 Campeau Drive, K2K 2W3",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
+   "short": "Mlacak"
+  },
+  {
+   "code": "GRC",
+   "name": "CARDELREC Recreation Complex – Goulbourn",
+   "area": "Stittsville",
+   "address": "1500 Shea Road, K2S 0B2",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
+   "short": "Goulbourn"
+  },
+  {
+   "code": "JLA",
+   "name": "Johnny Leroux Stittsville Community Arena",
+   "area": "Stittsville",
+   "address": "10 Warner-Colpitts Lane, K2H 6N4",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
+   "short": "Johnny Leroux"
+  },
+  {
+   "code": "CRP",
+   "name": "W. Erskine Johnston Arena",
+   "area": "Carp",
+   "address": "3832 Carp Road, K0A 1L0",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
+   "short": "Carp"
+  },
+  {
+   "code": "BCA",
+   "name": "Bell Centennial Arena",
+   "area": "Bells Corners",
+   "address": "50 Cassidy Road, K2H 6N4",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
+   "short": "Bell Centennial"
+  },
+  {
+   "code": "PRC",
+   "name": "Pinecrest Recreation Complex",
+   "area": "Pinecrest",
+   "address": "2250 Torquay Avenue, K2C 1J3",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/pinecrest-recreation-complex",
+   "exclude": true,
+   "excluded_why": "you said 2026-12-11: drop Pinecrest",
+   "short": "Pinecrest"
+  }
+ ],
+ "extra_pages": [
+  "https://ottawa.ca/en/recreation-and-parks/drop-activities/free-offers/play-free-drop-activities"
+ ]
+}
