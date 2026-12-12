@@ -1,0 +1,312 @@
+// Build an interactive, self-contained web page (site/index.html) from data/sessions.json.
+// Mobile first, works on desktop. No external scripts, fonts or requests: host the one file anywhere.
+// Usage: node scripts/web.mjs [--from YYYY-MM-DD] [--to YYYY-MM-DD]
+//   default range: snapshot date through the last date any saved schedule covers (max 9 weeks).
+//   The page itself hides days before "today" (Ottawa time) when it is opened.
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
+const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'sessions.json'), 'utf8'));
+const facilities = data.facilities;
+const D = s => new Date(s + 'T12:00:00Z');
+const iso = d => d.toISOString().slice(0, 10);
+const addDays = (s, n) => iso(new Date(+D(s) + n * 864e5));
+const lastCovered = facilities.flatMap(f => f.coverage.map(c => c.to)).sort().at(-1);
+const FROM = arg('--from', data.snapshot);
+let TO = arg('--to', lastCovered);
+for (const [k, v] of [['--from', FROM], ['--to', TO]])
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(v) || isNaN(D(v))) { console.error(`${k} ${v}: use YYYY-MM-DD`); process.exit(1); }
+if (FROM > TO) { console.error(`--from ${FROM} is after --to ${TO}`); process.exit(1); }
+if (TO > addDays(FROM, 62)) TO = addDays(FROM, 62);
+
+const LABEL = { 'Public (kids pool)': 'Kids pool' };
+const kindsOf = f => new Set(f.coverage.map(c => c.kind));
+const dates = []; for (let d = FROM; d <= TO; d = addDays(d, 1)) dates.push(d);
+
+// Same rules as the printed sheet: merge back-to-back slots of the same activity at the same place.
+const days = dates.map(date => {
+  const out = { d: date, s: [], n: [] };
+  for (const kind of ['pool', 'rink']) {
+    const fs_ = facilities.filter(f => kindsOf(f).has(kind));
+    const list = fs_.flatMap(f => f.sessions.filter(s => s.kind === kind && s.date === date).map(s => ({ ...s, f })))
+      .sort((a, b) => a.start - b.start || a.end - b.end || a.f.code.localeCompare(b.f.code))
+      .reduce((acc, s) => { const p = acc.find(q => q.f === s.f && q.label === s.label && q.end === s.start && q.free === s.free && q.reserve === s.reserve);
+        if (p) { p.end = s.end; p.srcs.push(s.src); } else acc.push({ ...s, srcs: [s.src] }); return acc; }, []);
+    for (const s of list) out.s.push({ k: kind, l: LABEL[s.label] || s.label, a: s.start, b: s.end, f: s.f.code,
+      ...(s.free ? { fr: 1 } : {}), ...(s.reserve === 'required' ? { r: 1 } : {}), ...(s.suspect ? { q: s.suspect } : {}),
+      src: s.srcs.map(x => `“${x.table}” · ${x.row} · ${x.col}: ${x.cell}`) });
+    const what = kind === 'pool' ? 'Swim' : 'Skate';
+    const closed = fs_.filter(f => f.coverage.some(c => c.kind === kind && c.closedDates?.includes(date))).map(f => f.code);
+    const unknown = fs_.filter(f => !f.coverage.some(c => c.kind === kind && c.from <= date && date <= c.to)).map(f => f.code);
+    if (closed.length) out.n.push({ t: `${what} closed`, f: closed });
+    if (unknown.length) out.n.push({ t: `${what} not posted yet`, f: unknown });
+  }
+  out.s.sort((x, y) => x.a - y.a || x.b - y.b);
+  return out;
+});
+
+const places = facilities.map(f => ({ c: f.code, s: f.short, n: f.name, ad: f.address || '', u: f.url || '',
+  k: [...kindsOf(f)].filter(k => f.sessions.some(s => s.kind === k)),
+  notes: [...new Set(f.coverage.filter(c => c.note).map(c => c.note))] }));
+const payload = { snapshot: data.snapshot, built: new Date().toISOString(), from: FROM, to: TO, places, days };
+const json = JSON.stringify(payload).replace(/</g, '\\u003c');
+
+const html = `<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Swim &amp; Skate · Kanata area</title>
+<meta name="description" content="City of Ottawa drop-in public swimming and skating in Kanata, Stittsville, Carp and Bells Corners, by day, with free (Play Free) sessions marked.">
+<meta name="theme-color" content="#0b3d91" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1220" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Swim & Skate">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#f4f6fa,#0c1220);--card:light-dark(#fff,#151d2e);--ink:light-dark(#111827,#e8edf6);--mute:light-dark(#5b6576,#98a3b8);
+ --line:light-dark(#e2e6ee,#25304a);--hd:light-dark(#0b3d91,#0f1a33);--hdink:#fff;
+ --swim:light-dark(#0a64d6,#5aa2ff);--swimbg:light-dark(#e6f0ff,#14284a);
+ --skate:light-dark(#6a3fc4,#b39bff);--skatebg:light-dark(#f0eafe,#261d45);
+ --free:light-dark(#ffd23f,#ffd23f);--freeink:#1a1400;--warn:light-dark(#b42318,#ff8a80)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:var(--sp,150px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit}
+a{color:var(--swim)}
+header.top{background:var(--hd);color:var(--hdink);padding:calc(14px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 12px max(16px,env(safe-area-inset-left))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{margin:0;font-size:clamp(28px,6vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.01em;font-stretch:condensed}
+.sub{margin:4px 0 0;font-size:14px;opacity:.85}
+.stale{margin-top:10px;background:#fff3;border:1px solid #fff8;border-radius:8px;padding:6px 10px;font-size:14px;font-weight:600}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.filters{display:flex;gap:8px;padding:10px max(16px,env(safe-area-inset-left));overflow-x:auto;scrollbar-width:none}
+.filters::-webkit-scrollbar,.strip::-webkit-scrollbar{display:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-size:15px;font-weight:600;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{border-color:currentColor}
+.chip.swim[aria-pressed=true]{background:var(--swimbg);color:var(--swim)}
+.chip.skate[aria-pressed=true]{background:var(--skatebg);color:var(--skate)}
+.chip.free[aria-pressed=true]{background:var(--free);color:var(--freeink);border-color:var(--free)}
+.chip.plain[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip.place[aria-pressed=true]{background:var(--card);color:var(--ink);border-color:color-mix(in srgb,var(--ink) 45%,var(--line))}
+.chip.place[aria-pressed=false]{opacity:.55;text-decoration:line-through}
+.sep{flex:none;width:1px;background:var(--line);margin:4px 4px}
+.chip:focus-visible,.day-btn:focus-visible,summary:focus-visible{outline:3px solid var(--swim);outline-offset:2px}
+.strip{display:flex;gap:6px;padding:0 max(16px,env(safe-area-inset-left)) 10px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+.day-btn{flex:none;scroll-snap-align:start;width:56px;padding:6px 0 7px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);text-align:center;cursor:pointer;line-height:1.1}
+.day-btn .w{display:block;font-size:12px;color:var(--mute);font-weight:600}
+.day-btn .n{display:block;font-size:20px;font-weight:800}
+.day-btn .c{display:block;font-size:11px;color:var(--mute);margin-top:2px;height:13px}
+.day-btn .c b{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--free);margin-left:3px;vertical-align:1px}
+.day-btn.we{border-color:color-mix(in srgb,var(--ink) 35%,var(--line))}
+.day-btn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.day-btn.on .w,.day-btn.on .c{color:inherit;opacity:.8}
+main{padding:14px max(16px,env(safe-area-inset-left)) 40px}
+.grid{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1150px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+section.day{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;align-self:start}
+section.day>h2{display:flex;align-items:baseline;gap:10px;margin:0;padding:12px 16px 10px;font-size:20px;line-height:1.1;border-bottom:1px solid var(--line)}
+section.day>h2 .dn{font-size:30px;font-weight:800;font-variant-numeric:tabular-nums}
+section.day>h2 small{font-size:15px;font-weight:500;color:var(--mute)}
+section.day>h2 .tag{margin-left:auto;font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--ink);color:var(--bg)}
+section.day.today{border:2px solid var(--swim)}
+.band{padding:6px 16px 0;font-size:12px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
+.empty{padding:14px 16px;color:var(--mute);font-size:15px}
+details.s{border-top:1px solid var(--line)}
+.band+details.s{border-top:0}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:30px 7.3em minmax(0,1fr) auto;align-items:center;gap:0 8px;padding:9px 16px;min-height:48px}
+summary::-webkit-details-marker{display:none}
+.ic{width:26px;height:26px;border-radius:8px;display:grid;place-items:center}
+.ic svg{width:17px;height:14px}
+.k-pool .ic{background:var(--swimbg);color:var(--swim)}.k-rink .ic{background:var(--skatebg);color:var(--skate)}
+.tm{font-weight:700;font-variant-numeric:tabular-nums;font-size:15px;line-height:1.2}.tm span{white-space:nowrap}
+.tm small{font-weight:500;color:var(--mute);font-size:12px}
+.what{line-height:1.2}.what b{font-weight:700}.what .pl{display:block;color:var(--mute);font-size:14px}
+.badges{display:flex;gap:4px;align-items:center}
+.fr{background:var(--free);color:var(--freeink);font-size:12px;font-weight:800;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.rs{border:1.5px solid var(--mute);color:var(--mute);font-size:11px;font-weight:700;padding:1px 6px;border-radius:6px;white-space:nowrap}
+.q{background:var(--warn);color:#fff;font-size:12px;font-weight:800;padding:2px 7px;border-radius:6px}
+details.s.past summary{opacity:.42}
+details.s.now summary{background:color-mix(in srgb,var(--swim) 10%,transparent)}
+.nowtag{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:var(--swim);padding:1px 6px;border-radius:5px;margin-left:6px;vertical-align:1px}
+.more{padding:0 16px 12px 54px;font-size:14px;color:var(--mute)}
+.more p{margin:4px 0}
+.more .links{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.more .links a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);text-decoration:none;font-weight:600;color:var(--ink)}
+.more code{font:12px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;display:block;background:var(--bg);padding:6px 8px;border-radius:6px;margin-top:4px}
+.notes{padding:8px 16px 12px;font-size:13px;color:var(--mute);border-top:1px dashed var(--line);font-style:italic}
+.places{margin-top:28px}
+.places h2,.about h2{font-size:22px;margin:0 0 10px}
+.pgrid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.place{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px}
+.place b{font-size:16px}.place .nm{color:var(--mute)}.place .nt{color:var(--warn);font-weight:600;margin-top:4px}
+.place .links{display:flex;gap:12px;margin-top:6px}
+.about{margin-top:28px;font-size:15px;max-width:70ch;color:var(--mute)}
+.about p{margin:6px 0}
+.hidden{display:none!important}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <h1>Swim &amp; Skate</h1>
+ <p class="sub">City of Ottawa drop-ins · Kanata · Stittsville · Carp · Bells Corners</p>
+ <p class="sub" id="saved"></p>
+ <div class="stale hidden" id="stale"></div>
+</div></header>
+<div class="bar"><div class="wrap">
+ <div class="filters" role="toolbar" aria-label="Filters">
+  <button class="chip swim" id="f-pool" aria-pressed="true">Swim</button>
+  <button class="chip skate" id="f-rink" aria-pressed="true">Skate</button>
+  <button class="chip free" id="f-free" aria-pressed="false">★ Free only</button>
+  <button class="chip plain" id="f-kids" aria-pressed="false">Kids-friendly</button>
+  <button class="chip plain" id="f-later" aria-pressed="false">Hide finished</button>
+  <span class="sep" aria-hidden="true"></span><span id="pchips" style="display:contents"></span>
+ </div>
+ <nav class="strip" id="strip" aria-label="Days"></nav>
+</div></div>
+<main class="wrap">
+ <div class="grid" id="days"></div>
+ <section class="places"><h2>Places</h2><div class="pgrid" id="places"></div></section>
+ <section class="about"><h2>About this page</h2>
+  <p><b style="color:var(--ink)">★ Free</b> is the City's Play Free: “free drop-in activities for children and youth (aged 17 and under), and accompanying adults.” Saturdays, or Sundays at arenas with no Saturday public or family skate. Wave swim is not included.</p>
+  <p><b style="color:var(--ink)">Reserve</b> means the City asks you to book a spot online.</p>
+  <p>Built from the City's facility pages as saved on the date at the top. Schedules change, so check the facility page before you go. Tap any session to see the exact table cell it came from.</p>
+ </section>
+</main>
+<script>
+{
+const DATA = ${json};
+const PLACE = Object.fromEntries(DATA.places.map(p => [p.c, p]));
+const ICON = {
+ pool: '<svg viewBox="0 0 16 12"><path d="M1 3.5c1.7-1.8 3.3 1.8 5 0s3.3 1.8 5 0 2.8 1.6 4 0M1 8.5c1.7-1.8 3.3 1.8 5 0s3.3 1.8 5 0 2.8 1.6 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+ rink: '<svg viewBox="0 0 16 13"><path d="M3.2 1h3.6v4.6l4.6 1.3c1.6.5 2.3 1.4 2.3 2.6v.6H3.2z" fill="currentColor"/><path d="M2 12h12.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>' };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const WD = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const MO = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const dt = s => { const [y, m, d] = s.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d, 12)); };
+const hm = m => { const h = Math.floor(m / 60) % 12 || 12, mm = m % 60; return h + (mm ? ':' + String(mm).padStart(2, '0') : ''); };
+const ap = m => m < 720 ? 'am' : 'pm';
+const span = s => ap(s.a) === ap(s.b) ? '<span>' + hm(s.a) + '–' + hm(s.b) + ' <small>' + ap(s.b) + '</small></span>' : '<span>' + hm(s.a) + ' <small>' + ap(s.a) + '</small>–</span> <span>' + hm(s.b) + ' <small>' + ap(s.b) + '</small></span>';
+
+// "now" in Ottawa, whatever the viewer's device timezone
+const nowParts = () => { const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).map(x => [x.type, x.value]));
+ return { date: p.year + '-' + p.month + '-' + p.day, min: +p.hour * 60 + +p.minute }; };
+
+// filters, remembered on this device only
+const KEY = 'swimskate-filters-v1';
+const st = { pool: true, rink: true, free: false, kids: false, later: false, off: [] };
+try { Object.assign(st, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+const KIDS_NO = /^adult/i; // adult-only skates hidden by "Kids-friendly"
+
+const pass = s => st[s.k] && (!st.free || s.fr) && !st.off.includes(s.f) && (!st.kids || !KIDS_NO.test(s.l));
+
+// same grouping as the printed sheet: a place's sessions within 20 min of each other stay together
+const grouped = list => { const g = [];
+ for (const s of list) { const x = g.find(x => x[0].f === s.f && x[0].k === s.k && s.a - x.at(-1).b <= 20 && s.a >= x.at(-1).a); x ? x.push(s) : g.push([s]); }
+ return g.sort((a, b) => a[0].a - b[0].a).flat(); };
+
+const BANDS = [['Morning', 0, 720], ['Afternoon', 720, 1020], ['Evening', 1020, 1440]];
+const mapUrl = p => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.n + ', ' + p.ad);
+
+const row = (s, now, isToday) => { const p = PLACE[s.f];
+ const past = isToday && s.b <= now.min, on = isToday && s.a <= now.min && now.min < s.b;
+ return '<details class="s k-' + s.k + (past ? ' past' : '') + (on ? ' now' : '') + '"><summary>' +
+  '<span class="ic" aria-label="' + (s.k === 'pool' ? 'Swim' : 'Skate') + '">' + ICON[s.k] + '</span>' +
+  '<span class="tm">' + span(s) + '</span>' +
+  '<span class="what"><b>' + esc(s.l) + '</b> ' + (s.k === 'pool' ? 'swim' : 'skate') + (on ? '<span class="nowtag">ON NOW</span>' : '') + '<span class="pl">' + esc(p.s) + '</span></span>' +
+  '<span class="badges">' + (s.q ? '<span class="q" title="' + esc(s.q) + '">?</span>' : '') + (s.r ? '<span class="rs">Reserve</span>' : '') + (s.fr ? '<span class="fr">★ Free</span>' : '') + '</span>' +
+  '</summary><div class="more">' +
+  (s.q ? '<p style="color:var(--warn);font-weight:600">' + esc(s.q) + '.</p>' : '') +
+  '<p><b style="color:var(--ink)">' + esc(p.n) + '</b><br>' + esc(p.ad) + '</p>' +
+  (s.r ? '<p>Reservations required: book a spot online.</p>' : '') +
+  '<div class="links"><a href="' + esc(mapUrl(p)) + '" target="_blank" rel="noopener">Directions</a>' + (p.u ? '<a href="' + esc(p.u) + '" target="_blank" rel="noopener">City schedule page</a>' : '') + '</div>' +
+  '<p>From the City page saved ' + esc(DATA.snapshot) + ':</p>' + s.src.map(x => '<code>' + esc(x) + '</code>').join('') +
+  '</div></details>'; };
+
+const label = d => { const x = dt(d); return { w: WD[x.getUTCDay()], n: x.getUTCDate(), m: MO[x.getUTCMonth()], we: x.getUTCDay() % 6 === 0 }; };
+
+function render() {
+ const now = nowParts();
+ const days = DATA.days.filter(d => d.d >= now.date);
+ document.getElementById('f-pool').setAttribute('aria-pressed', st.pool);
+ document.getElementById('f-rink').setAttribute('aria-pressed', st.rink);
+ document.getElementById('f-free').setAttribute('aria-pressed', st.free);
+ document.getElementById('f-kids').setAttribute('aria-pressed', st.kids);
+ document.getElementById('f-later').setAttribute('aria-pressed', st.later);
+ document.querySelectorAll('[data-place]').forEach(b => b.setAttribute('aria-pressed', !st.off.includes(b.dataset.place)));
+ if (!days.length) { document.getElementById('days').innerHTML = '<p class="empty">No saved schedule covers today or later. Re-run the fetch and rebuild this page.</p>'; document.getElementById('strip').innerHTML = ''; return; }
+
+ document.getElementById('strip').innerHTML = days.map(d => { const l = label(d.d), ss = d.s.filter(pass);
+  return '<button class="day-btn' + (l.we ? ' we' : '') + '" data-go="' + d.d + '"><span class="w">' + (d.d === now.date ? 'Today' : l.w.slice(0, 3)) + '</span><span class="n">' + l.n + '</span><span class="c">' + ss.length + (ss.some(s => s.fr) ? '<b></b>' : '') + '</span></button>'; }).join('');
+
+ document.getElementById('days').innerHTML = days.map(d => { const l = label(d.d), isToday = d.d === now.date;
+  let ss = d.s.filter(pass); if (isToday && st.later) ss = ss.filter(s => s.b > now.min);
+  const body = BANDS.map(([name, lo, hi]) => { const b = grouped(ss.filter(s => s.a >= lo && s.a < hi));
+   return b.length ? '<div class="band">' + name + '</div>' + b.map(s => row(s, now, isToday)).join('') : ''; }).join('');
+  const notes = d.n.filter(n => n.f.some(c => !st.off.includes(c)) && (st[n.t.startsWith('Swim') ? 'pool' : 'rink']))
+   .map(n => n.t + ': ' + n.f.filter(c => !st.off.includes(c)).map(c => PLACE[c].s).join(', '));
+  return '<section class="day' + (isToday ? ' today' : '') + '" id="d-' + d.d + '"><h2><span class="dn">' + l.n + '</span><span>' + l.w + ' <small>' + l.m + '</small></span>' + (isToday ? '<span class="tag">Today</span>' : d.d === nextDay(now.date) ? '<span class="tag">Tomorrow</span>' : '') + '</h2>' +
+   (body || '<p class="empty">Nothing matches your filters.</p>') +
+   (notes.length ? '<div class="notes">' + notes.map(esc).join(' · ') + '</div>' : '') + '</section>'; }).join('');
+ spy();
+}
+const nextDay = d => { const x = dt(d); x.setUTCDate(x.getUTCDate() + 1); return x.toISOString().slice(0, 10); };
+
+// place chips + place cards
+document.getElementById('pchips').innerHTML = DATA.places.filter(p => p.k.length).map(p => '<button class="chip place" data-place="' + esc(p.c) + '" aria-pressed="true">' + esc(p.s) + '</button>').join('');
+document.getElementById('places').innerHTML = DATA.places.map(p => '<div class="place"><b>' + esc(p.s) + '</b> ' + (p.k.includes('pool') ? '· swim ' : '') + (p.k.includes('rink') ? '· skate' : '') +
+ '<div class="nm">' + esc(p.n) + '<br>' + esc(p.ad) + '</div>' + p.notes.map(n => '<div class="nt">' + esc(n) + '</div>').join('') + (p.k.length ? '' : '<div class="nm">Nothing you picked is scheduled here.</div>') +
+ '<div class="links"><a href="' + esc(mapUrl(p)) + '" target="_blank" rel="noopener">Directions</a>' + (p.u ? '<a href="' + esc(p.u) + '" target="_blank" rel="noopener">City page</a>' : '') + '</div></div>').join('');
+
+const age = Math.round((dt(nowParts().date) - dt(DATA.snapshot)) / 864e5);
+document.getElementById('saved').textContent = 'Schedules saved ' + DATA.snapshot + (age > 0 ? ' (' + age + ' day' + (age > 1 ? 's' : '') + ' ago)' : ' (today)') + ' · check the City page before you go';
+if (age > 5) { const e = document.getElementById('stale'); e.textContent = 'These schedules are ' + age + ' days old. Recent cancellations may be missing.'; e.classList.remove('hidden'); }
+
+// highlight the day button for the first day in view (top-left card on desktop)
+let lastOn = '';
+function spy() {
+ const bar = document.querySelector('.bar').getBoundingClientRect().bottom + 8;
+ const sec = [...document.querySelectorAll('section.day')].find(x => x.getBoundingClientRect().bottom > bar);
+ const id = sec ? sec.id.slice(2) : '';
+ if (id === lastOn && document.querySelector('.day-btn.on')) return; lastOn = id;
+ document.querySelectorAll('.day-btn').forEach(b => { const on = b.dataset.go === id; b.classList.toggle('on', on);
+  if (on) { const sp = b.parentElement; sp.scrollTo({ left: b.offsetLeft - sp.clientWidth / 2 + b.offsetWidth / 2, behavior: 'smooth' }); } });
+}
+let tick = 0; addEventListener('scroll', () => { if (!tick) tick = requestAnimationFrame(() => { tick = 0; spy(); }); }, { passive: true });
+addEventListener('resize', spy);
+
+document.addEventListener('click', e => {
+ const t = e.target.closest('button'); if (!t) return;
+ if (t.dataset.go) { document.getElementById('d-' + t.dataset.go)?.scrollIntoView(); history.replaceState(null, '', '#d-' + t.dataset.go); return; }
+ if (t.dataset.place) { const c = t.dataset.place; st.off = st.off.includes(c) ? st.off.filter(x => x !== c) : [...st.off, c]; }
+ else if (t.id === 'f-pool') { st.pool = !st.pool; if (!st.pool && !st.rink) st.rink = true; }
+ else if (t.id === 'f-rink') { st.rink = !st.rink; if (!st.pool && !st.rink) st.pool = true; }
+ else if (t.id === 'f-free') st.free = !st.free;
+ else if (t.id === 'f-kids') st.kids = !st.kids;
+ else if (t.id === 'f-later') st.later = !st.later;
+ else return;
+ save(); render();
+});
+document.addEventListener('keydown', e => {
+ if (!e.target.closest('.strip') || !['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+ const bs = [...document.querySelectorAll('.day-btn')], i = bs.indexOf(document.activeElement);
+ bs[Math.max(0, Math.min(bs.length - 1, i + (e.key === 'ArrowRight' ? 1 : -1)))]?.focus();
+});
+
+render();
+const setSp = () => document.documentElement.style.setProperty('--sp', document.querySelector('.bar').offsetHeight + 12 + 'px');
+setSp(); addEventListener('resize', setSp);
+if (location.hash.startsWith('#d-')) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+// keep "on now" / finished sessions current while the page stays open
+setInterval(() => { const open = [...document.querySelectorAll('details[open]')].length; if (!open) render(); }, 60000);
+}
+</script>
+</body></html>`;
+
+fs.mkdirSync(path.join(ROOT, 'site'), { recursive: true });
+fs.writeFileSync(path.join(ROOT, 'site', 'index.html'), html);
+const n = days.reduce((a, d) => a + d.s.length, 0);
+console.log(`wrote site/index.html: ${days.length} days (${FROM} to ${TO}), ${n} sessions, ${(html.length / 1024).toFixed(0)} KB`);

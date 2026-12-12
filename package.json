@@ -9,7 +9,8 @@
     "parse": "node scripts/parse.mjs",
     "verify": "node scripts/verify.mjs",
     "render": "node scripts/render.mjs",
-    "accept": "node scripts/accept.mjs"
+    "accept": "node scripts/accept.mjs",
+    "web": "node scripts/web.mjs"
   },
   "keywords": [],
   "author": "",

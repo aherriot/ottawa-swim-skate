@@ -21,7 +21,8 @@ for Kanata, Stittsville, Carp, Bells Corners. One row per day; swims split into 
    nothing missing (every wanted session on the page is in the data).
 4. `npm run render -- --from 2027-01-04 --to 2027-01-31` — `out/schedule.pdf`, one week per page.
    If the snapshot is more than 5 days old the sheet says so in a box at the top.
-5. `git add -A && git commit` — keeps a dated record of what the City said and every decision.
+5. `npm run web` — writes `site/index.html`, an interactive page for phones and desktops (see below).
+6. `git add -A && git commit` — keeps a dated record of what the City said and every decision.
 
 `out/audit.md` lists every session with the exact table / row / column / cell it came from.
 
@@ -38,3 +39,19 @@ for Kanata, Stittsville, Carp, Bells Corners. One row per day; swims split into 
   and a place's sessions within 20 minutes of each other (Zamboni breaks) are kept together with a ditto mark.
 - Notices about activities you've hidden (e.g. hockey cancellations) are not suggested as overrides.
 - A date-specific (holiday) table replaces the weekly tables for its dates.
+
+## Web version (`site/index.html`)
+
+`npm run web` builds one self-contained HTML file: no external scripts, fonts or requests, so it can be
+hosted anywhere static (GitHub Pages, Netlify, Cloudflare Pages, any web server) or opened from disk.
+It uses the same `data/sessions.json` and the same merging/grouping rules as the PDF.
+
+- Opens on today (Ottawa time); past days are hidden, finished sessions today are greyed, current ones say "ON NOW".
+- Filters: Swim / Skate, ★ Free only, Kids-friendly (hides adult-only skates), Hide finished, and per place.
+  Remembered on that device.
+- Day strip with session counts (yellow dot = something free that day); tap to jump. `#d-2026-12-21` links to a day.
+- Tap a session for the address, directions, the City page, and the exact table cell it came from.
+- Shows how old the saved schedules are, with a warning after 5 days.
+
+Range defaults to the snapshot date through the last date any schedule covers; override with
+`npm run web -- --from 2027-01-04 --to 2027-02-28`. Rebuild and re-upload after each fetch.
