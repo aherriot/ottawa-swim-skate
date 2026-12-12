@@ -1,7 +1,7 @@
 #!/bin/bash
 # One command to refresh everything; safe to run from cron.
 #   fetch (unattended: stops if a page doesn't load normally) -> parse -> auto-decide new
-#   activity names -> apply City notices -> parse -> verify -> PDF -> web page -> commit + push.
+#   activity names -> apply City notices -> parse -> verify -> web page -> commit + push.
 # Publishes nothing unless verify passes.
 # Usage: scripts/update.sh [--no-fetch] [--no-push] [--days 35]
 # Exit codes: 0 ok, 3 page didn't load (run `npm run fetch` yourself), anything else = failed check.
@@ -21,7 +21,6 @@ node scripts/autodecide.mjs
 node scripts/accept.mjs                        # apply every suggested override (each still quote-checked by parse)
 node scripts/parse.mjs                         # must be clean
 node scripts/verify.mjs --from "$FROM" --to "$TO"
-node scripts/render.mjs --from "$FROM" --to "$TO" --out schedule && cp out/schedule.pdf site/schedule.pdf
 node scripts/web.mjs --from "$FROM"
 
 git add -A

@@ -29,12 +29,12 @@ also run it yourself (e.g. if ottawa.ca starts refusing the GitHub runner):
 3. `accept` applies **every** override suggested from City notices (added skates, cancellations, closures);
    each is still checked word for word against the page by `parse`. To undo one, delete it from `config/overrides.json`.
 4. `parse` again (must be clean), `verify` for the next 35 days (nothing invented, nothing missing).
-5. PDF for the next 35 days → `site/schedule.pdf`; web page → `site/index.html`.
+5. Web page → `site/index.html` (print it from there: see below).
 6. `git commit`, `git pull --rebase`, `git push`.
 
 Options: `--no-fetch`, `--no-push`, `--days 42`.
 
-The PDF (and the web page's printout) uses Avenir Next Condensed / DIN Condensed where installed (Macs) and otherwise the bundled
+The printout uses Avenir Next Condensed / DIN Condensed where installed (Macs) and otherwise the bundled
 Barlow Condensed in `fonts/` (SIL Open Font License), which fits the pages the same way.
 
 ## Step by step (what update does)
@@ -53,10 +53,9 @@ Barlow Condensed in `fonts/` (SIL Open Font License), which fits the pages the s
 3. `npm run verify -- --from 2027-01-04 --to 2027-01-31` — two independent checks against the raw HTML:
    nothing invented (every printed session's cell/row/column/date is really on the page) and
    nothing missing (every wanted session on the page is in the data).
-4. `npm run render -- --from 2027-01-04 --to 2027-01-31` — `out/schedule.pdf`, one week per page.
-   If the snapshot is more than 5 days old the sheet says so in a box at the top.
-5. `npm run web` — writes `site/index.html`, an interactive page for phones and desktops (see below).
-6. `git add -A && git commit` — keeps a dated record of what the City said and every decision.
+4. `npm run web` — writes `site/index.html`, an interactive page for phones and desktops that also prints
+   the sheet (see below).
+5. `git add -A && git commit` — keeps a dated record of what the City said and every decision.
 
 `out/audit.md` lists every session with the exact table / row / column / cell it came from.
 
@@ -78,11 +77,11 @@ Barlow Condensed in `fonts/` (SIL Open Font License), which fits the pages the s
 
 `npm run web` builds one HTML file with no external scripts or requests, so it can be hosted anywhere static
 (GitHub Pages, Netlify, Cloudflare Pages, any web server) or opened from disk. It uses the same
-`data/sessions.json` and the same merging/grouping rules as the PDF.
+`data/sessions.json`, merging back-to-back slots and keeping a place's sessions together.
 
-- **Print or save as PDF** prints the same one-week-per-page sheet as `schedule.pdf`, for the next 5 weeks,
-  with the filters you have on (the sheet says what was left out). Ctrl/Cmd+P does the same. Both use
-  `scripts/sheet.mjs`, so a layout change there changes the PDF and the printout together. Macs print in
+- **Print or save as PDF** prints the black-and-white sheet, one week per page, for the next 5 weeks, with the
+  filters you have on (the sheet says what was left out). Ctrl/Cmd+P does the same. The sheet's layout is
+  `scripts/sheet.mjs`; it shrinks a crowded week's text to fit and says so if the schedules are over 5 days old. Macs print in
   Avenir Next Condensed; elsewhere the page loads Barlow Condensed from `site/fonts/` (copied by `npm run web`).
 
 - City notices (closures, cancellations, added skates) appear word for word on the days they apply to.

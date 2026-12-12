@@ -1,6 +1,6 @@
 # Daily: fetch the City pages, run every check, commit the new data and deploy the web page.
 #   schedule / manual run -> scripts/update.sh (fetch -> parse -> autodecide -> accept -> parse ->
-#                            verify -> PDF -> web page -> commit + push), then deploy.
+#                            verify -> web page -> commit + push), then deploy.
 #   push to main          -> no fetch: re-verify the committed data, rebuild the page, deploy.
 # If the update fails (a City page didn't load, or a check failed), nothing new is committed and the
 # last good data is deployed instead. An issue is opened if the saved schedules get more than 5 days old.

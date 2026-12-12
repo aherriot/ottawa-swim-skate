@@ -1,7 +1,7 @@
 // The printed sheet: ONE WEEK PER PAGE, letter portrait, for a black & white printer. Each day is a row split
 // into Morning / Afternoon / Evening; swims (wave icon) then skates (skate icon) in each, in time order.
-// Used by render.mjs (the PDF) and by web.mjs (the web page's "Print" button, with the viewer's filters), so
-// these functions must stay self-contained: web.mjs copies their source into the page with .toString().
+// Printed from the web page's "Print" button (and Ctrl/Cmd+P) with the viewer's filters. These functions must stay
+// self-contained: web.mjs copies their source into the page with .toString().
 //
 // sheetHtml(M) -> the pages' HTML. M = {
 //   snapshot: 'YYYY-MM-DD', age: days between snapshot and printing,

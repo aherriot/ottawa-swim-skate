@@ -1,6 +1,6 @@
 // Build an interactive, self-contained web page (site/index.html) from data/sessions.json.
-// Mobile first, works on desktop. No external scripts or requests; its Print button lays out the same sheet as
-// the PDF (scripts/sheet.mjs) with the viewer's filters, using site/fonts/ only where Avenir Next Condensed is missing.
+// Mobile first, works on desktop. No external scripts or requests; its Print button lays out the printable sheet
+// (scripts/sheet.mjs) with the viewer's filters, using site/fonts/ only where Avenir Next Condensed is missing.
 // Usage: node scripts/web.mjs [--from YYYY-MM-DD] [--to YYYY-MM-DD]
 //   default range: snapshot date through the last date any saved schedule covers (max 9 weeks).
 //   The page itself hides days before "today" (Ottawa time) when it is opened.
@@ -173,7 +173,7 @@ details.s.now summary{background:color-mix(in srgb,var(--swim) 10%,transparent)}
 .print{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:10px;font-size:14px}
 .pdf{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:0;border-radius:10px;background:#fff;color:#0b3d91;font-weight:700;font-size:15px;cursor:pointer}
 .pdf svg{width:18px;height:18px}
-.print .pn{opacity:.85}.print a{color:inherit}
+.print .pn{opacity:.85}
 ${[['Regular',400],['Medium',500],['SemiBold',600],['Bold',700]].map(([n, w]) => `@font-face{font-family:"Barlow Condensed";font-weight:${w};src:url("fonts/BarlowCondensed-${n}.ttf") format("truetype")}`).join('\n')}
 #sheet{position:absolute;left:-10000px;top:0;color-scheme:light}
 @page{size:letter;margin:.5in}
@@ -344,7 +344,7 @@ document.addEventListener('keydown', e => {
  bs[Math.max(0, Math.min(bs.length - 1, i + (e.key === 'ArrowRight' ? 1 : -1)))]?.focus();
 });
 
-// ---- Print: the same one-week-per-page sheet as schedule.pdf (scripts/sheet.mjs), with the filters above
+// ---- Print: the one-week-per-page sheet (scripts/sheet.mjs), with the filters above
 const sheetHtml = ${sheetHtml.toString()};
 const fitSheet = ${fitSheet.toString()};
 const SHEET_CSS = ${JSON.stringify(SHEET_CSS).replace(/</g, '\\u003c')};
@@ -389,7 +389,7 @@ document.getElementById('print').addEventListener('click', async () => {
 addEventListener('beforeprint', () => { if (!ready) { const root = buildSheet(); if (root) fit(root); } });
 addEventListener('afterprint', () => { ready = false; sheet?.remove(); sheet = null; });
 const pnote = () => { const now = nowParts(), f = filterText(now);
- document.getElementById('pnote').innerHTML = 'One week per page, next ' + (PRINT_DAYS / 7) + ' weeks' + (f ? ', <b>with your filters</b>' : '') + ' · <a href="schedule.pdf">Everything (PDF)</a>'; };
+ document.getElementById('pnote').innerHTML = 'One week per page, next ' + (PRINT_DAYS / 7) + ' weeks' + (f ? ', <b>with your filters</b>' : ''); };
 pnote(); document.addEventListener('click', e => { if (e.target.closest('.chip')) pnote(); });
 
 render();
