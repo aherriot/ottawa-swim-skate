@@ -53,16 +53,31 @@ const toIso = (mon, d) => { const m = MONTHS.indexOf(mon.toLowerCase()), y0 = +d
   return [y0 - 1, y0, y0 + 1].map(y => `${y}-${String(m + 1).padStart(2, '0')}-${String(+d).padStart(2, '0')}`)
     .sort((a, b) => Math.abs(D(a) - D(data.snapshot)) - Math.abs(D(b) - D(data.snapshot)))[0]; };
 const DRE = /(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday),?\s+(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2})/gi;
-const noticeDates = text => { const out = new Set();
-  for (const line of text.split(' | ')) { const ds = [...line.matchAll(DRE)].map(m => toIso(m[1], m[2]));
-    if (/ to /i.test(line) && ds.length === 2) for (let d = ds[0]; d <= ds[1]; d = addDays(d, 1)) out.add(d);
-    else if (/^until\b/i.test(line) && ds.length === 1) for (let d = data.snapshot; d <= ds[0]; d = addDays(d, 1)) out.add(d);
-    else ds.forEach(d => out.add(d)); }
-  return out; };
+const datesOf = line => { const ds = [...line.matchAll(DRE)].map(m => toIso(m[1], m[2])), out = [];
+  if (/ to /i.test(line) && ds.length === 2) { for (let d = ds[0]; d <= ds[1]; d = addDays(d, 1)) out.push(d); return out; }
+  if (/^until\b/i.test(line) && ds.length === 1) { for (let d = data.snapshot; d <= ds[0]; d = addDays(d, 1)) out.push(d); return out; }
+  return ds; };
+// split a notice block into per-date pieces: [heading] date line + the detail lines under it
+const segments = text => { const L = text.split(' | ').map(x => x.trim()).filter(Boolean), segs = []; let head = '', cur = null;
+  L.forEach((line, i) => { const ds = datesOf(line);
+    if (ds.length) { cur = { head, dates: ds, line, detail: [] }; segs.push(cur); head = ''; }
+    else if (i + 1 < L.length && datesOf(L[i + 1]).length) head = line;
+    else if (cur) cur.detail.push(line); else head = line; });
+  return segs; };
+const ACT = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'activities.json'), 'utf8'));
+const HIDDEN = Object.entries(ACT).filter(([k, v]) => !k.startsWith('_') && !v.show).map(([k]) => k.toLowerCase());
+const MD = /\b(january|february|march|april|may|june|july|august|september|october|november|december)\s+\d{1,2}\b/gi;
+const tidy = x => x.replace(DRE, '').replace(MD, '').replace(/^(?:[\s,.:–-]+|to\b|and\b|until\b)+/i, '').replace(/[\s,]+$/, '').trim();
+const HOURS = /^\d{1,2}(:\d\d)?\s*(am|pm)?\s*(to|–|-)\s*\d{1,2}(:\d\d)?\s*(am|pm)$/i;   // building opening hours, not drop-ins
 for (const f of facilities) { const seen = new Set();
-  for (const text of f.notices || []) {
-    const body = text.split(' | ').slice(1).join(' | ').toLowerCase(); if (seen.has(body)) continue; seen.add(body);
-    for (const d of noticeDates(text)) { const day = days.find(x => x.d === d); if (day) (day.c ||= []).push({ f: f.code, t: text.split(' | ') }); } } }
+  for (const text of f.notices || []) for (const g of segments(text)) {
+    const detail = tidy(g.detail.join(' ').trim() || g.line);
+    if (!detail || HOURS.test(detail) || /please see|see the|for more information/i.test(detail)) continue;
+    if (HIDDEN.some(h => detail.toLowerCase().startsWith(h))) continue;           // about an activity you hid
+    const head = tidy(g.head); const useHead = head && !/\d/.test(head) && !detail.toLowerCase().startsWith(head.toLowerCase().replace(/,.*/, ''));
+    const msg = (useHead ? head + ': ' : '') + detail.charAt(0).toUpperCase() + detail.slice(1);
+    for (const d of g.dates) { const key = d + '|' + detail.toLowerCase(); if (seen.has(key)) continue; seen.add(key);
+      const day = days.find(x => x.d === d); if (day) (day.c ||= []).push({ f: f.code, t: msg }); } } }
 
 const places = facilities.map(f => ({ c: f.code, s: f.short, n: f.name, ad: f.address || '', u: f.url || '',
   k: [...kindsOf(f)].filter(k => f.sessions.some(s => s.kind === k)),
@@ -152,8 +167,7 @@ details.s.now summary{background:color-mix(in srgb,var(--swim) 10%,transparent)}
 .more .links{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
 .more .links a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);text-decoration:none;font-weight:600;color:var(--ink)}
 .more code{font:12px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;display:block;background:var(--bg);padding:6px 8px;border-radius:6px;margin-top:4px}
-.cn{border-top:1px dashed var(--line);font-size:14px}.cn summary{display:block;min-height:0;padding:8px 16px;color:var(--ink);font-weight:600}
-.cn summary::before{content:"! ";color:var(--warn);font-weight:800}.cn div{padding:0 16px 10px;color:var(--mute)}.cn p{margin:2px 0}
+.cn{border-top:1px dashed var(--line);font-size:14px;padding:8px 16px;margin:0}.cn b::before{content:"! ";color:var(--warn)}
 .pdf{display:inline-flex;align-items:center;min-height:40px;margin-top:10px;padding:0 14px;border-radius:10px;background:#fff;color:#0b3d91;font-weight:700;text-decoration:none;font-size:15px}
 .notes{padding:8px 16px 12px;font-size:13px;color:var(--mute);border-top:1px dashed var(--line);font-style:italic}
 .places{margin-top:28px}
@@ -271,7 +285,7 @@ function render() {
    .map(n => n.t + ': ' + n.f.filter(c => !st.off.includes(c)).map(c => PLACE[c].s).join(', '));
   return '<section class="day' + (isToday ? ' today' : '') + '" id="d-' + d.d + '"><h2><span class="dn">' + l.n + '</span><span>' + l.w + ' <small>' + l.m + '</small></span>' + (isToday ? '<span class="tag">Today</span>' : d.d === nextDay(now.date) ? '<span class="tag">Tomorrow</span>' : '') + '</h2>' +
    (body || '<p class="empty">Nothing matches your filters.</p>') +
-   (d.c || []).filter(n => !st.off.includes(n.f)).map(n => '<details class="cn"><summary>City notice · ' + esc(PLACE[n.f].s) + '</summary><div>' + n.t.map(x => '<p>' + esc(x) + '</p>').join('') + '</div></details>').join('') +
+   (d.c || []).filter(n => !st.off.includes(n.f)).map(n => '<p class="cn"><b>City notice · ' + esc(PLACE[n.f].s) + '</b> ' + esc(n.t) + '</p>').join('') +
    (notes.length ? '<div class="notes">' + notes.map(esc).join(' · ') + '</div>' : '') + '</section>'; }).join('');
  spy();
 }

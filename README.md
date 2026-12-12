@@ -3,7 +3,35 @@
 Black-and-white, letter-size printout (one week per page) of City of Ottawa drop-in swimming and skating
 for Kanata, Stittsville, Carp, Bells Corners. One row per day; swims split into Morning / Afternoon / Evening, lane swims in their own am/pm columns, skating as one list per day.
 
-## Making a sheet (weekly routine)
+## One command: `npm run update` (cron-friendly)
+
+`scripts/update.sh` does everything and only publishes if every check passes:
+
+1. `fetch --unattended` saves the City pages. If a bot check appears it **stops** (exit code 3) and never tries
+   to get past it; run `npm run fetch` yourself, complete the check in the window, then `npm run update -- --no-fetch`.
+2. `parse`, then **`autodecide`**: new activity names are decided at once using the rules in
+   `config/activities.json` → `_rules` (no lane, aquafit, women-only, 50+/seniors, therapeutic, figure skating,
+   hockey/ice sports, hot tub, lessons). Anything else is **shown**, marked `"auto": true`. To remove one, set `"show": false`.
+3. `accept` applies **every** override suggested from City notices (added skates, cancellations, closures);
+   each is still checked word for word against the page by `parse`. To undo one, delete it from `config/overrides.json`.
+4. `parse` again (must be clean), `verify` for the next 35 days (nothing invented, nothing missing).
+5. PDF for the next 35 days → `site/schedule.pdf`; web page → `site/index.html`.
+6. `git commit` and `git push` (GitHub Pages redeploys).
+
+Options: `--no-fetch`, `--no-push`, `--days 42`. Example crontab line (`crontab -e`), 6 am daily:
+
+    0 6 * * * cd /path/to/ottawa-rec && scripts/update.sh >> out/update.log 2>&1
+
+The fetch opens a visible Chrome window, so run it while you're logged in to the Mac.
+
+## GitHub Pages
+
+`.github/workflows/pages.yml` runs on every push and daily at 5:15 am Ottawa time. It re-runs `verify` on
+the committed data, rebuilds `site/`, deploys it to Pages, and opens an issue if the saved schedules are more
+than 5 days old (closing it once fresh data is pushed). It does not fetch from ottawa.ca: the City's bot
+protection blocks unattended cloud runners, and this project doesn't try to get around it.
+
+## Step by step (what update does)
 
 1. `npm run fetch` — opens a visible Chrome window and saves each facility page to `snapshots/<today>/`
    (HTML, text, screenshot, `_manifest.json` with time saved + sha256). If a bot check appears, complete it
@@ -46,6 +74,7 @@ for Kanata, Stittsville, Carp, Bells Corners. One row per day; swims split into 
 hosted anywhere static (GitHub Pages, Netlify, Cloudflare Pages, any web server) or opened from disk.
 It uses the same `data/sessions.json` and the same merging/grouping rules as the PDF.
 
+- City notices (closures, cancellations, added skates) appear word for word on the days they apply to.
 - Opens on today (Ottawa time); past days are hidden, finished sessions today are greyed, current ones say "ON NOW".
 - Filters: Swim / Skate, ★ Free only, Kids-friendly (hides adult-only skates), Hide finished, and per place.
   Remembered on that device.
