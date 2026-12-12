@@ -162,7 +162,9 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
   // override's quotes appear word-for-word in this snapshot.
   const norm = x => x.replace(/\s+/g, ' ').toLowerCase();
   const used = [];
-  for (const o of OVR.filter(o => o.facility === f.code)) {
+  // Overrides for dates before this snapshot are history: their notice may since be reworded or gone
+  // (e.g. "until Sunday, December 13" read on Dec 12 no longer covers Dec 11). Skip them, don't fail.
+  for (const o of OVR.filter(o => o.facility === f.code && o.date >= snapDate)) {
     const missing = [o.dateQuote, o.quote].filter(q => !norm(pageText).includes(norm(q)));
     if (missing.length) { problems.push(`${f.code} override ${o.date} ${o.activity}: quote not found in snapshot: "${missing.join('", "')}" (notice changed or gone? re-check)`); continue; }
     // The quoted date text must actually cover o.date: "Monday, December 21", "Thursday, December 24 to Saturday, December 26",
