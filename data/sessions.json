@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-11",
+ "snapshot": "2026-12-12",
  "facilities": [
   {
    "code": "KLC",
@@ -9,13 +9,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
    "short": "Kanata Leisure",
    "snapshot": {
-    "dir": "snapshots/2026-12-11",
+    "dir": "snapshots/2026-12-12",
     "file": "kanata-leisure-centre-and-wave-pool.html",
-    "url": "https://ottawa.ca/en/recreation-and-parks/recreation-facilities/facility-listing/kanata-leisure-centre-and-wave-pool",
+    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
     "status": 200,
-    "savedAt": "2026-12-11T23:44:31.561Z",
-    "sha256": "cf360f363b8455560876125ba4cc7f6f0bd1e16a53473cabdaf5a180b917f479",
+    "savedAt": "2026-12-12T18:19:59.071Z",
+    "sha256": "24e4c024f20c844d432dfc558c0f1b1bcbb90d01c10302d0ac77e17815486cd4",
     "textChars": 1484
    },
    "coverage": [
@@ -4396,13 +4396,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
    "short": "Jack Charron",
    "snapshot": {
-    "dir": "snapshots/2026-12-11",
+    "dir": "snapshots/2026-12-12",
     "file": "jack-charron-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
     "status": 200,
-    "savedAt": "2026-12-11T23:55:25.405Z",
-    "sha256": "35483020d429142b90f4e643dd55a7fe1475f5ee32baef043b19677192b2b301",
+    "savedAt": "2026-12-12T18:20:05.000Z",
+    "sha256": "f9a20f32c266d050c0e4c4da64d8bbb080c542e938bca3ff3033e7737ef5f2b8",
     "textChars": 898
    },
    "coverage": [
@@ -5350,13 +5350,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
    "short": "Tony Graham",
    "snapshot": {
-    "dir": "snapshots/2026-12-11",
+    "dir": "snapshots/2026-12-12",
     "file": "tony-graham-recreation-complex-kanata.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
     "status": 200,
-    "savedAt": "2026-12-11T23:55:31.508Z",
-    "sha256": "5198be8007aed39e72454170d61284f18202d14b4c0958fff4328c377e73e8c6",
+    "savedAt": "2026-12-12T18:20:10.459Z",
+    "sha256": "75bc4ef7bd334ac3cf6dfbe75e2eb094b11c2bc1bf998bcbe5ff0022bc385336",
     "textChars": 1617
    },
    "coverage": [
@@ -6997,16 +6997,34 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
    "short": "Richcraft",
    "snapshot": {
-    "dir": "snapshots/2026-12-11",
+    "dir": "snapshots/2026-12-12",
     "file": "richcraft-recreation-complex-kanata.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
     "status": 200,
-    "savedAt": "2026-12-11T23:55:37.317Z",
-    "sha256": "8f1f81fdd6f4b6664f2a479211fdef30cb8c4155c1d20407303b3a8b50c036dc",
-    "textChars": 1957
+    "savedAt": "2026-12-12T18:20:16.135Z",
+    "sha256": "0ea62ee9aefbf48958fa92b730e2fa0dc01a983b2d0f17e351f76a593fc28b90",
+    "textChars": 1989
    },
    "coverage": [
+    {
+     "kind": "pool",
+     "from": "2026-12-21",
+     "to": "2026-12-27",
+     "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+     "dated": true,
+     "span": 7,
+     "closedDates": []
+    },
+    {
+     "kind": "pool",
+     "from": "2026-12-28",
+     "to": "2027-01-03",
+     "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+     "dated": true,
+     "span": 7,
+     "closedDates": []
+    },
     {
      "kind": "pool",
      "from": "2026-09-28",
@@ -7015,18 +7033,6 @@
      "dated": false,
      "span": 84,
      "closedDates": []
-    },
-    {
-     "kind": "pool",
-     "from": "2026-12-11",
-     "to": "2026-12-11",
-     "table": "notice: The pool and all pool programs are closed until further notice.",
-     "dated": true,
-     "span": 1,
-     "closedDates": [
-      "2026-12-11"
-     ],
-     "note": "pool closed \"until further notice\""
     },
     {
      "kind": "pool",
@@ -7054,19 +7060,9 @@
     }
    ],
    "notices": [
-    "Closure | until Sunday, December 13 | The pool and all pool programs are closed until further notice.",
-    "Schedule change | Thursday, December 10 | Badminton – Adult, 2 to 3 pm, cancelled | Open Gym – Youth, 3:30 to 4:30 pm, cancelled | Pickleball Intermediate Rotations – Adult, 11 am to noon, cancelled | Volleyball – Adult, cancelled"
+    "Closure | until Sunday, December 13 | The pool and all pool programs are closed until further notice. | Schedule change | Monday, December 21 to Sunday, January 3"
    ],
    "overrides": [
-    {
-     "facility": "RRC",
-     "action": "cancel-all",
-     "date": "2026-12-11",
-     "dateQuote": "until Sunday, December 13",
-     "quote": "The pool and all pool programs are closed until further notice.",
-     "kind": "pool",
-     "note": "pool closed \"until further notice\""
-    },
     {
      "facility": "RRC",
      "action": "cancel-all",
@@ -7087,6 +7083,462 @@
     }
    ],
    "sessions": [
+    {
+     "date": "2026-12-21",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 840,
+     "end": 960,
+     "time": "2–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+      "row": "Public Swim",
+      "col": "Monday, December 21",
+      "cell": "2 - 4 pm, 6 - 8 pm"
+     }
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1080,
+     "end": 1200,
+     "time": "6–8p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+      "row": "Public Swim",
+      "col": "Monday, December 21",
+      "cell": "2 - 4 pm, 6 - 8 pm"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 840,
+     "end": 960,
+     "time": "2–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+      "row": "Public Swim",
+      "col": "Tuesday, December 22",
+      "cell": "2 - 4 pm"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 840,
+     "end": 960,
+     "time": "2–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+      "row": "Public Swim",
+      "col": "Wednesday, December 23",
+      "cell": "2 - 4 pm, 6 - 8 pm"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1080,
+     "end": 1200,
+     "time": "6–8p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+      "row": "Public Swim",
+      "col": "Wednesday, December 23",
+      "cell": "2 - 4 pm, 6 - 8 pm"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+      "row": "Public Swim",
+      "col": "Sunday, December 27",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
+     "date": "2026-12-21",
+     "kind": "pool",
+     "type": "public swim - leisure pool",
+     "reserve": null,
+     "label": "Public - Leisure pool",
+     "style": "other",
+     "start": 510,
+     "end": 780,
+     "time": "8:30a–1p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+      "row": "Public Swim – Leisure pool",
+      "col": "Monday, December 21",
+      "cell": "8:30 am - 1 pm"
+     }
+    },
+    {
+     "date": "2026-12-22",
+     "kind": "pool",
+     "type": "public swim - leisure pool",
+     "reserve": null,
+     "label": "Public - Leisure pool",
+     "style": "other",
+     "start": 510,
+     "end": 780,
+     "time": "8:30a–1p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+      "row": "Public Swim – Leisure pool",
+      "col": "Tuesday, December 22",
+      "cell": "8:30 am - 1 pm"
+     }
+    },
+    {
+     "date": "2026-12-23",
+     "kind": "pool",
+     "type": "public swim - leisure pool",
+     "reserve": null,
+     "label": "Public - Leisure pool",
+     "style": "other",
+     "start": 510,
+     "end": 780,
+     "time": "8:30a–1p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+      "row": "Public Swim – Leisure pool",
+      "col": "Wednesday, December 23",
+      "cell": "8:30 am - 1 pm"
+     }
+    },
+    {
+     "date": "2026-12-24",
+     "kind": "pool",
+     "type": "public swim - leisure pool",
+     "reserve": null,
+     "label": "Public - Leisure pool",
+     "style": "other",
+     "start": 630,
+     "end": 780,
+     "time": "10:30a–1p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+      "row": "Public Swim – Leisure pool",
+      "col": "Thursday, December 24",
+      "cell": "10:30 am - 1 pm"
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "kind": "pool",
+     "type": "public swim - leisure pool",
+     "reserve": null,
+     "label": "Public - Leisure pool",
+     "style": "other",
+     "start": 510,
+     "end": 630,
+     "time": "8:30–10:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27",
+      "row": "Public Swim – Leisure pool",
+      "col": "Sunday, December 27",
+      "cell": "8:30 - 10:30 am"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 840,
+     "end": 960,
+     "time": "2–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim",
+      "col": "Monday, December 28",
+      "cell": "2 - 4 pm, 6 - 8 pm"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1080,
+     "end": 1200,
+     "time": "6–8p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim",
+      "col": "Monday, December 28",
+      "cell": "2 - 4 pm, 6 - 8 pm"
+     }
+    },
+    {
+     "date": "2026-12-29",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 840,
+     "end": 960,
+     "time": "2–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim",
+      "col": "Tuesday, December 29",
+      "cell": "2 - 4 pm"
+     }
+    },
+    {
+     "date": "2026-12-30",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 840,
+     "end": 960,
+     "time": "2–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim",
+      "col": "Wednesday, December 30",
+      "cell": "2 - 4 pm, 6 - 8 pm"
+     }
+    },
+    {
+     "date": "2026-12-30",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1080,
+     "end": 1200,
+     "time": "6–8p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim",
+      "col": "Wednesday, December 30",
+      "cell": "2 - 4 pm, 6 - 8 pm"
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim",
+      "col": "Saturday, January 2",
+      "cell": "1:30 - 4 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim",
+      "col": "Sunday, January 3",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "pool",
+     "type": "public swim - leisure pool",
+     "reserve": null,
+     "label": "Public - Leisure pool",
+     "style": "other",
+     "start": 510,
+     "end": 780,
+     "time": "8:30a–1p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim – Leisure pool",
+      "col": "Monday, December 28",
+      "cell": "8:30 am - 1 pm"
+     }
+    },
+    {
+     "date": "2026-12-29",
+     "kind": "pool",
+     "type": "public swim - leisure pool",
+     "reserve": null,
+     "label": "Public - Leisure pool",
+     "style": "other",
+     "start": 510,
+     "end": 780,
+     "time": "8:30a–1p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim – Leisure pool",
+      "col": "Tuesday, December 29",
+      "cell": "8:30 am - 1 pm"
+     }
+    },
+    {
+     "date": "2026-12-30",
+     "kind": "pool",
+     "type": "public swim - leisure pool",
+     "reserve": null,
+     "label": "Public - Leisure pool",
+     "style": "other",
+     "start": 510,
+     "end": 780,
+     "time": "8:30a–1p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim – Leisure pool",
+      "col": "Wednesday, December 30",
+      "cell": "8:30 am - 1 pm"
+     }
+    },
+    {
+     "date": "2026-12-31",
+     "kind": "pool",
+     "type": "public swim - leisure pool",
+     "reserve": null,
+     "label": "Public - Leisure pool",
+     "style": "other",
+     "start": 510,
+     "end": 780,
+     "time": "8:30a–1p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim – Leisure pool",
+      "col": "Thursday, December 31",
+      "cell": "8:30 am - 1 pm"
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "kind": "pool",
+     "type": "public swim - leisure pool",
+     "reserve": null,
+     "label": "Public - Leisure pool",
+     "style": "other",
+     "start": 510,
+     "end": 630,
+     "time": "8:30–10:30a",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim – Leisure pool",
+      "col": "Saturday, January 2",
+      "cell": "8:30 - 10:30 am Play Free"
+     }
+    },
+    {
+     "date": "2027-01-03",
+     "kind": "pool",
+     "type": "public swim - leisure pool",
+     "reserve": null,
+     "label": "Public - Leisure pool",
+     "style": "other",
+     "start": 510,
+     "end": 630,
+     "time": "8:30–10:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "row": "Public Swim – Leisure pool",
+      "col": "Sunday, January 3",
+      "cell": "8:30 - 10:30 am"
+     }
+    },
     {
      "date": "2026-10-02",
      "kind": "pool",
@@ -7260,6 +7712,25 @@
     },
     {
      "date": "2026-12-04",
+     "kind": "pool",
+     "type": "preschool swim - leisure pool only",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 630,
+     "time": "8:30–10:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - swim and aquafitness - September 28 to December 20",
+      "row": "Preschool swim - leisure pool only",
+      "col": "Friday",
+      "cell": "8:30 - 10:30 am"
+     }
+    },
+    {
+     "date": "2026-12-11",
      "kind": "pool",
      "type": "preschool swim - leisure pool only",
      "reserve": null,
@@ -7943,6 +8414,25 @@
      }
     },
     {
+     "date": "2026-12-11",
+     "kind": "pool",
+     "type": "public swim - leisure pool only",
+     "reserve": "not required",
+     "label": "Public (kids pool)",
+     "style": "pre",
+     "start": 690,
+     "end": 780,
+     "time": "11:30a–1p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - swim and aquafitness - September 28 to December 20",
+      "row": "Public swim - leisure pool only *Reservations not required.",
+      "col": "Friday",
+      "cell": "11:30 am - 1 pm, 3 - 4:30 pm"
+     }
+    },
+    {
      "date": "2026-12-18",
      "kind": "pool",
      "type": "public swim - leisure pool only",
@@ -8134,6 +8624,25 @@
     },
     {
      "date": "2026-12-04",
+     "kind": "pool",
+     "type": "public swim - leisure pool only",
+     "reserve": "not required",
+     "label": "Public (kids pool)",
+     "style": "pre",
+     "start": 900,
+     "end": 990,
+     "time": "3–4:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Richcraft Recreation Complex Kanata - swim and aquafitness - September 28 to December 20",
+      "row": "Public swim - leisure pool only *Reservations not required.",
+      "col": "Friday",
+      "cell": "11:30 am - 1 pm, 3 - 4:30 pm"
+     }
+    },
+    {
+     "date": "2026-12-11",
      "kind": "pool",
      "type": "public swim - leisure pool only",
      "reserve": "not required",
@@ -9453,13 +9962,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
    "short": "Mlacak",
    "snapshot": {
-    "dir": "snapshots/2026-12-11",
+    "dir": "snapshots/2026-12-12",
     "file": "john-g-mlacak-centre.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
     "status": 200,
-    "savedAt": "2026-12-11T23:55:44.327Z",
-    "sha256": "87f994ac984a2f4c32549b57097d26df9142cc9773ea37d592696b527fd72b87",
+    "savedAt": "2026-12-12T18:20:21.606Z",
+    "sha256": "05c201d133a1a5d962d1244f29b2a404ebdeb563d23ce5e6b25cec73187ee95a",
     "textChars": 1274
    },
    "coverage": [
@@ -10341,13 +10850,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
    "short": "Goulbourn",
    "snapshot": {
-    "dir": "snapshots/2026-12-11",
+    "dir": "snapshots/2026-12-12",
     "file": "cardelrec-recreation-complex-goulbourn.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
     "status": 200,
-    "savedAt": "2026-12-11T23:55:50.114Z",
-    "sha256": "68b1ede994f683390eb7bd849c5b564b1b18489350bdfb9a4140ffa1ba7b6411",
+    "savedAt": "2026-12-12T18:20:26.909Z",
+    "sha256": "364a08438d3a8f6e62c67404d4c63008845e044ad722f6401a244c78900db242",
     "textChars": 1905
    },
    "coverage": [
@@ -19548,13 +20057,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
    "short": "Johnny Leroux",
    "snapshot": {
-    "dir": "snapshots/2026-12-11",
+    "dir": "snapshots/2026-12-12",
     "file": "johnny-leroux-stittsville-community-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
     "status": 200,
-    "savedAt": "2026-12-11T23:55:56.142Z",
-    "sha256": "efe18fa70797406d9743f0b717ae2cfb5c8efd58c12ce86e3ee72e35ec71dc35",
+    "savedAt": "2026-12-12T18:20:32.753Z",
+    "sha256": "7801944aa97634340fa0d8f5884192e8f1659572c985352ae776f9589c17167c",
     "textChars": 935
    },
    "coverage": [],
@@ -19589,13 +20098,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
    "short": "Carp",
    "snapshot": {
-    "dir": "snapshots/2026-12-11",
+    "dir": "snapshots/2026-12-12",
     "file": "w-erskine-johnston-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
     "status": 200,
-    "savedAt": "2026-12-11T23:56:03.024Z",
-    "sha256": "2d481185301938948eabffca10ff7fdeb71c19ae90b2b42b6db8c76e1833d109",
+    "savedAt": "2026-12-12T18:20:38.309Z",
+    "sha256": "84b8d24810fa48f933affccdf4792b7d64c3759a3c5640eab9953ef8708ddd93",
     "textChars": 1001
    },
    "coverage": [
@@ -20956,13 +21465,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
    "short": "Bell Centennial",
    "snapshot": {
-    "dir": "snapshots/2026-12-11",
+    "dir": "snapshots/2026-12-12",
     "file": "bell-centennial-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
     "status": 200,
-    "savedAt": "2026-12-11T23:56:09.416Z",
-    "sha256": "3cdc6b46a65c7644585bee7ae455b1d42dca1aa0b9b28e1142389f4664d63344",
+    "savedAt": "2026-12-12T18:20:43.926Z",
+    "sha256": "d1f305d3b8ee4f8b8c8ee78366b3995f759bfa0b1b6ca0367d85daa107cf0567",
     "textChars": 989
    },
    "coverage": [

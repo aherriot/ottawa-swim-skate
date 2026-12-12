@@ -229,5 +229,12 @@
  "Ringette (10 to 14 years)": {
   "show": false,
   "decided": "you said 2026-12-11: ice sports: no (answered \"No hockey\", nothing selected)"
+ },
+ "Public Swim – Leisure pool": {
+  "show": true,
+  "kind": "pool",
+  "label": "Public - Leisure pool",
+  "auto": true,
+  "decided": "auto 2026-12-12: new, shown by default (seen at RRC, e.g. \"8:30 am - 1 pm\"); set show:false to remove"
  }
 }
