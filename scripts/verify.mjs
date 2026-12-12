@@ -45,6 +45,72 @@ for (const f of data.facilities) {
     if (!new RegExp(`(^|[^\\d:])${startTxt}(?![\\d])`, 'i').test(s.src.cell)) fails.push(`${where}: start ${startTxt} not written in cell "${s.src.cell}"`);
   }
 }
-console.log(`verified ${checked} sessions between ${FROM} and ${TO} against raw HTML: ${fails.length} failures`);
+console.log(`1. Nothing invented: checked ${checked} sessions between ${FROM} and ${TO} against raw HTML: ${fails.length} failures`);
 fails.slice(0, 40).forEach(x => console.log('  FAIL', x));
-process.exitCode = fails.length ? 1 : 0;
+
+// ---------------------------------------------------------------------------------------------
+// 2. Nothing missing: read every table in the raw HTML with plain regexes (no browser, no parse.mjs
+// code), work out which dates each cell covers, count the time slots each wanted activity should
+// produce per facility/date, apply the quoted overrides, and compare with data/sessions.json.
+const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'facilities.json'), 'utf8'));
+const ACT = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'activities.json'), 'utf8'));
+const OVR = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'overrides.json'), 'utf8')).overrides;
+const simple = n => n.replace(/\*?\s*reservations?\s+(not\s+)?required\.?\s*$/i, '').toLowerCase()
+  .replace(/[–—-]/g, ' ').replace(/pick\s*up/g, 'pickup').replace(/(\d)\s*\+/g, '$1+').replace(/\s+/g, ' ').trim();
+const actOf = n => Object.entries(ACT).find(([k]) => !k.startsWith('_') && simple(k) === simple(n))?.[1];
+const MONTHS = ['january','february','march','april','may','june','july','august','september','october','november','december'];
+const snap = data.snapshot;
+const toIso = (mon, d) => { const m = MONTHS.indexOf(mon.toLowerCase()); const y0 = +snap.slice(0, 4);
+  return [y0 - 1, y0, y0 + 1].map(y => `${y}-${String(m + 1).padStart(2, '0')}-${String(+d).padStart(2, '0')}`)
+    .sort((a, b) => Math.abs(new Date(a) - new Date(snap)) - Math.abs(new Date(b) - new Date(snap)))[0]; };
+const txt = h => h.replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&[#\w]+;/g, e => ENT[e] ?? ' ').replace(/\s+/g, ' ').trim();
+const addD = (d, n) => new Date(new Date(d + 'T12:00:00Z').getTime() + n * 864e5).toISOString().slice(0, 10);
+
+const expected = new Map(), missing = [];
+const bump = (k, n) => expected.set(k, (expected.get(k) || 0) + n);
+for (const f of CFG.facilities.filter(f => !f.exclude)) {
+  const fd = data.facilities.find(x => x.code === f.code); if (!fd) { missing.push(`${f.code}: not in sessions.json at all`); continue; }
+  const html = fs.readFileSync(path.join(ROOT, fd.snapshot.dir, fd.snapshot.file), 'utf8');
+  const tables = [...html.matchAll(/<table[\s\S]*?<\/table>/gi)].map(m => m[0]).map(t => ({
+    caption: txt((t.match(/<caption[^>]*>([\s\S]*?)<\/caption>/i) || [, ''])[1]),
+    rows: [...t.matchAll(/<tr[\s\S]*?<\/tr>/gi)].map(r => [...r[0].matchAll(/<t[hd][^>]*>([\s\S]*?)<\/t[hd]>/gi)].map(c => txt(c[1]))) }));
+  // dates per column
+  const parsed = tables.map(t => {
+    const head = t.rows[0] || [];
+    const dated = head.slice(1).map(h => h.match(/^\w+day,?\s+(\w+)\s+(\d{1,2})$/i));
+    let cols = null, isDated = false;
+    if (head.length > 1 && dated.every(Boolean)) { cols = dated.map(m => [toIso(m[1], m[2])]); isDated = true; }
+    else { const r = t.caption.match(/(\w+)\s+(\d{1,2})(?:,\s*\d{4})?\s+to\s+(?:(\w+)\s+)?(\d{1,2})(?:,\s*\d{4})?\s*$/i);
+      if (r && MONTHS.includes(r[1].toLowerCase())) { const a = toIso(r[1], r[2]); let b = toIso(r[3] || r[1], r[4]); if (b < a) b = b.replace(/^\d{4}/, y => +y + 1);
+        cols = head.slice(1).map(h => { const w = WD.indexOf(h.trim().toLowerCase()); const out = [];
+          for (let d = a; d <= b; d = addD(d, 1)) if (WD[new Date(d + 'T12:00:00Z').getUTCDay()] === WD[w]) out.push(d); return out; }); } }
+    return { ...t, cols, isDated };
+  }).filter(t => t.cols);
+  // a date-specific table replaces weekly tables for that kind on its dates
+  const datedCovers = (kind, d) => parsed.some(t => t.isDated && t.cols.flat().includes(d) && t.rows.slice(1).some(r => actOf(r[0])?.kind === kind && actOf(r[0])?.show));
+  for (const t of parsed) for (const r of t.rows.slice(1)) {
+    const a = actOf(r[0]); if (!a?.show) continue;
+    r.slice(1).forEach((cell, ci) => {
+      if (!cell || /^n\/?a$/i.test(cell)) return;
+      const n = cell.replace(/play free/ig, '').split(',').filter(x => /\d|noon/i.test(x)).length;
+      for (const d of t.cols[ci] || []) if (d >= FROM && d <= TO && (t.isDated || !datedCovers(a.kind, d))) bump(`${f.code}|${d}|${a.kind}|${simple(r[0])}`, n);
+    });
+  }
+  // quoted overrides
+  for (const o of OVR.filter(o => o.facility === f.code && o.date >= FROM && o.date <= TO)) {
+    if (o.action === 'cancel-all') for (const k of [...expected.keys()]) { const [c, d, kind] = k.split('|'); if (c === f.code && d === o.date && (o.kind === 'all' || o.kind === kind)) expected.set(k, 0); }
+    if (o.action === 'add' && actOf(o.activity)?.show) bump(`${f.code}|${o.date}|${actOf(o.activity).kind}|${simple(o.activity)}`, 1);
+    if (o.action === 'cancel' && actOf(o.activity)?.show) { const k = `${f.code}|${o.date}|${actOf(o.activity).kind}|${simple(o.activity)}`; if (expected.has(k)) expected.set(k, o.time ? expected.get(k) - 1 : 0); }
+  }
+}
+const actual = new Map();
+for (const f of data.facilities) for (const s of f.sessions.filter(s => s.date >= FROM && s.date <= TO)) {
+  const k = `${f.code}|${s.date}|${s.kind}|${simple(s.src.row)}`; actual.set(k, (actual.get(k) || 0) + 1); }
+for (const k of new Set([...expected.keys(), ...actual.keys()])) {
+  const e = expected.get(k) || 0, a = actual.get(k) || 0;
+  if (e !== a) missing.push(`${k.replace(/\|/g, ' ')}: page has ${e}, sheet data has ${a}`);
+}
+const totalExp = [...expected.values()].reduce((a, b) => a + b, 0);
+console.log(`2. Nothing missing: raw HTML implies ${totalExp} sessions between ${FROM} and ${TO}; data has ${checked}: ${missing.length} mismatches`);
+missing.slice(0, 40).forEach(x => console.log('  MISSING/EXTRA', x));
+process.exitCode = fails.length || missing.length ? 1 : 0;

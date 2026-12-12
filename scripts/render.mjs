@@ -30,6 +30,11 @@ const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'sessions.json')
 const facilities = data.facilities;
 if (!facilities.some(f => f.coverage.some(c => c.from <= TO && c.to >= FROM))) {
   console.error(`No saved schedule covers ${FROM} to ${TO} (snapshot ${data.snapshot}). Run \`npm run fetch\` and \`npm run parse\` first, or check the dates.`); process.exit(1); }
+// staleness: the City posts cancellations and added sessions days ahead, so old snapshots go stale
+const TODAY = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toronto' });
+const AGE = Math.round((new Date(TODAY) - new Date(data.snapshot)) / 864e5);
+const STALE = AGE > 5;
+if (STALE) console.warn(`!! Schedules were saved ${AGE} days ago (${data.snapshot}). Run \`npm run fetch\` then \`npm run parse\` for current changes; the sheet will say it is out of date.`);
 const nameOf = code => facilities.find(f => f.code === code)?.short || code;
 
 // ---- times: the column says morning/afternoon/evening, so no am/pm
@@ -125,6 +130,7 @@ const page = wk => {
   <div class="ttl"><span class="h">Swim &amp; Skate</span><span class="r">${rangeTitle(wk)}, ${D(wk.at(-1).date).getUTCFullYear()}</span></div>
   <div class="sub">City of Ottawa drop-ins · Kanata · Stittsville · Carp · Bells Corners<br>Schedules saved ${esc(data.snapshot)} · they change, so check ottawa.ca before you go</div>
 </header>
+${STALE ? `<div class="stale">These schedules were saved ${AGE} days before printing (${esc(data.snapshot)}). Recent cancellations may be missing.</div>` : ''}
 <div class="key">
   <span>${ICON.pool} Swim</span><span>${ICON.rink} Skate</span>
   <span class="kfree"><b>★</b> Free with kids (Play Free)</span><span><i>†</i> Reserve a spot online</span>
@@ -156,6 +162,7 @@ header { display: flex; justify-content: space-between; align-items: flex-end; p
 .ttl .r { font-size: 2em; font-weight: 400; }
 .sub { text-align: right; font-size: .78em; line-height: 1.35; color: #222; }
 
+.stale { margin-top: .35em; padding: .2em .5em; border: 2px solid #000; font-weight: 700; font-size: .9em; }
 .key { display: flex; flex-wrap: wrap; gap: .2em 1.4em; align-items: center; font-size: .85em; padding: .45em 0 .5em; }
 .key span { display: inline-flex; align-items: center; gap: .3em; }
 .key .kfree { background: #e3e3e3; padding: 0 .4em; }

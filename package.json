@@ -8,7 +8,8 @@
     "fetch": "node scripts/fetch.mjs",
     "parse": "node scripts/parse.mjs",
     "verify": "node scripts/verify.mjs",
-    "render": "node scripts/render.mjs"
+    "render": "node scripts/render.mjs",
+    "accept": "node scripts/accept.mjs"
   },
   "keywords": [],
   "author": "",

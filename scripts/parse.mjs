@@ -38,6 +38,7 @@ function mdToIso(month, day) {
   return [base - 1, base, base + 1].map(y => `${y}-${pad(m + 1)}-${pad(+day)}`)
     .sort((a, b) => Math.abs(new Date(a) - new Date(snapDate)) - Math.abs(new Date(b) - new Date(snapDate)))[0];
 }
+const fmtMin2 = m => `${Math.floor(m / 60) % 12 || 12}${m % 60 ? ':' + String(m % 60).padStart(2, '0') : ''}${m < 720 ? 'am' : 'pm'}`;
 const weekdayOf = iso => WEEK[(new Date(iso + 'T12:00:00Z').getUTCDay() + 6) % 7];
 const addDays = (iso, n) => new Date(new Date(iso + 'T12:00:00Z').getTime() + n * 864e5).toISOString().slice(0, 10);
 
@@ -197,6 +198,90 @@ await browser.close();
 fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'data', 'sessions.json'), JSON.stringify({ snapshot: snapDate, facilities }, null, 1));
 
+// ---- suggested overrides: read the notices outside the tables and propose overrides in the same
+// quoted format as config/overrides.json. Nothing is applied until accepted (npm run accept).
+const DATE_RE = /(monday|tuesday|wednesday|thursday|friday|saturday|sunday),?\s+(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2})/gi;
+const datesIn = (line) => { // every date a line refers to: single, "A to B", "A and B", "until B"
+  const ds = [...line.matchAll(DATE_RE)].map(x => mdToIso(x[2], x[3]));
+  if (/^until\b/i.test(line) && ds.length === 1) { const out = []; for (let d = snapDate; d <= ds[0]; d = addDays(d, 1)) out.push(d); return out; }
+  if (/ to /i.test(line) && ds.length === 2) { const out = []; for (let d = ds[0]; d <= ds[1]; d = addDays(d, 1)) out.push(d); return out; }
+  return ds;
+};
+const suggested = [];
+const already = o => OVR.some(x => x.facility === o.facility && x.action === o.action && x.date === o.date && canon(x.activity || '') === canon(o.activity || '') && (x.kind || '') === (o.kind || ''));
+for (const f of facilities) {
+  for (const block of f.notices) {
+    const lines = block.split(' | ');
+    let dateLine = null, dates = [], adding = false, prev = null;
+    for (const line of lines) {
+      if (/added/i.test(line) && !DATE_RE.test(line)) { adding = true; prev = line; DATE_RE.lastIndex = 0; continue; }
+      DATE_RE.lastIndex = 0;
+      if (/cancellations?|schedule changes?/i.test(line) && line.length < 40) { adding = false; prev = line; continue; }
+      const ds = datesIn(line); DATE_RE.lastIndex = 0;
+      const push = o => { if (o.date >= snapDate && !already(o) && !suggested.some(x => JSON.stringify(x) === JSON.stringify(o))) suggested.push(o); };
+      // "Thursday, December 24 to Saturday, December 26, closed" / "Friday, January 1, closed"
+      if (ds.length && /,\s*closed\.?$/i.test(line)) {
+        const dq = line.replace(/,\s*closed\.?$/i, '');
+        for (const d of ds) push({ facility: f.code, action: 'cancel-all', date: d, kind: 'all', dateQuote: dq, quote: line, suggested: true });
+        prev = line; continue;
+      }
+      if (ds.length) { dateLine = line; dates = ds; prev = line; continue; }
+      // "The pool and all pool programs are closed until further notice." under "until <date>"
+      if (dateLine && /pool.*closed/i.test(line)) {
+        for (const d of dates) push({ facility: f.code, action: 'cancel-all', date: d, kind: 'pool', dateQuote: dateLine, quote: line, note: 'pool closed (City notice)', suggested: true });
+        prev = line; continue;
+      }
+      if (!dateLine) { prev = line; continue; }
+      const quote = `${prev} ${line}`;
+      // "All drop-in skating and ice sports, cancelled." / "All drop-in skating, cancelled"
+      if (/^all drop-in (skating|swim)/i.test(line) && /cancell?ed/i.test(line)) {
+        for (const d of dates) push({ facility: f.code, action: 'cancel-all', date: d, kind: /skat/i.test(line) ? 'rink' : 'pool', dateQuote: dateLine, quote, suggested: true });
+        prev = line; continue;
+      }
+      // "Hockey 60+, cancelled" / "Aquafit, 9:30 to 10:30 am, cancelled" / added: "Family Skate, noon to 12:50 pm"
+      const m = line.match(/^(.+?)(?:,\s*([^,]*\d[^,]*|noon[^,]*))?(,\s*cancell?ed\.?)?\s*$/i);
+      if (m) {
+        const act = actFor(m[1].trim());
+        if (act?.show) {
+          for (const d of dates) {
+            if (m[3]) push({ facility: f.code, action: 'cancel', date: d, activity: m[1].trim(), ...(m[2] ? { time: m[2].trim() } : {}), dateQuote: dateLine, quote, suggested: true });
+            else if (adding && m[2]) push({ facility: f.code, action: 'add', date: d, activity: m[1].trim(), time: m[2].trim(), dateQuote: dateLine, quote, suggested: true });
+          }
+        } else if (!act && (m[3] || adding) && guessKind(m[1], '') !== '?') pendingNote(m[1].trim(), f.code, line);
+      }
+      prev = line;
+    }
+  }
+}
+fs.writeFileSync(path.join(ROOT, 'out', 'suggested-overrides.json'), JSON.stringify({ snapshot: snapDate, overrides: suggested }, null, 1));
+
+// ---- history + diff against the previous snapshot (only dates from this snapshot onward matter)
+const HIST = path.join(ROOT, 'data', 'history'); fs.mkdirSync(HIST, { recursive: true });
+fs.writeFileSync(path.join(HIST, snapDate + '.json'), JSON.stringify({ snapshot: snapDate, facilities }, null, 1));
+const prevFile = fs.readdirSync(HIST).filter(x => x.endsWith('.json') && x < snapDate + '.json').sort().at(-1);
+let changes = null;
+if (prevFile) {
+  const prevData = JSON.parse(fs.readFileSync(path.join(HIST, prevFile), 'utf8'));
+  const keyOf = (f, x) => `${x.date} ${f.code} ${x.kind} ${x.label} ${x.start}-${x.end}${x.free ? ' free' : ''}`;
+  const show = (code, x) => `${weekdayOf(x.date).slice(0, 3)} ${x.date} · ${code} · ${x.label} ${fmtMin2(x.start)}–${fmtMin2(x.end)}${x.free ? ' ★' : ''}`;
+  const index = d => new Map(d.facilities.flatMap(f => f.sessions.filter(x => x.date >= snapDate).map(x => [keyOf(f, x), show(f.code, x)])));
+  const before = index(prevData), after = index({ facilities });
+  const covKey = d => new Set(d.facilities.flatMap(f => f.coverage.filter(c => c.to >= snapDate && !c.table.startsWith('notice')).map(c => `${f.code} ${c.kind}: "${c.table}"`)));
+  const cb = covKey(prevData), ca = covKey({ facilities });
+  const noticesKey = d => new Set(d.facilities.flatMap(f => (f.notices || []).map(n => `${f.code}: ${n}`)));
+  const nb = noticesKey(prevData), na2 = noticesKey({ facilities });
+  changes = { since: prevFile.replace('.json', ''),
+    added: [...after].filter(([k]) => !before.has(k)).map(([, v]) => v).sort(),
+    removed: [...before].filter(([k]) => !after.has(k)).map(([, v]) => v).sort(),
+    newTables: [...ca].filter(k => !cb.has(k)), goneTables: [...cb].filter(k => !ca.has(k)),
+    newNotices: [...na2].filter(k => !nb.has(k)), goneNotices: [...nb].filter(k => !na2.has(k)) };
+  let cm = `# Changes since ${changes.since} (for dates from ${snapDate})\n\n`;
+  for (const [t, l] of [['Sessions added', changes.added], ['Sessions removed', changes.removed], ['Schedule tables newly posted', changes.newTables],
+    ['Schedule tables no longer on the page', changes.goneTables], ['New notices', changes.newNotices], ['Notices removed', changes.goneNotices]])
+    cm += `## ${t} (${l.length})\n${l.map(x => '- ' + x).join('\n') || '- none'}\n\n`;
+  fs.writeFileSync(path.join(ROOT, 'out', 'changes.md'), cm);
+}
+
 // ---- audit report: every session with the exact source cell
 const fmtMin = m => `${pad(Math.floor(m / 60))}:${pad(m % 60)}`;
 let md = `# Audit: ${snapDate}\n\nEvery session on the sheet, with the table cell it came from.\n\n`;
@@ -222,8 +307,11 @@ fs.writeFileSync(path.join(ROOT, 'out', 'new-activities.md'), na);
 
 const n = facilities.reduce((a, f) => a + f.sessions.length, 0);
 console.log(`${facilities.length} facilities, ${n} dated sessions -> data/sessions.json, out/audit.md`);
-const allNotices = facilities.flatMap(f => f.notices.map(n => `${f.code}: ${n}`));
-if (allNotices.length) console.log(`\n${allNotices.length} notices outside tables (check each is handled in config/overrides.json):\n  ` + allNotices.join('\n  '));
+if (suggested.length) console.log(`\n${suggested.length} SUGGESTED overrides from notices on the pages (not applied; review out/suggested-overrides.json, then \`npm run accept\`):\n  ` +
+  suggested.map(o => `${o.facility} ${o.action} ${o.date} ${o.activity || o.kind}${o.time ? ' ' + o.time : ''}  ← "${o.quote}"`).join('\n  '));
+else console.log('\nNotices outside tables: all already handled in config/overrides.json (or not about swim/skate).');
+if (changes) { const c = changes;
+  console.log(`\nChanges since ${c.since}: +${c.added.length} / -${c.removed.length} sessions, ${c.newTables.length} new tables, ${c.newNotices.length} new notices (see out/changes.md)`); }
 if (pending.size) console.log(`\n${pending.size} NEW activity names need a yes/no (see out/new-activities.md):\n  ` + [...pending.values()].map(e => `${e.name} (${[...e.where].join(', ')})`).join('\n  '));
 if (warnings.length) console.log(`\n${warnings.length} SUSPICIOUS times (printed with ?):\n  ` + warnings.join('\n  '));
 if (problems.length) { console.error(`\n${problems.length} PROBLEMS:\n  ` + problems.join('\n  ')); process.exitCode = 1; }
