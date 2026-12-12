@@ -304,6 +304,7 @@ na += `## New: decide yes/no (add to config/activities.json)\n${pending.size ? [
 na += `## Already decided\n${Object.entries(ACT).filter(([k]) => !k.startsWith('_')).map(([k, v]) => `- ${v.show ? 'SHOW' : 'hide'}: ${k} (${v.decided || ''})`).join('\n')}\n\n`;
 na += `## Skipped as not swimming/skating (tell me if any should count)\n${[...skipped.values()].filter(e => !actFor(e.name)).map(e => `- ${e.name} (${[...e.where].join(', ')})`).join('\n') || '- none'}\n`;
 fs.writeFileSync(path.join(ROOT, 'out', 'new-activities.md'), na);
+fs.writeFileSync(path.join(ROOT, 'out', 'pending-activities.json'), JSON.stringify([...pending.values()].map(e => ({ name: e.name, kind: e.kind, where: [...e.where], example: e.example })), null, 1));
 
 const n = facilities.reduce((a, f) => a + f.sessions.length, 0);
 console.log(`${facilities.length} facilities, ${n} dated sessions -> data/sessions.json, out/audit.md`);

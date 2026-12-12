@@ -23,6 +23,7 @@ fs.mkdirSync(OUT, { recursive: true });
 const mode = process.argv[2] || 'fetch';
 const PAUSE_MS = 4000; // polite, human-ish pace between pages
 
+const UNATTENDED = process.argv.includes('--unattended');
 const rl = readline.createInterface({ input: process.stdin, output: process.stdout });
 const ctx = await chromium.launchPersistentContext(path.join(ROOT, '.browser-profile'),
   { channel: 'chrome', headless: false, viewport: { width: 1280, height: 900 } });
@@ -36,6 +37,8 @@ async function open(url) {
   const resp = await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 90000 });
   await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {});
   while (await isBlocked()) {
+    // unattended (cron): never try to get past a bot check; stop and let a person run `npm run fetch`
+    if (UNATTENDED) { console.error(`BOT CHECK on ${url}: stopping. Run \`npm run fetch\` yourself to complete it.`); await ctx.close(); process.exit(3); }
     await rl.question(`\n>> Bot check on ${url}\n   Complete it in the Chrome window, wait for the real page, then press Enter here... `);
     await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {});
   }

@@ -1,3 +1,4 @@
 node_modules/
 .browser-profile/
 out/
+.DS_Store

@@ -47,6 +47,23 @@ const days = dates.map(date => {
   return out;
 });
 
+// City notices outside the tables (added/cancelled sessions, closures), shown word for word on each day they mention.
+const MONTHS = ['january','february','march','april','may','june','july','august','september','october','november','december'];
+const toIso = (mon, d) => { const m = MONTHS.indexOf(mon.toLowerCase()), y0 = +data.snapshot.slice(0, 4);
+  return [y0 - 1, y0, y0 + 1].map(y => `${y}-${String(m + 1).padStart(2, '0')}-${String(+d).padStart(2, '0')}`)
+    .sort((a, b) => Math.abs(D(a) - D(data.snapshot)) - Math.abs(D(b) - D(data.snapshot)))[0]; };
+const DRE = /(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday),?\s+(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2})/gi;
+const noticeDates = text => { const out = new Set();
+  for (const line of text.split(' | ')) { const ds = [...line.matchAll(DRE)].map(m => toIso(m[1], m[2]));
+    if (/ to /i.test(line) && ds.length === 2) for (let d = ds[0]; d <= ds[1]; d = addDays(d, 1)) out.add(d);
+    else if (/^until\b/i.test(line) && ds.length === 1) for (let d = data.snapshot; d <= ds[0]; d = addDays(d, 1)) out.add(d);
+    else ds.forEach(d => out.add(d)); }
+  return out; };
+for (const f of facilities) { const seen = new Set();
+  for (const text of f.notices || []) {
+    const body = text.split(' | ').slice(1).join(' | ').toLowerCase(); if (seen.has(body)) continue; seen.add(body);
+    for (const d of noticeDates(text)) { const day = days.find(x => x.d === d); if (day) (day.c ||= []).push({ f: f.code, t: text.split(' | ') }); } } }
+
 const places = facilities.map(f => ({ c: f.code, s: f.short, n: f.name, ad: f.address || '', u: f.url || '',
   k: [...kindsOf(f)].filter(k => f.sessions.some(s => s.kind === k)),
   notes: [...new Set(f.coverage.filter(c => c.note).map(c => c.note))] }));
@@ -135,6 +152,9 @@ details.s.now summary{background:color-mix(in srgb,var(--swim) 10%,transparent)}
 .more .links{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
 .more .links a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);text-decoration:none;font-weight:600;color:var(--ink)}
 .more code{font:12px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;display:block;background:var(--bg);padding:6px 8px;border-radius:6px;margin-top:4px}
+.cn{border-top:1px dashed var(--line);font-size:14px}.cn summary{display:block;min-height:0;padding:8px 16px;color:var(--ink);font-weight:600}
+.cn summary::before{content:"! ";color:var(--warn);font-weight:800}.cn div{padding:0 16px 10px;color:var(--mute)}.cn p{margin:2px 0}
+.pdf{display:inline-flex;align-items:center;min-height:40px;margin-top:10px;padding:0 14px;border-radius:10px;background:#fff;color:#0b3d91;font-weight:700;text-decoration:none;font-size:15px}
 .notes{padding:8px 16px 12px;font-size:13px;color:var(--mute);border-top:1px dashed var(--line);font-style:italic}
 .places{margin-top:28px}
 .places h2,.about h2{font-size:22px;margin:0 0 10px}
@@ -154,6 +174,7 @@ details.s.now summary{background:color-mix(in srgb,var(--swim) 10%,transparent)}
  <p class="sub">City of Ottawa drop-ins · Kanata · Stittsville · Carp · Bells Corners</p>
  <p class="sub" id="saved"></p>
  <div class="stale hidden" id="stale"></div>
+ <a class="pdf" href="schedule.pdf">Printable PDF (one week per page)</a>
 </div></header>
 <div class="bar"><div class="wrap">
  <div class="filters" role="toolbar" aria-label="Filters">
@@ -250,6 +271,7 @@ function render() {
    .map(n => n.t + ': ' + n.f.filter(c => !st.off.includes(c)).map(c => PLACE[c].s).join(', '));
   return '<section class="day' + (isToday ? ' today' : '') + '" id="d-' + d.d + '"><h2><span class="dn">' + l.n + '</span><span>' + l.w + ' <small>' + l.m + '</small></span>' + (isToday ? '<span class="tag">Today</span>' : d.d === nextDay(now.date) ? '<span class="tag">Tomorrow</span>' : '') + '</h2>' +
    (body || '<p class="empty">Nothing matches your filters.</p>') +
+   (d.c || []).filter(n => !st.off.includes(n.f)).map(n => '<details class="cn"><summary>City notice · ' + esc(PLACE[n.f].s) + '</summary><div>' + n.t.map(x => '<p>' + esc(x) + '</p>').join('') + '</div></details>').join('') +
    (notes.length ? '<div class="notes">' + notes.map(esc).join(' · ') + '</div>' : '') + '</section>'; }).join('');
  spy();
 }

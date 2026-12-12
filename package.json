@@ -10,7 +10,9 @@
     "verify": "node scripts/verify.mjs",
     "render": "node scripts/render.mjs",
     "accept": "node scripts/accept.mjs",
-    "web": "node scripts/web.mjs"
+    "web": "node scripts/web.mjs",
+    "update": "scripts/update.sh",
+    "autodecide": "node scripts/autodecide.mjs"
   },
   "keywords": [],
   "author": "",

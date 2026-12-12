@@ -1,5 +1,43 @@
 {
- "_comment": "Your decisions about each activity name as the City writes it. show:true puts it on the sheet. New names found by parse.mjs are listed in out/new-activities.md until you decide.",
+ "_comment": "Your decisions about each activity name as the City writes it. show:true puts it on the sheet. New names are decided automatically by scripts/autodecide.mjs: hidden if a _rules entry matches, otherwise shown, marked \"auto\": true. Set show:false to remove one.",
+ "_rules": [
+  {
+   "match": "lane",
+   "why": "no lane swims"
+  },
+  {
+   "match": "aqua",
+   "why": "no aquafit"
+  },
+  {
+   "match": "wom[ae]n",
+   "why": "no women-only swims"
+  },
+  {
+   "match": "50\\s*\\+|60\\s*\\+|55\\s*\\+|senior|older",
+   "why": "nothing for older adults / seniors only"
+  },
+  {
+   "match": "therap|alternate|adapted",
+   "why": "no therapeutic or alternate-needs swims"
+  },
+  {
+   "match": "figure",
+   "why": "no figure skating"
+  },
+  {
+   "match": "hockey|stick|puck|ringette|shinny|ice sport|broomball",
+   "why": "no hockey or ice sports"
+  },
+  {
+   "match": "hot tub|sauna|whirlpool|steam",
+   "why": "no hot tub or sauna"
+  },
+  {
+   "match": "lesson|class|camp|club",
+   "why": "programs, not drop-in"
+  }
+ ],
  "Public swim": {
   "show": true,
   "kind": "pool",
