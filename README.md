@@ -34,7 +34,7 @@ also run it yourself (e.g. if ottawa.ca starts refusing the GitHub runner):
 
 Options: `--no-fetch`, `--no-push`, `--days 42`.
 
-The PDF uses Avenir Next Condensed / DIN Condensed where installed (Macs) and otherwise the bundled
+The PDF (and the web page's printout) uses Avenir Next Condensed / DIN Condensed where installed (Macs) and otherwise the bundled
 Barlow Condensed in `fonts/` (SIL Open Font License), which fits the pages the same way.
 
 ## Step by step (what update does)
@@ -76,9 +76,14 @@ Barlow Condensed in `fonts/` (SIL Open Font License), which fits the pages the s
 
 ## Web version (`site/index.html`)
 
-`npm run web` builds one self-contained HTML file: no external scripts, fonts or requests, so it can be
-hosted anywhere static (GitHub Pages, Netlify, Cloudflare Pages, any web server) or opened from disk.
-It uses the same `data/sessions.json` and the same merging/grouping rules as the PDF.
+`npm run web` builds one HTML file with no external scripts or requests, so it can be hosted anywhere static
+(GitHub Pages, Netlify, Cloudflare Pages, any web server) or opened from disk. It uses the same
+`data/sessions.json` and the same merging/grouping rules as the PDF.
+
+- **Print or save as PDF** prints the same one-week-per-page sheet as `schedule.pdf`, for the next 5 weeks,
+  with the filters you have on (the sheet says what was left out). Ctrl/Cmd+P does the same. Both use
+  `scripts/sheet.mjs`, so a layout change there changes the PDF and the printout together. Macs print in
+  Avenir Next Condensed; elsewhere the page loads Barlow Condensed from `site/fonts/` (copied by `npm run web`).
 
 - City notices (closures, cancellations, added skates) appear word for word on the days they apply to.
 - Opens on today (Ottawa time); past days are hidden, finished sessions today are greyed, current ones say "ON NOW".

@@ -1,10 +1,12 @@
 // Build an interactive, self-contained web page (site/index.html) from data/sessions.json.
-// Mobile first, works on desktop. No external scripts, fonts or requests: host the one file anywhere.
+// Mobile first, works on desktop. No external scripts or requests; its Print button lays out the same sheet as
+// the PDF (scripts/sheet.mjs) with the viewer's filters, using site/fonts/ only where Avenir Next Condensed is missing.
 // Usage: node scripts/web.mjs [--from YYYY-MM-DD] [--to YYYY-MM-DD]
 //   default range: snapshot date through the last date any saved schedule covers (max 9 weeks).
 //   The page itself hides days before "today" (Ottawa time) when it is opened.
 import fs from 'node:fs';
 import path from 'node:path';
+import { sheetHtml, fitSheet, SHEET_CSS } from './sheet.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
@@ -33,15 +35,15 @@ const days = dates.map(date => {
     const list = fs_.flatMap(f => f.sessions.filter(s => s.kind === kind && s.date === date).map(s => ({ ...s, f })))
       .sort((a, b) => a.start - b.start || a.end - b.end || a.f.code.localeCompare(b.f.code))
       .reduce((acc, s) => { const p = acc.find(q => q.f === s.f && q.label === s.label && q.end === s.start && q.free === s.free && q.reserve === s.reserve);
-        if (p) { p.end = s.end; p.srcs.push(s.src); } else acc.push({ ...s, srcs: [s.src] }); return acc; }, []);
+        if (p) { p.end = s.end; p.srcs.push(s.src); } else acc.push({ ...s, srcs: [s.src] }); return acc; }, [])
+      .sort((a, b) => a.start - b.start || a.end - b.end || a.f.code.localeCompare(b.f.code));
     for (const s of list) out.s.push({ k: kind, l: LABEL[s.label] || s.label, a: s.start, b: s.end, f: s.f.code,
       ...(s.free ? { fr: 1 } : {}), ...(s.reserve === 'required' ? { r: 1 } : {}), ...(s.suspect ? { q: s.suspect } : {}),
       src: s.srcs.map(x => `“${x.table}” · ${x.row} · ${x.col}: ${x.cell}`) });
-    const what = kind === 'pool' ? 'Swim' : 'Skate';
     const closed = fs_.filter(f => f.coverage.some(c => c.kind === kind && c.closedDates?.includes(date))).map(f => f.code);
     const unknown = fs_.filter(f => !f.coverage.some(c => c.kind === kind && c.from <= date && date <= c.to)).map(f => f.code);
-    if (closed.length) out.n.push({ t: `${what} closed`, f: closed });
-    if (unknown.length) out.n.push({ t: `${what} not posted yet`, f: unknown });
+    if (closed.length) out.n.push({ k: kind, x: 'closed', f: closed });
+    if (unknown.length) out.n.push({ k: kind, x: 'unknown', f: unknown });
   }
   out.s.sort((x, y) => x.a - y.a || x.b - y.b);
   return out;
@@ -168,7 +170,14 @@ details.s.now summary{background:color-mix(in srgb,var(--swim) 10%,transparent)}
 .more .links a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border-radius:10px;border:1.5px solid var(--line);text-decoration:none;font-weight:600;color:var(--ink)}
 .more code{font:12px/1.4 ui-monospace,Menlo,monospace;overflow-wrap:anywhere;display:block;background:var(--bg);padding:6px 8px;border-radius:6px;margin-top:4px}
 .cn{border-top:1px dashed var(--line);font-size:14px;padding:8px 16px;margin:0}.cn b::before{content:"! ";color:var(--warn)}
-.pdf{display:inline-flex;align-items:center;min-height:40px;margin-top:10px;padding:0 14px;border-radius:10px;background:#fff;color:#0b3d91;font-weight:700;text-decoration:none;font-size:15px}
+.print{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;margin-top:10px;font-size:14px}
+.pdf{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:0;border-radius:10px;background:#fff;color:#0b3d91;font-weight:700;font-size:15px;cursor:pointer}
+.pdf svg{width:18px;height:18px}
+.print .pn{opacity:.85}.print a{color:inherit}
+${[['Regular',400],['Medium',500],['SemiBold',600],['Bold',700]].map(([n, w]) => `@font-face{font-family:"Barlow Condensed";font-weight:${w};src:url("fonts/BarlowCondensed-${n}.ttf") format("truetype")}`).join('\n')}
+#sheet{position:absolute;left:-10000px;top:0;color-scheme:light}
+@page{size:letter;margin:.5in}
+@media print{:root{color-scheme:light}html,body{background:#fff}body>:not(#sheet){display:none!important}#sheet{position:static}}
 .notes{padding:8px 16px 12px;font-size:13px;color:var(--mute);border-top:1px dashed var(--line);font-style:italic}
 .places{margin-top:28px}
 .places h2,.about h2{font-size:22px;margin:0 0 10px}
@@ -188,7 +197,8 @@ details.s.now summary{background:color-mix(in srgb,var(--swim) 10%,transparent)}
  <p class="sub">City of Ottawa drop-ins · Kanata · Stittsville · Carp · Bells Corners</p>
  <p class="sub" id="saved"></p>
  <div class="stale hidden" id="stale"></div>
- <a class="pdf" href="schedule.pdf">Printable PDF (one week per page)</a>
+ <div class="print"><button class="pdf" id="print" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2"/><path d="M6 14h12v7H6z"/></svg>Print or save as PDF</button>
+  <span class="pn" id="pnote"></span></div>
 </div></header>
 <div class="bar"><div class="wrap">
  <div class="filters" role="toolbar" aria-label="Filters">
@@ -244,7 +254,9 @@ const grouped = list => { const g = [];
  return g.sort((a, b) => a[0].a - b[0].a).flat(); };
 
 const BANDS = [['Morning', 0, 720], ['Afternoon', 720, 1020], ['Evening', 1020, 1440]];
-const mapUrl = p => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.n + ', ' + p.ad);
+// Directions to the street address the City lists, not the building's name: a name can match several Google
+// listings (Carp's arena has two, at 3832 and 3882 Carp Rd), an address goes to one spot.
+const mapUrl = p => 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(p.ad + ', Ottawa, ON');
 
 const row = (s, now, isToday) => { const p = PLACE[s.f];
  const past = isToday && s.b <= now.min, on = isToday && s.a <= now.min && now.min < s.b;
@@ -281,15 +293,15 @@ function render() {
   let ss = d.s.filter(pass); if (isToday && st.later) ss = ss.filter(s => s.b > now.min);
   const body = BANDS.map(([name, lo, hi]) => { const b = grouped(ss.filter(s => s.a >= lo && s.a < hi));
    return b.length ? '<div class="band">' + name + '</div>' + b.map(s => row(s, now, isToday)).join('') : ''; }).join('');
-  const notes = d.n.filter(n => n.f.some(c => !st.off.includes(c)) && (st[n.t.startsWith('Swim') ? 'pool' : 'rink']))
-   .map(n => n.t + ': ' + n.f.filter(c => !st.off.includes(c)).map(c => PLACE[c].s).join(', '));
+  const notes = d.n.filter(n => n.f.some(c => !st.off.includes(c)) && st[n.k])
+   .map(n => (n.k === 'pool' ? 'Swim' : 'Skate') + (n.x === 'closed' ? ' closed: ' : ' not posted yet: ') + n.f.filter(c => !st.off.includes(c)).map(c => PLACE[c].s).join(', '));
   return '<section class="day' + (isToday ? ' today' : '') + '" id="d-' + d.d + '"><h2><span class="dn">' + l.n + '</span><span>' + l.w + ' <small>' + l.m + '</small></span>' + (isToday ? '<span class="tag">Today</span>' : d.d === nextDay(now.date) ? '<span class="tag">Tomorrow</span>' : '') + '</h2>' +
    (body || '<p class="empty">Nothing matches your filters.</p>') +
    (d.c || []).filter(n => !st.off.includes(n.f)).map(n => '<p class="cn"><b>City notice · ' + esc(PLACE[n.f].s) + '</b> ' + esc(n.t) + '</p>').join('') +
    (notes.length ? '<div class="notes">' + notes.map(esc).join(' · ') + '</div>' : '') + '</section>'; }).join('');
  spy();
 }
-const nextDay = d => { const x = dt(d); x.setUTCDate(x.getUTCDate() + 1); return x.toISOString().slice(0, 10); };
+const nextDay = (d, n = 1) => { const x = dt(d); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
 
 // place chips + place cards
 document.getElementById('pchips').innerHTML = DATA.places.filter(p => p.k.length).map(p => '<button class="chip place" data-place="' + esc(p.c) + '" aria-pressed="true">' + esc(p.s) + '</button>').join('');
@@ -332,6 +344,54 @@ document.addEventListener('keydown', e => {
  bs[Math.max(0, Math.min(bs.length - 1, i + (e.key === 'ArrowRight' ? 1 : -1)))]?.focus();
 });
 
+// ---- Print: the same one-week-per-page sheet as schedule.pdf (scripts/sheet.mjs), with the filters above
+const sheetHtml = ${sheetHtml.toString()};
+const fitSheet = ${fitSheet.toString()};
+const SHEET_CSS = ${JSON.stringify(SHEET_CSS).replace(/</g, '\\u003c')};
+const PRINT_DAYS = 35;
+const filterText = now => { const t = [];
+ if (!st.pool) t.push('Skating only'); if (!st.rink) t.push('Swimming only');
+ if (st.free) t.push('Free (★) only'); if (st.kids) t.push('No adult-only sessions');
+ if (st.later) t.push('Sessions finished before ' + hm(now.min) + ' ' + ap(now.min) + ' today left out');
+ const off = DATA.places.filter(p => p.k.length && st.off.includes(p.c)).map(p => p.s);
+ if (off.length) t.push('Not showing ' + off.join(', '));
+ return t.length ? 'Filtered: ' + t.join(' · ') : ''; };
+function sheetModel() {
+ const now = nowParts(), last = nextDay(now.date, PRINT_DAYS - 1);
+ const keep = (d, k, x) => st[k] ? (d.n.find(n => n.k === k && n.x === x)?.f || []).filter(c => !st.off.includes(c)) : [];
+ const filters = filterText(now);
+ return { snapshot: DATA.snapshot, age: Math.round((dt(now.date) - dt(DATA.snapshot)) / 864e5), kinds: { pool: st.pool, rink: st.rink }, filters,
+  idle: filters ? 'nothing matches these filters' : 'nothing you picked is scheduled',
+  places: DATA.places.filter(p => !st.off.includes(p.c) && (!p.k.length || p.k.some(k => st[k]))).map(p => ({ c: p.c, s: p.s, notes: p.notes })),
+  days: DATA.days.filter(d => d.d >= now.date && d.d <= last).map(d => ({ d: d.d,
+   s: d.s.filter(s => pass(s) && !(st.later && d.d === now.date && s.b <= now.min)),
+   closed: { pool: keep(d, 'pool', 'closed'), rink: keep(d, 'rink', 'closed') }, unknown: { pool: keep(d, 'pool', 'unknown'), rink: keep(d, 'rink', 'unknown') } })) };
+}
+let sheet = null;
+function buildSheet() {
+ sheet?.remove();
+ const M = sheetModel(); if (!M.days.length) return null;
+ sheet = document.createElement('div'); sheet.id = 'sheet';
+ const root = sheet.attachShadow({ mode: 'open' });   // keeps this page's styles and the sheet's apart
+ root.innerHTML = '<style>' + SHEET_CSS + '</style>' + sheetHtml(M);
+ document.body.append(sheet);
+ return root;
+}
+const fit = root => fitSheet(root.querySelectorAll('.page'));
+let ready = false;
+document.getElementById('print').addEventListener('click', async () => {
+ const root = buildSheet();
+ if (!root) { alert('No saved schedule covers today or later, so there is nothing to print.'); return; }
+ void sheet.offsetHeight; await document.fonts.ready;   // lay out first so the fonts it needs start loading
+ fit(root); ready = true; print();
+});
+// Ctrl/Cmd+P or the browser menu print the sheet too
+addEventListener('beforeprint', () => { if (!ready) { const root = buildSheet(); if (root) fit(root); } });
+addEventListener('afterprint', () => { ready = false; sheet?.remove(); sheet = null; });
+const pnote = () => { const now = nowParts(), f = filterText(now);
+ document.getElementById('pnote').innerHTML = 'One week per page, next ' + (PRINT_DAYS / 7) + ' weeks' + (f ? ', <b>with your filters</b>' : '') + ' · <a href="schedule.pdf">Everything (PDF)</a>'; };
+pnote(); document.addEventListener('click', e => { if (e.target.closest('.chip')) pnote(); });
+
 render();
 const setSp = () => document.documentElement.style.setProperty('--sp', document.querySelector('.bar').offsetHeight + 12 + 'px');
 setSp(); addEventListener('resize', setSp);
@@ -342,7 +402,9 @@ setInterval(() => { const open = [...document.querySelectorAll('details[open]')]
 </script>
 </body></html>`;
 
-fs.mkdirSync(path.join(ROOT, 'site'), { recursive: true });
+fs.mkdirSync(path.join(ROOT, 'site', 'fonts'), { recursive: true });
+for (const f of fs.readdirSync(path.join(ROOT, 'fonts')).filter(f => /^BarlowCondensed-.*\.ttf$|^OFL\.txt$/.test(f)))
+  fs.copyFileSync(path.join(ROOT, 'fonts', f), path.join(ROOT, 'site', 'fonts', f));
 fs.writeFileSync(path.join(ROOT, 'site', 'index.html'), html);
 const n = days.reduce((a, d) => a + d.s.length, 0);
 console.log(`wrote site/index.html: ${days.length} days (${FROM} to ${TO}), ${n} sessions, ${(html.length / 1024).toFixed(0)} KB`);
