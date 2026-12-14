@@ -11,6 +11,7 @@ on:
     branches: [main]
   schedule:
     - cron: '15 10 * * *'   # 10:15 UTC = 5:15 am Ottawa (EST) / 6:15 am (EDT)
+    - cron: '15 22 * * *'   # 22:15 UTC = 5:15 pm Ottawa (EST); a second try in case GitHub delays or skips the first
   workflow_dispatch:
 permissions:
   contents: write
