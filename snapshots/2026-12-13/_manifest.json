@@ -1,0 +1,82 @@
+{
+ "kanata-leisure-centre-and-wave-pool": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
+  "status": 200,
+  "savedAt": "2026-12-14T01:53:11.501Z",
+  "sha256": "29f25ac9a36d8adda6022a4e1a5195110e995d68a8b6f022c62a7b669ea375dd",
+  "textChars": 1768
+ },
+ "jack-charron-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
+  "status": 200,
+  "savedAt": "2026-12-14T01:53:17.824Z",
+  "sha256": "5fc4d7f71829cdcbab6032c0fd31c21ca1bb70a6ea311b0077c984dff23bf720",
+  "textChars": 898
+ },
+ "tony-graham-recreation-complex-kanata": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
+  "status": 200,
+  "savedAt": "2026-12-14T01:53:23.538Z",
+  "sha256": "81f6062661aadf852f2ad72def6ab166ad85c6f97bde814120e92acfadc681a3",
+  "textChars": 1617
+ },
+ "richcraft-recreation-complex-kanata": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
+  "status": 200,
+  "savedAt": "2026-12-14T01:53:28.554Z",
+  "sha256": "880300d3f17b0311308053d1076f459d6d435d65e3ab598b0f00913bdde81706",
+  "textChars": 1989
+ },
+ "john-g-mlacak-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
+  "status": 200,
+  "savedAt": "2026-12-14T01:53:34.651Z",
+  "sha256": "f97b8e0796ad11f46dc6225bc9029a6854147e7cfd713297ced2d758446f1b42",
+  "textChars": 1274
+ },
+ "cardelrec-recreation-complex-goulbourn": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
+  "status": 200,
+  "savedAt": "2026-12-14T01:53:39.866Z",
+  "sha256": "ac095f5e95983a3c8bdfa2c29cf31d237c241d135a38ba872f0d3361648deb8b",
+  "textChars": 1905
+ },
+ "johnny-leroux-stittsville-community-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
+  "status": 200,
+  "savedAt": "2026-12-14T01:53:45.923Z",
+  "sha256": "4770296b84c75c51890adb4a3da79fb10475a232638fe1c01eccc4320c46a1a0",
+  "textChars": 935
+ },
+ "w-erskine-johnston-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
+  "status": 200,
+  "savedAt": "2026-12-14T01:53:51.185Z",
+  "sha256": "67982b181f436b1967272155a97494c6313d8c8b8b513639b0460713cab40720",
+  "textChars": 1001
+ },
+ "bell-centennial-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
+  "status": 200,
+  "savedAt": "2026-12-14T01:53:56.626Z",
+  "sha256": "9d19c70e675ae828ea3c949c70f232e159519d24cad42f7b49cb9f5e7f870111",
+  "textChars": 989
+ },
+ "play-free-drop-activities": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/drop-activities/free-offers/play-free-drop-activities",
+  "finalUrl": "https://ottawa.ca/en/recreation-and-parks/drop-activities/free-offers/play-free-drop-activities",
+  "status": 200,
+  "savedAt": "2026-12-14T01:54:02.786Z",
+  "sha256": "0771f7ca40dd93c3631689433ee03da0aa0b947d3838440034578c91fe667440",
+  "textChars": 1481
+ }
+}
