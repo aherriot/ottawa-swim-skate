@@ -183,6 +183,15 @@
    "dateQuote": "Thursday, December 31 and Friday, January 1",
    "quote": "Thursday, December 31 and Friday, January 1, closed",
    "kind": "all"
+  },
+  {
+   "facility": "RRC",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "accepted": "2026-12-15 from snapshot 2026-12-15"
   }
  ]
 }
