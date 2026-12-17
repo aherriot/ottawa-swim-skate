@@ -236,5 +236,66 @@
   "label": "Public - Leisure pool",
   "auto": true,
   "decided": "auto 2026-12-12: new, shown by default (seen at RRC, e.g. \"8:30 am - 1 pm\"); set show:false to remove"
+ },
+ "Aquafit": {
+  "show": false,
+  "auto": true,
+  "decided": "auto 2026-12-17: hidden by your rule \"no aquafit\" (seen at GRC)"
+ },
+ "Lane Swim – Older Adult –": {
+  "show": false,
+  "auto": true,
+  "decided": "auto 2026-12-17: hidden by your rule \"no lane swims\" (seen at GRC)"
+ },
+ "Lane Swim –": {
+  "show": false,
+  "auto": true,
+  "decided": "auto 2026-12-17: hidden by your rule \"no lane swims\" (seen at GRC)"
+ },
+ "Public Swim – with slide": {
+  "show": true,
+  "kind": "pool",
+  "label": "Public - with slide",
+  "auto": true,
+  "decided": "auto 2026-12-17: new, shown by default (seen at GRC, e.g. \"1:30 - 4 pm Play Free\"); set show:false to remove"
+ },
+ "Skating – Adult 18+": {
+  "show": true,
+  "kind": "rink",
+  "label": "Adult 18+",
+  "auto": true,
+  "decided": "auto 2026-12-17: new, shown by default (seen at GRC, e.g. \"11:15 am - 12:05 pm\"); set show:false to remove"
+ },
+ "Skating – Adult 50+": {
+  "show": false,
+  "auto": true,
+  "decided": "auto 2026-12-17: hidden by your rule \"nothing for older adults / seniors only\" (seen at GRC)"
+ },
+ "Skating - Family": {
+  "show": true,
+  "kind": "rink",
+  "label": "Family",
+  "auto": true,
+  "decided": "auto 2026-12-17: new, shown by default (seen at GRC, e.g. \"11 - 11:50 am\"); set show:false to remove"
+ },
+ "Pick-up Hockey – Adult 18+": {
+  "show": false,
+  "auto": true,
+  "decided": "auto 2026-12-17: hidden by your rule \"no hockey or ice sports\" (seen at GRC)"
+ },
+ "Pick-up Hockey – Adult 35+": {
+  "show": false,
+  "auto": true,
+  "decided": "auto 2026-12-17: hidden by your rule \"no hockey or ice sports\" (seen at GRC)"
+ },
+ "Pick-up Hockey – Adult 50+": {
+  "show": false,
+  "auto": true,
+  "decided": "auto 2026-12-17: hidden by your rule \"nothing for older adults / seniors only\" (seen at GRC)"
+ },
+ "Ringette – Youth (10 to 14 years)": {
+  "show": false,
+  "auto": true,
+  "decided": "auto 2026-12-17: hidden by your rule \"no hockey or ice sports\" (seen at BCA)"
  }
 }

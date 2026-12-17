@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-15",
+ "snapshot": "2026-12-17",
  "facilities": [
   {
    "code": "KLC",
@@ -9,13 +9,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
    "short": "Kanata Leisure",
    "snapshot": {
-    "dir": "snapshots/2026-12-15",
+    "dir": "snapshots/2026-12-17",
     "file": "kanata-leisure-centre-and-wave-pool.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
     "status": 200,
-    "savedAt": "2026-12-15T16:03:18.889Z",
-    "sha256": "4b4c19656885a1ffbb5ff6690d64c95c8caec7166b5d70b2204976195c9fafb7",
+    "savedAt": "2026-12-17T16:41:50.555Z",
+    "sha256": "fa9a04f95bbe4ce4e1edc2b0b494a8e5fc11a7bc1410df5fb4a9477db97136e9",
     "textChars": 1484
    },
    "coverage": [
@@ -4396,13 +4396,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
    "short": "Jack Charron",
    "snapshot": {
-    "dir": "snapshots/2026-12-15",
+    "dir": "snapshots/2026-12-17",
     "file": "jack-charron-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
     "status": 200,
-    "savedAt": "2026-12-15T16:03:24.481Z",
-    "sha256": "3ef1f00fa949b26a39b5b84e962e2affdce7c37f115e6c88435b03851fccc414",
+    "savedAt": "2026-12-17T16:41:57.068Z",
+    "sha256": "235cd8271842a334e0dceaf99f000167ed958672b613ba9d21adc8d0a6e10cf1",
     "textChars": 898
    },
    "coverage": [
@@ -5350,13 +5350,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
    "short": "Tony Graham",
    "snapshot": {
-    "dir": "snapshots/2026-12-15",
+    "dir": "snapshots/2026-12-17",
     "file": "tony-graham-recreation-complex-kanata.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
     "status": 200,
-    "savedAt": "2026-12-15T16:03:31.272Z",
-    "sha256": "a11e7f5f401ccb118807b70270dfb889bd7d7dfd33ab1d7f1fccf37f5865bc67",
+    "savedAt": "2026-12-17T16:42:03.371Z",
+    "sha256": "94b1c2ac975b9925fc4254a28abd54bd918d9aa085b06c690cb46f22ecd02ffb",
     "textChars": 1617
    },
    "coverage": [
@@ -6997,13 +6997,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
    "short": "Richcraft",
    "snapshot": {
-    "dir": "snapshots/2026-12-15",
+    "dir": "snapshots/2026-12-17",
     "file": "richcraft-recreation-complex-kanata.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
     "status": 200,
-    "savedAt": "2026-12-15T16:03:36.463Z",
-    "sha256": "d580c04b64268d9290f7137d1a72f9e005d70233de1973b5306cccc9d7efc48c",
+    "savedAt": "2026-12-17T16:42:08.652Z",
+    "sha256": "8178b9e2f4f9c934cd3e4da7cd50f30518eb7bddfc019002e21464615a3db43c",
     "textChars": 2168
    },
    "coverage": [
@@ -7020,7 +7020,7 @@
      "kind": "pool",
      "from": "2026-12-28",
      "to": "2027-01-03",
-     "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+     "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
      "dated": true,
      "span": 7,
      "closedDates": []
@@ -7283,7 +7283,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim",
       "col": "Monday, December 28",
       "cell": "2 - 4 pm, 6 - 8 pm"
@@ -7302,7 +7302,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim",
       "col": "Monday, December 28",
       "cell": "2 - 4 pm, 6 - 8 pm"
@@ -7321,7 +7321,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim",
       "col": "Tuesday, December 29",
       "cell": "2 - 4 pm"
@@ -7340,7 +7340,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim",
       "col": "Wednesday, December 30",
       "cell": "2 - 4 pm, 6 - 8 pm"
@@ -7359,7 +7359,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim",
       "col": "Wednesday, December 30",
       "cell": "2 - 4 pm, 6 - 8 pm"
@@ -7378,7 +7378,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim",
       "col": "Saturday, January 2",
       "cell": "1:30 - 4 pm Play Free"
@@ -7397,7 +7397,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim",
       "col": "Sunday, January 3",
       "cell": "1:30 - 4 pm"
@@ -7416,7 +7416,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim – Leisure pool",
       "col": "Monday, December 28",
       "cell": "8:30 am - 1 pm"
@@ -7435,7 +7435,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim – Leisure pool",
       "col": "Tuesday, December 29",
       "cell": "8:30 am - 1 pm"
@@ -7454,7 +7454,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim – Leisure pool",
       "col": "Wednesday, December 30",
       "cell": "8:30 am - 1 pm"
@@ -7473,7 +7473,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim – Leisure pool",
       "col": "Thursday, December 31",
       "cell": "8:30 am - 1 pm"
@@ -7492,7 +7492,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim – Leisure pool",
       "col": "Saturday, January 2",
       "cell": "8:30 - 10:30 am Play Free"
@@ -7511,7 +7511,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28, 2026 to January 3, 2027",
+      "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim – Leisure pool",
       "col": "Sunday, January 3",
       "cell": "8:30 - 10:30 am"
@@ -10035,13 +10035,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
    "short": "Mlacak",
    "snapshot": {
-    "dir": "snapshots/2026-12-15",
+    "dir": "snapshots/2026-12-17",
     "file": "john-g-mlacak-centre.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
     "status": 200,
-    "savedAt": "2026-12-15T16:03:43.691Z",
-    "sha256": "551f0abdfb7e786e0d48a1ac3b1e5fbfd2f78357fc41bf275dd2850f26a01584",
+    "savedAt": "2026-12-17T16:42:14.984Z",
+    "sha256": "944a56c9171e50a4f94f10c108a18a3306361f5d40a8e7cca67ba7ab674f425f",
     "textChars": 1274
    },
    "coverage": [
@@ -10923,14 +10923,14 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
    "short": "Goulbourn",
    "snapshot": {
-    "dir": "snapshots/2026-12-15",
+    "dir": "snapshots/2026-12-17",
     "file": "cardelrec-recreation-complex-goulbourn.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
     "status": 200,
-    "savedAt": "2026-12-15T16:03:49.163Z",
-    "sha256": "9f86c7f6c1441e4b711978f873463bb2da4ac49ba489909c7d7f0eaa55c0fac2",
-    "textChars": 1894
+    "savedAt": "2026-12-17T16:42:21.606Z",
+    "sha256": "b5476f972ef5dafd871f8897d160163b3d178252b995de82c2e808f517dbe412",
+    "textChars": 1928
    },
    "coverage": [
     {
@@ -10979,12 +10979,30 @@
      "closedDates": []
     },
     {
+     "kind": "pool",
+     "from": "2027-01-04",
+     "to": "2027-03-14",
+     "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+     "dated": false,
+     "span": 70,
+     "closedDates": []
+    },
+    {
      "kind": "rink",
      "from": "2026-09-08",
      "to": "2026-12-18",
      "table": "CARDELREC Recreation Complex Goulbourn - skating - September 8 to December 18",
      "dated": false,
      "span": 102,
+     "closedDates": []
+    },
+    {
+     "kind": "rink",
+     "from": "2027-01-04",
+     "to": "2027-03-14",
+     "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+     "dated": false,
+     "span": 70,
      "closedDates": []
     },
     {
@@ -17613,6 +17631,3996 @@
      }
     },
     {
+     "date": "2027-01-04",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-11",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-25",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-01",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-08",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-22",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-01",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-08",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-04",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-11",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-25",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-01",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-08",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-22",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-01",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-08",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Monday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-05",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-12",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-19",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-26",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-02",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-09",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-16",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-23",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-02",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-09",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-05",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-12",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-19",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-26",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-02",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-09",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-16",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-23",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-02",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-09",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-05",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 810,
+     "end": 870,
+     "time": "1:30–2:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-12",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 810,
+     "end": 870,
+     "time": "1:30–2:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-19",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 810,
+     "end": 870,
+     "time": "1:30–2:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-26",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 810,
+     "end": 870,
+     "time": "1:30–2:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-02",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 810,
+     "end": 870,
+     "time": "1:30–2:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-09",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 810,
+     "end": 870,
+     "time": "1:30–2:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-16",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 810,
+     "end": 870,
+     "time": "1:30–2:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-23",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 810,
+     "end": 870,
+     "time": "1:30–2:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-02",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 810,
+     "end": 870,
+     "time": "1:30–2:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-09",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 810,
+     "end": 870,
+     "time": "1:30–2:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Tuesday",
+      "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-06",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-13",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-20",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-27",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-03",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-10",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-17",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-24",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-03",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-10",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 675,
+     "end": 735,
+     "time": "11:15a–12:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-06",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-13",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-20",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-27",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-03",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-10",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-17",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-24",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-03",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-10",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Wednesday",
+      "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-07",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-14",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-21",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-28",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-04",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-11",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-18",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-25",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-04",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-11",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 510,
+     "end": 570,
+     "time": "8:30–9:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-07",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 630,
+     "end": 690,
+     "time": "10:30–11:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-14",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 630,
+     "end": 690,
+     "time": "10:30–11:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-21",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 630,
+     "end": 690,
+     "time": "10:30–11:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-28",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 630,
+     "end": 690,
+     "time": "10:30–11:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-04",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 630,
+     "end": 690,
+     "time": "10:30–11:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-11",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 630,
+     "end": 690,
+     "time": "10:30–11:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-18",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 630,
+     "end": 690,
+     "time": "10:30–11:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-25",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 630,
+     "end": 690,
+     "time": "10:30–11:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-04",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 630,
+     "end": 690,
+     "time": "10:30–11:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-11",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 630,
+     "end": 690,
+     "time": "10:30–11:30a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-07",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-14",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-21",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-28",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-04",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-11",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-18",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-25",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-04",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-11",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 690,
+     "end": 750,
+     "time": "11:30a–12:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Thursday",
+      "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-08",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Friday",
+      "cell": "12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-15",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Friday",
+      "cell": "12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-22",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Friday",
+      "cell": "12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-29",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Friday",
+      "cell": "12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-05",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Friday",
+      "cell": "12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-12",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Friday",
+      "cell": "12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-19",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Friday",
+      "cell": "12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-26",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Friday",
+      "cell": "12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-05",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Friday",
+      "cell": "12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-12",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 735,
+     "end": 795,
+     "time": "12:15–1:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Friday",
+      "cell": "12:15 - 1:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-09",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Saturday",
+      "cell": "12:30 - 1:30 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-16",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Saturday",
+      "cell": "12:30 - 1:30 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-23",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Saturday",
+      "cell": "12:30 - 1:30 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-30",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Saturday",
+      "cell": "12:30 - 1:30 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-06",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Saturday",
+      "cell": "12:30 - 1:30 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-13",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Saturday",
+      "cell": "12:30 - 1:30 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-20",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Saturday",
+      "cell": "12:30 - 1:30 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-27",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Saturday",
+      "cell": "12:30 - 1:30 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-03-06",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Saturday",
+      "cell": "12:30 - 1:30 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-03-13",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Saturday",
+      "cell": "12:30 - 1:30 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-10",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Sunday",
+      "cell": "12:30 - 1:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-17",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Sunday",
+      "cell": "12:30 - 1:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-24",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Sunday",
+      "cell": "12:30 - 1:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-31",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Sunday",
+      "cell": "12:30 - 1:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-07",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Sunday",
+      "cell": "12:30 - 1:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-14",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Sunday",
+      "cell": "12:30 - 1:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-21",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Sunday",
+      "cell": "12:30 - 1:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-28",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Sunday",
+      "cell": "12:30 - 1:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-07",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Sunday",
+      "cell": "12:30 - 1:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-14",
+     "kind": "pool",
+     "type": "preschool swim",
+     "reserve": null,
+     "label": "Preschool",
+     "style": "pre",
+     "start": 750,
+     "end": 810,
+     "time": "12:30–1:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Preschool Swim",
+      "col": "Sunday",
+      "cell": "12:30 - 1:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-04",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 555,
+     "end": 615,
+     "time": "9:15–10:15a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-11",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 555,
+     "end": 615,
+     "time": "9:15–10:15a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 555,
+     "end": 615,
+     "time": "9:15–10:15a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-25",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 555,
+     "end": 615,
+     "time": "9:15–10:15a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-01",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 555,
+     "end": 615,
+     "time": "9:15–10:15a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-08",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 555,
+     "end": 615,
+     "time": "9:15–10:15a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 555,
+     "end": 615,
+     "time": "9:15–10:15a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-22",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 555,
+     "end": 615,
+     "time": "9:15–10:15a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-01",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 555,
+     "end": 615,
+     "time": "9:15–10:15a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-08",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 555,
+     "end": 615,
+     "time": "9:15–10:15a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-04",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-11",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-25",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-01",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-08",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-22",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-01",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-08",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Monday",
+      "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-06",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Wednesday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-13",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Wednesday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-20",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Wednesday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-27",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Wednesday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-03",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Wednesday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-10",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Wednesday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-17",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Wednesday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-24",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Wednesday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-03",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Wednesday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-10",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Wednesday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-07",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Thursday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-14",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Thursday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-21",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Thursday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-28",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Thursday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-04",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Thursday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-11",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Thursday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-18",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Thursday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-02-25",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Thursday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-04",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Thursday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-03-11",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Thursday",
+      "cell": "1:15 - 2:15 pm"
+     }
+    },
+    {
+     "date": "2027-01-08",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-15",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-22",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-29",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-05",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-12",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-19",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-26",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-05",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-12",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 795,
+     "end": 855,
+     "time": "1:15–2:15p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-08",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1140,
+     "end": 1230,
+     "time": "7–8:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-15",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1140,
+     "end": 1230,
+     "time": "7–8:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-22",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1140,
+     "end": 1230,
+     "time": "7–8:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-29",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1140,
+     "end": 1230,
+     "time": "7–8:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-05",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1140,
+     "end": 1230,
+     "time": "7–8:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-12",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1140,
+     "end": 1230,
+     "time": "7–8:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-19",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1140,
+     "end": 1230,
+     "time": "7–8:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-02-26",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1140,
+     "end": 1230,
+     "time": "7–8:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-05",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1140,
+     "end": 1230,
+     "time": "7–8:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-03-12",
+     "kind": "pool",
+     "type": "public swim",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1140,
+     "end": 1230,
+     "time": "7–8:30p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim",
+      "col": "Friday",
+      "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
+     }
+    },
+    {
+     "date": "2027-01-09",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Saturday",
+      "cell": "1:30 - 4 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-16",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Saturday",
+      "cell": "1:30 - 4 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-23",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Saturday",
+      "cell": "1:30 - 4 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-30",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Saturday",
+      "cell": "1:30 - 4 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-06",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Saturday",
+      "cell": "1:30 - 4 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-13",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Saturday",
+      "cell": "1:30 - 4 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-20",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Saturday",
+      "cell": "1:30 - 4 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-27",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Saturday",
+      "cell": "1:30 - 4 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-03-06",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Saturday",
+      "cell": "1:30 - 4 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-03-13",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Saturday",
+      "cell": "1:30 - 4 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-10",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Sunday",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
+     "date": "2027-01-17",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Sunday",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
+     "date": "2027-01-24",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Sunday",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
+     "date": "2027-01-31",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Sunday",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
+     "date": "2027-02-07",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Sunday",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
+     "date": "2027-02-14",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Sunday",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
+     "date": "2027-02-21",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Sunday",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
+     "date": "2027-02-28",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Sunday",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
+     "date": "2027-03-07",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Sunday",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
+     "date": "2027-03-14",
+     "kind": "pool",
+     "type": "public swim - with slide",
+     "reserve": null,
+     "label": "Public - with slide",
+     "style": "other",
+     "start": 810,
+     "end": 960,
+     "time": "1:30–4p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "row": "Public Swim – with slide",
+      "col": "Sunday",
+      "cell": "1:30 - 4 pm"
+     }
+    },
+    {
      "date": "2026-09-10",
      "kind": "rink",
      "type": "adult skate",
@@ -20119,6 +24127,1716 @@
       "col": "Saturday",
       "cell": "3:15 - 4:05 pm Play Free"
      }
+    },
+    {
+     "date": "2027-01-06",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1035,
+     "end": 1085,
+     "time": "5:15–6:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "5:15 - 6:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-13",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1035,
+     "end": 1085,
+     "time": "5:15–6:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "5:15 - 6:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-20",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1035,
+     "end": 1085,
+     "time": "5:15–6:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "5:15 - 6:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-27",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1035,
+     "end": 1085,
+     "time": "5:15–6:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "5:15 - 6:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-03",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1035,
+     "end": 1085,
+     "time": "5:15–6:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "5:15 - 6:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-10",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1035,
+     "end": 1085,
+     "time": "5:15–6:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "5:15 - 6:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-17",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1035,
+     "end": 1085,
+     "time": "5:15–6:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "5:15 - 6:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-24",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1035,
+     "end": 1085,
+     "time": "5:15–6:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "5:15 - 6:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-03",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1035,
+     "end": 1085,
+     "time": "5:15–6:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "5:15 - 6:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-10",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1035,
+     "end": 1085,
+     "time": "5:15–6:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "5:15 - 6:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-08",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1155,
+     "end": 1205,
+     "time": "7:15–8:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Friday",
+      "cell": "7:15 - 8:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-15",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1155,
+     "end": 1205,
+     "time": "7:15–8:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Friday",
+      "cell": "7:15 - 8:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-22",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1155,
+     "end": 1205,
+     "time": "7:15–8:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Friday",
+      "cell": "7:15 - 8:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-29",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1155,
+     "end": 1205,
+     "time": "7:15–8:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Friday",
+      "cell": "7:15 - 8:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-05",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1155,
+     "end": 1205,
+     "time": "7:15–8:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Friday",
+      "cell": "7:15 - 8:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-12",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1155,
+     "end": 1205,
+     "time": "7:15–8:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Friday",
+      "cell": "7:15 - 8:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-19",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1155,
+     "end": 1205,
+     "time": "7:15–8:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Friday",
+      "cell": "7:15 - 8:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-26",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1155,
+     "end": 1205,
+     "time": "7:15–8:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Friday",
+      "cell": "7:15 - 8:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-05",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1155,
+     "end": 1205,
+     "time": "7:15–8:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Friday",
+      "cell": "7:15 - 8:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-12",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1155,
+     "end": 1205,
+     "time": "7:15–8:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Friday",
+      "cell": "7:15 - 8:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-09",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 915,
+     "end": 965,
+     "time": "3:15–4:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "3:15 - 4:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-16",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 915,
+     "end": 965,
+     "time": "3:15–4:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "3:15 - 4:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-23",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 915,
+     "end": 965,
+     "time": "3:15–4:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "3:15 - 4:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-30",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 915,
+     "end": 965,
+     "time": "3:15–4:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "3:15 - 4:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-06",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 915,
+     "end": 965,
+     "time": "3:15–4:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "3:15 - 4:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-13",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 915,
+     "end": 965,
+     "time": "3:15–4:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "3:15 - 4:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-20",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 915,
+     "end": 965,
+     "time": "3:15–4:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "3:15 - 4:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-27",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 915,
+     "end": 965,
+     "time": "3:15–4:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "3:15 - 4:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-03-06",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 915,
+     "end": 965,
+     "time": "3:15–4:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "3:15 - 4:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-03-13",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 915,
+     "end": 965,
+     "time": "3:15–4:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "3:15 - 4:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-07",
+     "kind": "rink",
+     "type": "skating - adult 18+",
+     "reserve": null,
+     "label": "Adult 18+",
+     "style": "other",
+     "start": 675,
+     "end": 725,
+     "time": "11:15a–12:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating – Adult 18+",
+      "col": "Thursday",
+      "cell": "11:15 am - 12:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-14",
+     "kind": "rink",
+     "type": "skating - adult 18+",
+     "reserve": null,
+     "label": "Adult 18+",
+     "style": "other",
+     "start": 675,
+     "end": 725,
+     "time": "11:15a–12:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating – Adult 18+",
+      "col": "Thursday",
+      "cell": "11:15 am - 12:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-21",
+     "kind": "rink",
+     "type": "skating - adult 18+",
+     "reserve": null,
+     "label": "Adult 18+",
+     "style": "other",
+     "start": 675,
+     "end": 725,
+     "time": "11:15a–12:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating – Adult 18+",
+      "col": "Thursday",
+      "cell": "11:15 am - 12:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-28",
+     "kind": "rink",
+     "type": "skating - adult 18+",
+     "reserve": null,
+     "label": "Adult 18+",
+     "style": "other",
+     "start": 675,
+     "end": 725,
+     "time": "11:15a–12:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating – Adult 18+",
+      "col": "Thursday",
+      "cell": "11:15 am - 12:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-04",
+     "kind": "rink",
+     "type": "skating - adult 18+",
+     "reserve": null,
+     "label": "Adult 18+",
+     "style": "other",
+     "start": 675,
+     "end": 725,
+     "time": "11:15a–12:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating – Adult 18+",
+      "col": "Thursday",
+      "cell": "11:15 am - 12:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-11",
+     "kind": "rink",
+     "type": "skating - adult 18+",
+     "reserve": null,
+     "label": "Adult 18+",
+     "style": "other",
+     "start": 675,
+     "end": 725,
+     "time": "11:15a–12:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating – Adult 18+",
+      "col": "Thursday",
+      "cell": "11:15 am - 12:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-18",
+     "kind": "rink",
+     "type": "skating - adult 18+",
+     "reserve": null,
+     "label": "Adult 18+",
+     "style": "other",
+     "start": 675,
+     "end": 725,
+     "time": "11:15a–12:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating – Adult 18+",
+      "col": "Thursday",
+      "cell": "11:15 am - 12:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-25",
+     "kind": "rink",
+     "type": "skating - adult 18+",
+     "reserve": null,
+     "label": "Adult 18+",
+     "style": "other",
+     "start": 675,
+     "end": 725,
+     "time": "11:15a–12:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating – Adult 18+",
+      "col": "Thursday",
+      "cell": "11:15 am - 12:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-04",
+     "kind": "rink",
+     "type": "skating - adult 18+",
+     "reserve": null,
+     "label": "Adult 18+",
+     "style": "other",
+     "start": 675,
+     "end": 725,
+     "time": "11:15a–12:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating – Adult 18+",
+      "col": "Thursday",
+      "cell": "11:15 am - 12:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-11",
+     "kind": "rink",
+     "type": "skating - adult 18+",
+     "reserve": null,
+     "label": "Adult 18+",
+     "style": "other",
+     "start": 675,
+     "end": 725,
+     "time": "11:15a–12:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating – Adult 18+",
+      "col": "Thursday",
+      "cell": "11:15 am - 12:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-04",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 660,
+     "end": 710,
+     "time": "11–11:50a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Monday",
+      "cell": "11 - 11:50 am"
+     }
+    },
+    {
+     "date": "2027-01-11",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 660,
+     "end": 710,
+     "time": "11–11:50a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Monday",
+      "cell": "11 - 11:50 am"
+     }
+    },
+    {
+     "date": "2027-01-18",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 660,
+     "end": 710,
+     "time": "11–11:50a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Monday",
+      "cell": "11 - 11:50 am"
+     }
+    },
+    {
+     "date": "2027-01-25",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 660,
+     "end": 710,
+     "time": "11–11:50a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Monday",
+      "cell": "11 - 11:50 am"
+     }
+    },
+    {
+     "date": "2027-02-01",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 660,
+     "end": 710,
+     "time": "11–11:50a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Monday",
+      "cell": "11 - 11:50 am"
+     }
+    },
+    {
+     "date": "2027-02-08",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 660,
+     "end": 710,
+     "time": "11–11:50a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Monday",
+      "cell": "11 - 11:50 am"
+     }
+    },
+    {
+     "date": "2027-02-15",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 660,
+     "end": 710,
+     "time": "11–11:50a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Monday",
+      "cell": "11 - 11:50 am"
+     }
+    },
+    {
+     "date": "2027-02-22",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 660,
+     "end": 710,
+     "time": "11–11:50a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Monday",
+      "cell": "11 - 11:50 am"
+     }
+    },
+    {
+     "date": "2027-03-01",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 660,
+     "end": 710,
+     "time": "11–11:50a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Monday",
+      "cell": "11 - 11:50 am"
+     }
+    },
+    {
+     "date": "2027-03-08",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 660,
+     "end": 710,
+     "time": "11–11:50a",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Monday",
+      "cell": "11 - 11:50 am"
+     }
+    },
+    {
+     "date": "2027-01-06",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 975,
+     "end": 1025,
+     "time": "4:15–5:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Wednesday",
+      "cell": "4:15 - 5:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-13",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 975,
+     "end": 1025,
+     "time": "4:15–5:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Wednesday",
+      "cell": "4:15 - 5:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-20",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 975,
+     "end": 1025,
+     "time": "4:15–5:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Wednesday",
+      "cell": "4:15 - 5:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-27",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 975,
+     "end": 1025,
+     "time": "4:15–5:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Wednesday",
+      "cell": "4:15 - 5:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-03",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 975,
+     "end": 1025,
+     "time": "4:15–5:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Wednesday",
+      "cell": "4:15 - 5:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-10",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 975,
+     "end": 1025,
+     "time": "4:15–5:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Wednesday",
+      "cell": "4:15 - 5:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-17",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 975,
+     "end": 1025,
+     "time": "4:15–5:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Wednesday",
+      "cell": "4:15 - 5:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-24",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 975,
+     "end": 1025,
+     "time": "4:15–5:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Wednesday",
+      "cell": "4:15 - 5:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-03",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 975,
+     "end": 1025,
+     "time": "4:15–5:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Wednesday",
+      "cell": "4:15 - 5:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-10",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 975,
+     "end": 1025,
+     "time": "4:15–5:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Wednesday",
+      "cell": "4:15 - 5:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-07",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 795,
+     "end": 845,
+     "time": "1:15–2:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Thursday",
+      "cell": "1:15 - 2:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-14",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 795,
+     "end": 845,
+     "time": "1:15–2:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Thursday",
+      "cell": "1:15 - 2:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-21",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 795,
+     "end": 845,
+     "time": "1:15–2:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Thursday",
+      "cell": "1:15 - 2:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-28",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 795,
+     "end": 845,
+     "time": "1:15–2:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Thursday",
+      "cell": "1:15 - 2:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-04",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 795,
+     "end": 845,
+     "time": "1:15–2:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Thursday",
+      "cell": "1:15 - 2:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-11",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 795,
+     "end": 845,
+     "time": "1:15–2:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Thursday",
+      "cell": "1:15 - 2:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-18",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 795,
+     "end": 845,
+     "time": "1:15–2:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Thursday",
+      "cell": "1:15 - 2:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-25",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 795,
+     "end": 845,
+     "time": "1:15–2:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Thursday",
+      "cell": "1:15 - 2:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-04",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 795,
+     "end": 845,
+     "time": "1:15–2:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Thursday",
+      "cell": "1:15 - 2:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-11",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 795,
+     "end": 845,
+     "time": "1:15–2:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Thursday",
+      "cell": "1:15 - 2:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-08",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 1095,
+     "end": 1145,
+     "time": "6:15–7:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Friday",
+      "cell": "6:15 - 7:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-15",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 1095,
+     "end": 1145,
+     "time": "6:15–7:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Friday",
+      "cell": "6:15 - 7:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-22",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 1095,
+     "end": 1145,
+     "time": "6:15–7:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Friday",
+      "cell": "6:15 - 7:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-29",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 1095,
+     "end": 1145,
+     "time": "6:15–7:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Friday",
+      "cell": "6:15 - 7:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-05",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 1095,
+     "end": 1145,
+     "time": "6:15–7:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Friday",
+      "cell": "6:15 - 7:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-12",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 1095,
+     "end": 1145,
+     "time": "6:15–7:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Friday",
+      "cell": "6:15 - 7:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-19",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 1095,
+     "end": 1145,
+     "time": "6:15–7:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Friday",
+      "cell": "6:15 - 7:05 pm"
+     }
+    },
+    {
+     "date": "2027-02-26",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 1095,
+     "end": 1145,
+     "time": "6:15–7:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Friday",
+      "cell": "6:15 - 7:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-05",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 1095,
+     "end": 1145,
+     "time": "6:15–7:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Friday",
+      "cell": "6:15 - 7:05 pm"
+     }
+    },
+    {
+     "date": "2027-03-12",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 1095,
+     "end": 1145,
+     "time": "6:15–7:05p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Friday",
+      "cell": "6:15 - 7:05 pm"
+     }
+    },
+    {
+     "date": "2027-01-09",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 855,
+     "end": 905,
+     "time": "2:15–3:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Saturday",
+      "cell": "2:15 - 3:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-16",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 855,
+     "end": 905,
+     "time": "2:15–3:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Saturday",
+      "cell": "2:15 - 3:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-23",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 855,
+     "end": 905,
+     "time": "2:15–3:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Saturday",
+      "cell": "2:15 - 3:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-30",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 855,
+     "end": 905,
+     "time": "2:15–3:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Saturday",
+      "cell": "2:15 - 3:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-06",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 855,
+     "end": 905,
+     "time": "2:15–3:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Saturday",
+      "cell": "2:15 - 3:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-13",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 855,
+     "end": 905,
+     "time": "2:15–3:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Saturday",
+      "cell": "2:15 - 3:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-20",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 855,
+     "end": 905,
+     "time": "2:15–3:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Saturday",
+      "cell": "2:15 - 3:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-27",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 855,
+     "end": 905,
+     "time": "2:15–3:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Saturday",
+      "cell": "2:15 - 3:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-03-06",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 855,
+     "end": 905,
+     "time": "2:15–3:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Saturday",
+      "cell": "2:15 - 3:05 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-03-13",
+     "kind": "rink",
+     "type": "skating - family",
+     "reserve": null,
+     "label": "Family",
+     "style": "other",
+     "start": 855,
+     "end": 905,
+     "time": "2:15–3:05p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "CARDELREC Recreation Complex Goulbourn – Skating – January 4 to March 14",
+      "row": "Skating - Family",
+      "col": "Saturday",
+      "cell": "2:15 - 3:05 pm Play Free"
+     }
     }
    ]
   },
@@ -20130,13 +25848,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
    "short": "Johnny Leroux",
    "snapshot": {
-    "dir": "snapshots/2026-12-15",
+    "dir": "snapshots/2026-12-17",
     "file": "johnny-leroux-stittsville-community-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
     "status": 200,
-    "savedAt": "2026-12-15T16:03:54.688Z",
-    "sha256": "d5600bc2c89096401aa79623d34ba51c7a138db12a9075c52478fb989f03eb82",
+    "savedAt": "2026-12-17T16:42:27.636Z",
+    "sha256": "8da069df3b1efd0c5ac474cc4c3e797a25d9f7006cd3762b0786321a02368d89",
     "textChars": 935
    },
    "coverage": [],
@@ -20171,13 +25889,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
    "short": "Carp",
    "snapshot": {
-    "dir": "snapshots/2026-12-15",
+    "dir": "snapshots/2026-12-17",
     "file": "w-erskine-johnston-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
     "status": 200,
-    "savedAt": "2026-12-15T16:04:00.515Z",
-    "sha256": "0197324b65c1a8488fbc441d6220ebdc9fc3b7c1a882b98ba18332a56abb9c0e",
+    "savedAt": "2026-12-17T16:42:33.823Z",
+    "sha256": "c5c08667a4401fed40a72a9a624389ea146d86f9aecbbf692d3a45a73ddb4f7b",
     "textChars": 1001
    },
    "coverage": [
@@ -21538,13 +27256,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
    "short": "Bell Centennial",
    "snapshot": {
-    "dir": "snapshots/2026-12-15",
+    "dir": "snapshots/2026-12-17",
     "file": "bell-centennial-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
     "status": 200,
-    "savedAt": "2026-12-15T16:04:05.807Z",
-    "sha256": "ccb91becf583fc24f0626c7f08654c13cf9e21962d0b146a49a66dd838c0a4af",
+    "savedAt": "2026-12-17T16:42:40.621Z",
+    "sha256": "0bee9d81ed14a43651b0283febaa5a82076b9c85e14d22367479b7763b1f4503",
     "textChars": 989
    },
    "coverage": [
@@ -21555,6 +27273,15 @@
      "table": "Bell Centennial Arena – skating – September 2 to December 30",
      "dated": false,
      "span": 120,
+     "closedDates": []
+    },
+    {
+     "kind": "rink",
+     "from": "2027-01-02",
+     "to": "2027-03-20",
+     "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+     "dated": false,
+     "span": 78,
      "closedDates": []
     },
     {
@@ -22244,6 +27971,443 @@
      "src": {
       "table": "Bell Centennial Arena – skating – September 2 to December 30",
       "row": "Public skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-06",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 960,
+     "end": 1010,
+     "time": "4–4:50p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "4 - 4:50 pm"
+     }
+    },
+    {
+     "date": "2027-01-13",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 960,
+     "end": 1010,
+     "time": "4–4:50p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "4 - 4:50 pm"
+     }
+    },
+    {
+     "date": "2027-01-20",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 960,
+     "end": 1010,
+     "time": "4–4:50p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "4 - 4:50 pm"
+     }
+    },
+    {
+     "date": "2027-01-27",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 960,
+     "end": 1010,
+     "time": "4–4:50p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "4 - 4:50 pm"
+     }
+    },
+    {
+     "date": "2027-02-03",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 960,
+     "end": 1010,
+     "time": "4–4:50p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "4 - 4:50 pm"
+     }
+    },
+    {
+     "date": "2027-02-10",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 960,
+     "end": 1010,
+     "time": "4–4:50p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "4 - 4:50 pm"
+     }
+    },
+    {
+     "date": "2027-02-17",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 960,
+     "end": 1010,
+     "time": "4–4:50p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "4 - 4:50 pm"
+     }
+    },
+    {
+     "date": "2027-02-24",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 960,
+     "end": 1010,
+     "time": "4–4:50p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "4 - 4:50 pm"
+     }
+    },
+    {
+     "date": "2027-03-03",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 960,
+     "end": 1010,
+     "time": "4–4:50p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "4 - 4:50 pm"
+     }
+    },
+    {
+     "date": "2027-03-10",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 960,
+     "end": 1010,
+     "time": "4–4:50p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "4 - 4:50 pm"
+     }
+    },
+    {
+     "date": "2027-03-17",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 960,
+     "end": 1010,
+     "time": "4–4:50p",
+     "free": false,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Wednesday",
+      "cell": "4 - 4:50 pm"
+     }
+    },
+    {
+     "date": "2027-01-02",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-09",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-16",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-23",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-01-30",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-06",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-13",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-20",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-02-27",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-03-06",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-03-13",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
+      "col": "Saturday",
+      "cell": "8 - 8:50 pm Play Free"
+     }
+    },
+    {
+     "date": "2027-03-20",
+     "kind": "rink",
+     "type": "public skating",
+     "reserve": null,
+     "label": "Public",
+     "style": "pub",
+     "start": 1200,
+     "end": 1250,
+     "time": "8–8:50p",
+     "free": true,
+     "suspect": null,
+     "src": {
+      "table": "Bell Centennial Arena – Skating – January 2 to March 20",
+      "row": "Public Skating",
       "col": "Saturday",
       "cell": "8 - 8:50 pm Play Free"
      }
