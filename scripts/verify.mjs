@@ -19,7 +19,7 @@ if (FROM > TO) { console.error(`--from ${FROM} is after --to ${TO}. Did you mean
 if ((new Date(TO) - new Date(FROM)) / 864e5 > 62) { console.error(`${FROM} to ${TO} is more than 9 weeks: too much for one sheet. Try a shorter range.`); process.exit(1); }
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'sessions.json'), 'utf8'));
 
-const ENT = { '&nbsp;': ' ', '&amp;': '&', '&ndash;': '–', '&mdash;': '—', '&rsquo;': '’', '&#039;': "'", '&quot;': '"' };
+const ENT = { '&nbsp;': ' ', '&amp;': '&', '&ndash;': '–', '&mdash;': '—', '&#8211;': '–', '&#8212;': '—', '&#x2013;': '–', '&#x2014;': '—', '&rsquo;': '’', '&#039;': "'", '&quot;': '"' };
 const flat = h => h.replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ')
   .replace(/&[#\w]+;/g, e => ENT[e] ?? ' ').replace(/\s+/g, ' ').toLowerCase();
 const norm = s => s.replace(/\s+/g, ' ').trim().toLowerCase();
@@ -80,7 +80,7 @@ for (const f of CFG.facilities.filter(f => !f.exclude)) {
     const dated = head.slice(1).map(h => h.match(/^\w+day,?\s+(\w+)\s+(\d{1,2})$/i));
     let cols = null, isDated = false;
     if (head.length > 1 && dated.every(Boolean)) { cols = dated.map(m => [toIso(m[1], m[2])]); isDated = true; }
-    else { const r = t.caption.match(/(\w+)\s+(\d{1,2})(?:,\s*\d{4})?\s+to\s+(?:(\w+)\s+)?(\d{1,2})(?:,\s*\d{4})?\s*$/i);
+    else { const r = t.caption.match(/(\w+)\s+(\d{1,2})(?:,\s*\d{4})?\s*(?:\s+to\s+|[–—-])\s*(?:(\w+)\s+)?(\d{1,2})(?:,\s*\d{4})?\s*$/i);
       if (r && MONTHS.includes(r[1].toLowerCase())) { const a = toIso(r[1], r[2]); let b = toIso(r[3] || r[1], r[4]); if (b < a) b = b.replace(/^\d{4}/, y => +y + 1);
         cols = head.slice(1).map(h => { const w = WD.indexOf(h.trim().toLowerCase()); const out = [];
           for (let d = a; d <= b; d = addD(d, 1)) if (WD[new Date(d + 'T12:00:00Z').getUTCDay()] === WD[w]) out.push(d); return out; }); } }
