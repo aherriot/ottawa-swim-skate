@@ -111,7 +111,7 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
         if (weekdayOf(iso) !== wdName.toLowerCase()) problems.push(`${f.code} table ${ti + 1}: header "${wdName} ${mon} ${d}" but ${iso} is a ${weekdayOf(iso)}`);
         return [iso]; });
     } else {
-      const r = t.caption.match(/(\w+)\s+(\d{1,2})(?:,\s*\d{4})?\s+to\s+(?:(\w+)\s+)?(\d{1,2})(?:,\s*\d{4})?\s*$/i);
+      const r = t.caption.match(/(\w+)\s+(\d{1,2})(?:,\s*\d{4})?\s*(?:\s+to\s+|[–—-])\s*(?:(\w+)\s+)?(\d{1,2})(?:,\s*\d{4})?\s*$/i);
       if (!r) { // undated table: only a problem if it holds swim/skate rows
         if (body.some(row => actFor(row[0])?.show)) problems.push(`${f.code} table "${t.caption}": has swim/skate rows but no date range`);
         return; }
