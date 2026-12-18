@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-17",
+ "snapshot": "2026-12-18",
  "facilities": [
   {
    "code": "KLC",
@@ -9,13 +9,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
    "short": "Kanata Leisure",
    "snapshot": {
-    "dir": "snapshots/2026-12-17",
+    "dir": "snapshots/2026-12-18",
     "file": "kanata-leisure-centre-and-wave-pool.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
     "status": 200,
-    "savedAt": "2026-12-18T01:30:31.049Z",
-    "sha256": "09be062ccaa3ee767418969fe59bb2def15a7489c9743a85f7d2fc73277ffb2c",
+    "savedAt": "2026-12-18T16:13:34.899Z",
+    "sha256": "59e2fdb5a8c2198240e76096a7c0883241abb700f2d80e43951aae25a9f515aa",
     "textChars": 1484
    },
    "coverage": [
@@ -4396,13 +4396,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
    "short": "Jack Charron",
    "snapshot": {
-    "dir": "snapshots/2026-12-17",
+    "dir": "snapshots/2026-12-18",
     "file": "jack-charron-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
     "status": 200,
-    "savedAt": "2026-12-18T01:30:36.965Z",
-    "sha256": "8b15633eb0bedd7c4ab4464d2c8fc68f86e3cb27683c9ecffd12162a3b17ee90",
+    "savedAt": "2026-12-18T16:13:41.677Z",
+    "sha256": "d53466cb692d7a143cfc3f07f3c2e8977aa4b78d41e5e30ab2f9da7621df9d61",
     "textChars": 898
    },
    "coverage": [
@@ -5350,13 +5350,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
    "short": "Tony Graham",
    "snapshot": {
-    "dir": "snapshots/2026-12-17",
+    "dir": "snapshots/2026-12-18",
     "file": "tony-graham-recreation-complex-kanata.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
     "status": 200,
-    "savedAt": "2026-12-18T01:30:42.631Z",
-    "sha256": "dae51d90c34dc80a149e10dec4f6f30e6dd0d02db169574ceeea8be6d211db95",
+    "savedAt": "2026-12-18T16:13:47.721Z",
+    "sha256": "3346287cae4bf3877de90fe6d3b27c36fccb1963f0f98ecc4aa2acd9ec6a2c8e",
     "textChars": 1617
    },
    "coverage": [
@@ -6997,13 +6997,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
    "short": "Richcraft",
    "snapshot": {
-    "dir": "snapshots/2026-12-17",
+    "dir": "snapshots/2026-12-18",
     "file": "richcraft-recreation-complex-kanata.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
     "status": 200,
-    "savedAt": "2026-12-18T01:30:47.887Z",
-    "sha256": "8998bb96bff41160cd363d5e375f5bfbbf3af23f45ae310bc7210083dbe8b171",
+    "savedAt": "2026-12-18T16:13:52.953Z",
+    "sha256": "5d40fef25ce15a126bdd6d8c043878d25f1bb23afad9f5cfb121ffa69b38384a",
     "textChars": 2168
    },
    "coverage": [
@@ -10035,13 +10035,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
    "short": "Mlacak",
    "snapshot": {
-    "dir": "snapshots/2026-12-17",
+    "dir": "snapshots/2026-12-18",
     "file": "john-g-mlacak-centre.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
     "status": 200,
-    "savedAt": "2026-12-18T01:30:53.796Z",
-    "sha256": "5cad94d996185300c55cd06a818a2d211d1d8c36ffd108d19547b6c5932d801c",
+    "savedAt": "2026-12-18T16:13:59.582Z",
+    "sha256": "46aa9d1ba80e0ae5bd450b797a23796c62d99d43b8a9d1ff90c7814eca984c69",
     "textChars": 1274
    },
    "coverage": [
@@ -10923,13 +10923,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
    "short": "Goulbourn",
    "snapshot": {
-    "dir": "snapshots/2026-12-17",
+    "dir": "snapshots/2026-12-18",
     "file": "cardelrec-recreation-complex-goulbourn.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
     "status": 200,
-    "savedAt": "2026-12-18T01:30:59.117Z",
-    "sha256": "79cd5009e25789ad45ff3cd10cf08693087fd99a8264f8c1defb16c0dee24b95",
+    "savedAt": "2026-12-18T16:14:04.878Z",
+    "sha256": "309ba7461783711e50d59e9b840879d4c33fa233423b3d3ca58a9f29f31398de",
     "textChars": 1928
    },
    "coverage": [
@@ -25848,13 +25848,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
    "short": "Johnny Leroux",
    "snapshot": {
-    "dir": "snapshots/2026-12-17",
+    "dir": "snapshots/2026-12-18",
     "file": "johnny-leroux-stittsville-community-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
     "status": 200,
-    "savedAt": "2026-12-18T01:31:04.717Z",
-    "sha256": "8c501a0c89b334a7b83132aed474c95ef18c551e7bc0520aeb1b6231c93d4b8e",
+    "savedAt": "2026-12-18T16:14:10.968Z",
+    "sha256": "193ebf0c7566c893dadf099f9c2ef5a230477037de75da4acc540abdb7e34c54",
     "textChars": 935
    },
    "coverage": [],
@@ -25889,13 +25889,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
    "short": "Carp",
    "snapshot": {
-    "dir": "snapshots/2026-12-17",
+    "dir": "snapshots/2026-12-18",
     "file": "w-erskine-johnston-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
     "status": 200,
-    "savedAt": "2026-12-18T01:31:10.030Z",
-    "sha256": "2e1a1006f3e4429f3977aec057c89e45f3efd406249b6701fbaa3aa519079ce0",
+    "savedAt": "2026-12-18T16:14:16.794Z",
+    "sha256": "8b0b8a687edc27c89506a91808ef31a117446bf80dcd7260bb2cd182dad55cff",
     "textChars": 1001
    },
    "coverage": [
@@ -27256,13 +27256,13 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
    "short": "Bell Centennial",
    "snapshot": {
-    "dir": "snapshots/2026-12-17",
+    "dir": "snapshots/2026-12-18",
     "file": "bell-centennial-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
     "status": 200,
-    "savedAt": "2026-12-18T01:31:15.669Z",
-    "sha256": "4ec145595c03a1349b4e68e22622132805e776f80accb7bd8d4ecb55359a456f",
+    "savedAt": "2026-12-18T16:14:22.703Z",
+    "sha256": "1bd8a28e1def0d36bde2a22591ced30fed2483914adc0eddc3bd73cababa06a9",
     "textChars": 989
    },
    "coverage": [
