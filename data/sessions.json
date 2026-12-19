@@ -14,8 +14,8 @@
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
     "status": 200,
-    "savedAt": "2026-12-18T16:13:34.899Z",
-    "sha256": "59e2fdb5a8c2198240e76096a7c0883241abb700f2d80e43951aae25a9f515aa",
+    "savedAt": "2026-12-19T01:22:57.507Z",
+    "sha256": "80f4f815cc9fc48e9a0de04405ef9f416559319743fcda5971a48b56cd254964",
     "textChars": 1484
    },
    "coverage": [
@@ -4401,9 +4401,9 @@
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
     "status": 200,
-    "savedAt": "2026-12-18T16:13:41.677Z",
-    "sha256": "d53466cb692d7a143cfc3f07f3c2e8977aa4b78d41e5e30ab2f9da7621df9d61",
-    "textChars": 898
+    "savedAt": "2026-12-19T01:23:03.544Z",
+    "sha256": "7731b09e02af59534b65f595e9f51a3a90b4322a433d07bf2812926f5c2841b2",
+    "textChars": 1009
    },
    "coverage": [
     {
@@ -4426,7 +4426,7 @@
     }
    ],
    "notices": [
-    "Holiday skates added | Monday, December 21 | Family Skate, noon to 12:50 pm | Public Skate, 1 to 1:50 pm"
+    "Holiday skates added | Monday, December 21 | Family Skate, noon to 12:50 pm | Public Skate, 1 to 1:50 pm | Tuesday, December 29 | Stick and puck - preschool to youth (3 to 17 years), 2 to 2:50 pm (reservations required)"
    ],
    "overrides": [
     {
@@ -5355,8 +5355,8 @@
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
     "status": 200,
-    "savedAt": "2026-12-18T16:13:47.721Z",
-    "sha256": "3346287cae4bf3877de90fe6d3b27c36fccb1963f0f98ecc4aa2acd9ec6a2c8e",
+    "savedAt": "2026-12-19T01:23:09.079Z",
+    "sha256": "c3c52836a09f9b816a5d22c352ab1e9831dfb6be65e69964d9e83b9b7bb20b42",
     "textChars": 1617
    },
    "coverage": [
@@ -7002,8 +7002,8 @@
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
     "status": 200,
-    "savedAt": "2026-12-18T16:13:52.953Z",
-    "sha256": "5d40fef25ce15a126bdd6d8c043878d25f1bb23afad9f5cfb121ffa69b38384a",
+    "savedAt": "2026-12-19T01:23:14.365Z",
+    "sha256": "009b564a0fb186896e5b0e1c5a27422882d1f18c29b7568a9dee5e768f571a94",
     "textChars": 2168
    },
    "coverage": [
@@ -10040,8 +10040,8 @@
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
     "status": 200,
-    "savedAt": "2026-12-18T16:13:59.582Z",
-    "sha256": "46aa9d1ba80e0ae5bd450b797a23796c62d99d43b8a9d1ff90c7814eca984c69",
+    "savedAt": "2026-12-19T01:23:20.807Z",
+    "sha256": "c5e031d9aaaf4fca38974770e2aa3580d4ae22e06cc0561062cc40981ebdfc1c",
     "textChars": 1274
    },
    "coverage": [
@@ -10928,8 +10928,8 @@
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
     "status": 200,
-    "savedAt": "2026-12-18T16:14:04.878Z",
-    "sha256": "309ba7461783711e50d59e9b840879d4c33fa233423b3d3ca58a9f29f31398de",
+    "savedAt": "2026-12-19T01:23:26.339Z",
+    "sha256": "feb340a62476e1529dfe9f45fc95609e5db852711099bc3a2f01fd5545e4ef2a",
     "textChars": 1928
    },
    "coverage": [
@@ -10982,7 +10982,7 @@
      "kind": "pool",
      "from": "2027-01-04",
      "to": "2027-03-14",
-     "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+     "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
      "dated": false,
      "span": 70,
      "closedDates": []
@@ -17643,7 +17643,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17662,7 +17662,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17681,7 +17681,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17700,7 +17700,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17719,7 +17719,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17738,7 +17738,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17757,7 +17757,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17776,7 +17776,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17795,7 +17795,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17814,7 +17814,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17833,7 +17833,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17852,7 +17852,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17871,7 +17871,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17890,7 +17890,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17909,7 +17909,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17928,7 +17928,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17947,7 +17947,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17966,7 +17966,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -17985,7 +17985,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18004,7 +18004,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Monday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18023,7 +18023,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18042,7 +18042,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18061,7 +18061,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18080,7 +18080,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18099,7 +18099,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18118,7 +18118,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18137,7 +18137,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18156,7 +18156,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18175,7 +18175,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18194,7 +18194,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18213,7 +18213,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18232,7 +18232,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18251,7 +18251,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18270,7 +18270,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18289,7 +18289,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18308,7 +18308,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18327,7 +18327,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18346,7 +18346,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18365,7 +18365,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18384,7 +18384,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18403,7 +18403,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18422,7 +18422,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18441,7 +18441,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18460,7 +18460,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18479,7 +18479,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18498,7 +18498,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18517,7 +18517,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18536,7 +18536,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18555,7 +18555,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18574,7 +18574,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Tuesday",
       "cell": "8:30 - 9:30 am, 11:30 am - 12:30 pm, 1:30 - 2:30 pm"
@@ -18593,7 +18593,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18612,7 +18612,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18631,7 +18631,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18650,7 +18650,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18669,7 +18669,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18688,7 +18688,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18707,7 +18707,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18726,7 +18726,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18745,7 +18745,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18764,7 +18764,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18783,7 +18783,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18802,7 +18802,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18821,7 +18821,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18840,7 +18840,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18859,7 +18859,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18878,7 +18878,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18897,7 +18897,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18916,7 +18916,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18935,7 +18935,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18954,7 +18954,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Wednesday",
       "cell": "11:15 am - 12:15 pm, 12:15 - 1:15 pm"
@@ -18973,7 +18973,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -18992,7 +18992,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19011,7 +19011,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19030,7 +19030,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19049,7 +19049,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19068,7 +19068,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19087,7 +19087,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19106,7 +19106,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19125,7 +19125,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19144,7 +19144,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19163,7 +19163,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19182,7 +19182,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19201,7 +19201,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19220,7 +19220,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19239,7 +19239,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19258,7 +19258,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19277,7 +19277,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19296,7 +19296,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19315,7 +19315,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19334,7 +19334,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19353,7 +19353,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19372,7 +19372,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19391,7 +19391,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19410,7 +19410,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19429,7 +19429,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19448,7 +19448,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19467,7 +19467,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19486,7 +19486,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19505,7 +19505,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19524,7 +19524,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Thursday",
       "cell": "8:30 - 9:30 am, 10:30 - 11:30 am, 11:30 am - 12:30 pm"
@@ -19543,7 +19543,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Friday",
       "cell": "12:15 - 1:15 pm"
@@ -19562,7 +19562,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Friday",
       "cell": "12:15 - 1:15 pm"
@@ -19581,7 +19581,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Friday",
       "cell": "12:15 - 1:15 pm"
@@ -19600,7 +19600,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Friday",
       "cell": "12:15 - 1:15 pm"
@@ -19619,7 +19619,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Friday",
       "cell": "12:15 - 1:15 pm"
@@ -19638,7 +19638,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Friday",
       "cell": "12:15 - 1:15 pm"
@@ -19657,7 +19657,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Friday",
       "cell": "12:15 - 1:15 pm"
@@ -19676,7 +19676,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Friday",
       "cell": "12:15 - 1:15 pm"
@@ -19695,7 +19695,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Friday",
       "cell": "12:15 - 1:15 pm"
@@ -19714,7 +19714,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Friday",
       "cell": "12:15 - 1:15 pm"
@@ -19733,7 +19733,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Saturday",
       "cell": "12:30 - 1:30 pm Play Free"
@@ -19752,7 +19752,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Saturday",
       "cell": "12:30 - 1:30 pm Play Free"
@@ -19771,7 +19771,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Saturday",
       "cell": "12:30 - 1:30 pm Play Free"
@@ -19790,7 +19790,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Saturday",
       "cell": "12:30 - 1:30 pm Play Free"
@@ -19809,7 +19809,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Saturday",
       "cell": "12:30 - 1:30 pm Play Free"
@@ -19828,7 +19828,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Saturday",
       "cell": "12:30 - 1:30 pm Play Free"
@@ -19847,7 +19847,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Saturday",
       "cell": "12:30 - 1:30 pm Play Free"
@@ -19866,7 +19866,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Saturday",
       "cell": "12:30 - 1:30 pm Play Free"
@@ -19885,7 +19885,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Saturday",
       "cell": "12:30 - 1:30 pm Play Free"
@@ -19904,7 +19904,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Saturday",
       "cell": "12:30 - 1:30 pm Play Free"
@@ -19923,7 +19923,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Sunday",
       "cell": "12:30 - 1:30 pm"
@@ -19942,7 +19942,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Sunday",
       "cell": "12:30 - 1:30 pm"
@@ -19961,7 +19961,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Sunday",
       "cell": "12:30 - 1:30 pm"
@@ -19980,7 +19980,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Sunday",
       "cell": "12:30 - 1:30 pm"
@@ -19999,7 +19999,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Sunday",
       "cell": "12:30 - 1:30 pm"
@@ -20018,7 +20018,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Sunday",
       "cell": "12:30 - 1:30 pm"
@@ -20037,7 +20037,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Sunday",
       "cell": "12:30 - 1:30 pm"
@@ -20056,7 +20056,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Sunday",
       "cell": "12:30 - 1:30 pm"
@@ -20075,7 +20075,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Sunday",
       "cell": "12:30 - 1:30 pm"
@@ -20094,7 +20094,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Preschool Swim",
       "col": "Sunday",
       "cell": "12:30 - 1:30 pm"
@@ -20113,7 +20113,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20132,7 +20132,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20151,7 +20151,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20170,7 +20170,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20189,7 +20189,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20208,7 +20208,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20227,7 +20227,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20246,7 +20246,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20265,7 +20265,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20284,7 +20284,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20303,7 +20303,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20322,7 +20322,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20341,7 +20341,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20360,7 +20360,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20379,7 +20379,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20398,7 +20398,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20417,7 +20417,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20436,7 +20436,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20455,7 +20455,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20474,7 +20474,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Monday",
       "cell": "9:15 - 10:15 am, 1:15 - 2:15 pm"
@@ -20493,7 +20493,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Wednesday",
       "cell": "1:15 - 2:15 pm"
@@ -20512,7 +20512,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Wednesday",
       "cell": "1:15 - 2:15 pm"
@@ -20531,7 +20531,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Wednesday",
       "cell": "1:15 - 2:15 pm"
@@ -20550,7 +20550,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Wednesday",
       "cell": "1:15 - 2:15 pm"
@@ -20569,7 +20569,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Wednesday",
       "cell": "1:15 - 2:15 pm"
@@ -20588,7 +20588,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Wednesday",
       "cell": "1:15 - 2:15 pm"
@@ -20607,7 +20607,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Wednesday",
       "cell": "1:15 - 2:15 pm"
@@ -20626,7 +20626,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Wednesday",
       "cell": "1:15 - 2:15 pm"
@@ -20645,7 +20645,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Wednesday",
       "cell": "1:15 - 2:15 pm"
@@ -20664,7 +20664,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Wednesday",
       "cell": "1:15 - 2:15 pm"
@@ -20683,7 +20683,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Thursday",
       "cell": "1:15 - 2:15 pm"
@@ -20702,7 +20702,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Thursday",
       "cell": "1:15 - 2:15 pm"
@@ -20721,7 +20721,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Thursday",
       "cell": "1:15 - 2:15 pm"
@@ -20740,7 +20740,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Thursday",
       "cell": "1:15 - 2:15 pm"
@@ -20759,7 +20759,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Thursday",
       "cell": "1:15 - 2:15 pm"
@@ -20778,7 +20778,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Thursday",
       "cell": "1:15 - 2:15 pm"
@@ -20797,7 +20797,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Thursday",
       "cell": "1:15 - 2:15 pm"
@@ -20816,7 +20816,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Thursday",
       "cell": "1:15 - 2:15 pm"
@@ -20835,7 +20835,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Thursday",
       "cell": "1:15 - 2:15 pm"
@@ -20854,7 +20854,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Thursday",
       "cell": "1:15 - 2:15 pm"
@@ -20873,7 +20873,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -20892,7 +20892,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -20911,7 +20911,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -20930,7 +20930,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -20949,7 +20949,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -20968,7 +20968,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -20987,7 +20987,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21006,7 +21006,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21025,7 +21025,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21044,7 +21044,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21063,7 +21063,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21082,7 +21082,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21101,7 +21101,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21120,7 +21120,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21139,7 +21139,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21158,7 +21158,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21177,7 +21177,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21196,7 +21196,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21215,7 +21215,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21234,7 +21234,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim",
       "col": "Friday",
       "cell": "1:15 - 2:15 pm, 7 - 8:30 pm"
@@ -21253,7 +21253,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Saturday",
       "cell": "1:30 - 4 pm Play Free"
@@ -21272,7 +21272,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Saturday",
       "cell": "1:30 - 4 pm Play Free"
@@ -21291,7 +21291,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Saturday",
       "cell": "1:30 - 4 pm Play Free"
@@ -21310,7 +21310,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Saturday",
       "cell": "1:30 - 4 pm Play Free"
@@ -21329,7 +21329,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Saturday",
       "cell": "1:30 - 4 pm Play Free"
@@ -21348,7 +21348,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Saturday",
       "cell": "1:30 - 4 pm Play Free"
@@ -21367,7 +21367,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Saturday",
       "cell": "1:30 - 4 pm Play Free"
@@ -21386,7 +21386,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Saturday",
       "cell": "1:30 - 4 pm Play Free"
@@ -21405,7 +21405,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Saturday",
       "cell": "1:30 - 4 pm Play Free"
@@ -21424,7 +21424,7 @@
      "free": true,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Saturday",
       "cell": "1:30 - 4 pm Play Free"
@@ -21443,7 +21443,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Sunday",
       "cell": "1:30 - 4 pm"
@@ -21462,7 +21462,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Sunday",
       "cell": "1:30 - 4 pm"
@@ -21481,7 +21481,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Sunday",
       "cell": "1:30 - 4 pm"
@@ -21500,7 +21500,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Sunday",
       "cell": "1:30 - 4 pm"
@@ -21519,7 +21519,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Sunday",
       "cell": "1:30 - 4 pm"
@@ -21538,7 +21538,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Sunday",
       "cell": "1:30 - 4 pm"
@@ -21557,7 +21557,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Sunday",
       "cell": "1:30 - 4 pm"
@@ -21576,7 +21576,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Sunday",
       "cell": "1:30 - 4 pm"
@@ -21595,7 +21595,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Sunday",
       "cell": "1:30 - 4 pm"
@@ -21614,7 +21614,7 @@
      "free": false,
      "suspect": null,
      "src": {
-      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 – March 14",
+      "table": "CARDELREC Recreation Complex-Goulbourn – Swimming and Aquafitness – January 4 to March 14",
       "row": "Public Swim – with slide",
       "col": "Sunday",
       "cell": "1:30 - 4 pm"
@@ -25853,8 +25853,8 @@
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
     "status": 200,
-    "savedAt": "2026-12-18T16:14:10.968Z",
-    "sha256": "193ebf0c7566c893dadf099f9c2ef5a230477037de75da4acc540abdb7e34c54",
+    "savedAt": "2026-12-19T01:23:32.183Z",
+    "sha256": "650579cc7f5e977d2b2bc69f9b5bae8f998f74f04e108a4c77ba0d4325dcdc96",
     "textChars": 935
    },
    "coverage": [],
@@ -25894,9 +25894,9 @@
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
     "status": 200,
-    "savedAt": "2026-12-18T16:14:16.794Z",
-    "sha256": "8b0b8a687edc27c89506a91808ef31a117446bf80dcd7260bb2cd182dad55cff",
-    "textChars": 1001
+    "savedAt": "2026-12-19T01:23:37.614Z",
+    "sha256": "f396b7ea50e5b572011a424e4e30cef19500b6f3e09883521a2a04045582a450",
+    "textChars": 1135
    },
    "coverage": [
     {
@@ -25921,8 +25921,8 @@
     }
    ],
    "notices": [
-    "Schedule changes | Friday, November 27 | All drop-in skating and ice sports, cancelled | Sunday, November 29 | All drop-in skating, cancelled | Friday, December 25 | All drop-in skating and ice sports, cancelled",
-    "Schedule changes | Friday, November 27 | All drop-in skating and ice sports, cancelled | Friday, December 25 | All drop-in skating and ice sports, cancelled"
+    "Schedule changes | Friday, December 25 | All drop-in skating and ice sports, cancelled | Holiday skates added | Tuesday, December 22 | Stick and puck - preschool to youth (3 to 17 years), 12:30 to 1:20 pm (reservations required) | Tuesday, December 29 | Stick and puck - preschool to youth (3 to 17 years), 12:30 to 1:20 pm (reservations required)",
+    "Schedule change | Friday, December 25 | All drop-in skating and ice sports, cancelled"
    ],
    "overrides": [
     {
@@ -27261,9 +27261,9 @@
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
     "finalUrl": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
     "status": 200,
-    "savedAt": "2026-12-18T16:14:22.703Z",
-    "sha256": "1bd8a28e1def0d36bde2a22591ced30fed2483914adc0eddc3bd73cababa06a9",
-    "textChars": 989
+    "savedAt": "2026-12-19T01:23:43.086Z",
+    "sha256": "7b50fec561f15dfa15bf7c011938afcb0d2512f2ccf98d29776c5e73792ddb2a",
+    "textChars": 1102
    },
    "coverage": [
     {
@@ -27297,7 +27297,7 @@
     }
    ],
    "notices": [
-    "Winter Break cancellations | Saturday, December 26 | All drop-in skating and ice sports, cancelled. | Holiday skates added | Tuesday, December 29 | Family Skate, 2 to 2:50 pm | Public Skate, 3 to 3:50 pm",
+    "Winter Break cancellations | Saturday, December 26 | All drop-in skating and ice sports, cancelled. | Holiday skates added | Wednesday, December 23 | Stick and puck - preschool to youth (3 to 17 years), 6 to 6:50 pm (reservations required) | Tuesday, December 29 | Family Skate, 2 to 2:50 pm | Public Skate, 3 to 3:50 pm",
     "Schedule changes | Saturday, December 26 | All drop-in skating and ice sports, cancelled. | Holiday Skates added | Tuesday, December 29 | Family Skate, 2 to 2:50 pm | Public Skate, 3 to 3:50 pm"
    ],
    "overrides": [
