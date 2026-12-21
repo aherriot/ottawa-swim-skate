@@ -297,5 +297,10 @@
   "show": false,
   "auto": true,
   "decided": "auto 2026-12-17: hidden by your rule \"no hockey or ice sports\" (seen at BCA)"
+ },
+ "Hot Tub": {
+  "show": false,
+  "auto": true,
+  "decided": "auto 2026-12-20: hidden by your rule \"no hot tub or sauna\" (seen at KLC)"
  }
 }
