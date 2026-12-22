@@ -89,9 +89,9 @@ const places = facilities.map(f => ({ c: f.code, s: f.short, n: f.name, ad: f.ad
 const attribution = (data.source?.attribution || []).filter(t => !/^address data/i.test(t));
 const escH = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const link = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
-const creditHtml = `<p class="credit">Created by ${link('https://aherriot.com', '<b>Andrew Herriot</b>')}</p>` + (attribution.length ? `
+const creditHtml = `<p class="credit">Created by <b>Andrew Herriot</b> · ${link('https://aherriot.com', 'aherriot.com')}</p>` + (attribution.length ? `
  <p class="credit data">Schedule data from ${link('https://ottrec.ca/', 'ottrec.ca')}. ${
-  attribution.map(t => escH(t).replace(/https:\/\/\S+/g, u => link(u, u.replace('https://', '')))).join('. ').replace(/\.\. /g, '. ')}</p>` : '');
+  attribution.map(t => escH(t).replace(/https:\/\/\S+/g, u => link(u, u.replace('https://', '')))).join('<br>')}</p>` : '');
 const payload = { ...(attribution.length ? { credit: attribution } : {}), snapshot: data.snapshot, built: new Date().toISOString(), from: FROM, to: TO, places, days };
 const json = JSON.stringify(payload).replace(/</g, '\\u003c');
 
@@ -245,7 +245,7 @@ details.s.free[open] summary{background:var(--hl)}
 .spot .nt{color:var(--accent);font-weight:600;margin-top:4px}
 .spot .links{display:flex;gap:18px;margin-top:8px}
 .about .cols{columns:2 300px;column-gap:28px;color:var(--mute);font-size:16px}
-.about p{margin:0 0 10px;break-inside:avoid}.about .credit{margin:14px 0 0;font-size:18px}.about .credit.data{margin-top:4px;font-size:14px;color:var(--mute);overflow-wrap:anywhere}.about .credit a{color:inherit}.about p b{color:var(--ink)}
+.about p{margin:0 0 10px;break-inside:avoid}.about .credit{margin:14px 0 0;font-size:20px}.about .credit.data{margin-top:6px;font-size:16px;line-height:1.45;color:var(--ink);overflow-wrap:anywhere}.about .credit a{color:inherit}.about p b{color:var(--ink)}
 
 #sheet{position:absolute;left:-10000px;top:0;color-scheme:light}
 @page{size:letter;margin:.5in}
