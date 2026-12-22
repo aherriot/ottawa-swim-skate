@@ -75,7 +75,8 @@ for (const f of facilities) { const seen = new Set();
     const detail = tidy(g.detail.join(' ').trim() || g.line);
     if (!detail || HOURS.test(detail) || /please see|see the|for more information/i.test(detail)) continue;
     if (HIDDEN.some(h => detail.toLowerCase().startsWith(h))) continue;           // about an activity you hid
-    const head = tidy(g.head); const useHead = head && !/\d/.test(head) && !detail.toLowerCase().startsWith(head.toLowerCase().replace(/,.*/, ''));
+    const head = g.head === 'City notice' ? '' : tidy(g.head);   // that one is pull.mjs's stand-in, not the City's words
+    const useHead = head && !/\d/.test(head) && !detail.toLowerCase().startsWith(head.toLowerCase().replace(/,.*/, ''));
     const msg = (useHead ? head + ': ' : '') + detail.charAt(0).toUpperCase() + detail.slice(1);
     for (const d of g.dates) { const key = d + '|' + detail.toLowerCase(); if (seen.has(key)) continue; seen.add(key);
       const day = days.find(x => x.d === d); if (day) (day.c ||= []).push({ f: f.code, t: msg }); } } }
@@ -83,7 +84,12 @@ for (const f of facilities) { const seen = new Set();
 const places = facilities.map(f => ({ c: f.code, s: f.short, n: f.name, ad: f.address || '', u: f.url || '',
   k: [...kindsOf(f)].filter(k => f.sessions.some(s => s.kind === k)),
   notes: [...new Set(f.coverage.filter(c => c.note).map(c => c.note))] }));
-const payload = { snapshot: data.snapshot, built: new Date().toISOString(), from: FROM, to: TO, places, days };
+// Credit the ottrec dataset with its own attribution text (required by its licence) plus a link to ottrec.ca.
+const attribution = data.source?.attribution || [];
+const escH = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const creditHtml = attribution.length ? `<p class="credit">Schedule data from <a href="https://ottrec.ca/" target="_blank" rel="noopener"><b>ottrec.ca</b></a>, which covers every City of Ottawa recreation facility.<br>${
+  attribution.map(t => escH(t).replace(/https:\/\/\S+/g, u => `<a href="${u}" target="_blank" rel="noopener">${u.replace('https://', '')}</a>`)).join('<br>')}</p>` : '';
+const payload = { ...(attribution.length ? { credit: attribution } : {}), snapshot: data.snapshot, built: new Date().toISOString(), from: FROM, to: TO, places, days };
 const json = JSON.stringify(payload).replace(/</g, '\\u003c');
 
 const html = `<!DOCTYPE html>
@@ -270,10 +276,10 @@ details.s.free[open] summary{background:var(--hl)}
  <div class="grid" id="days"></div>
  <section class="places"><h2>Places</h2><div class="pgrid" id="places"></div></section>
  <section class="about"><h2>About</h2><div class="cols">
-  <p><b>★ Free</b> is the City's Play Free: “free drop-in activities for children and youth (aged 17 and under), and accompanying adults.” Saturdays, or Sundays at arenas with no Saturday public or family skate. Wave swim is not included.</p>
+  <p><b>★ Free</b> is the City's Play Free: “free drop-in activities for children and youth (aged 17 and under), and accompanying adults.” Saturdays, or Sundays at arenas with no Saturday public or family skate. Wave swim is not included.${data.source?.freeByRule ? ' Sessions are marked free using that rule, so check the City page for exceptions.' : ''}</p>
   <p><b>Reserve</b> means the City asks you to book a spot online.</p>
   <p>Built from the City's facility pages as saved on the date at the top. Schedules change, so check the facility page before you go. Tap any session for directions and the City page.</p>
- </div></section>
+ </div>${creditHtml}</section>
 </main>
 <script>
 {
@@ -416,7 +422,7 @@ function sheetModel() {
  const now = nowParts(), last = nextDay(now.date, PRINT_DAYS - 1);
  const keep = (d, k, x) => st[k] ? (d.n.find(n => n.k === k && n.x === x)?.f || []).filter(c => !st.off.includes(c)) : [];
  const filters = filterText(now);
- return { snapshot: DATA.snapshot, age: Math.round((dt(now.date) - dt(DATA.snapshot)) / 864e5), kinds: { pool: st.pool, rink: st.rink }, filters,
+ return { snapshot: DATA.snapshot, credit: DATA.credit || [], age: Math.round((dt(now.date) - dt(DATA.snapshot)) / 864e5), kinds: { pool: st.pool, rink: st.rink }, filters,
   idle: filters ? 'nothing matches these filters' : 'nothing you picked is scheduled',
   places: DATA.places.filter(p => !st.off.includes(p.c) && (!p.k.length || p.k.some(k => st[k]))).map(p => ({ c: p.c, s: p.s, notes: p.notes })),
   days: DATA.days.filter(d => d.d >= now.date && d.d <= last).map(d => ({ d: d.d,

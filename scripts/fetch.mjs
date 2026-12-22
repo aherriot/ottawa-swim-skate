@@ -1,3 +1,4 @@
+// FALLBACK: schedules normally come from ottrec (scripts/pull.mjs). Use this if ottrec stops working.
 // Save City of Ottawa facility pages as dated snapshots, using a VISIBLE Chrome window
 // that you watch. If a page doesn't load normally, sort it out in the window yourself
 // and the script carries on.
@@ -80,7 +81,8 @@ if (mode === 'discover') {
 } else {
   const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'facilities.json'), 'utf8'));
   const manifestPath = path.join(OUT, '_manifest.json');
-  const manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf8')) : {};
+  let manifest = fs.existsSync(manifestPath) ? JSON.parse(fs.readFileSync(manifestPath, 'utf8')) : {};
+  if (manifest._source) { fs.rmSync(OUT, { recursive: true }); fs.mkdirSync(OUT, { recursive: true }); manifest = {}; } // today's came from ottrec (pull.mjs): start over
   const urls = [...cfg.facilities.filter(f => !f.exclude).map(f => f.url), ...(cfg.extra_pages || [])];
   for (const url of urls) {
     const slug = new URL(url).pathname.split('/').filter(Boolean).at(-1);

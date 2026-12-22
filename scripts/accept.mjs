@@ -8,12 +8,17 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const sug = JSON.parse(fs.readFileSync(path.join(ROOT, 'out', 'suggested-overrides.json'), 'utf8'));
 const args = process.argv.slice(2);
 const line = (o, i) => `${i + 1}. ${o.facility} ${o.action} ${o.date} ${o.activity || o.kind}${o.time ? ' ' + o.time : ''}  ← "${o.quote}"`;
-if (!sug.overrides.length) { console.log('No suggestions to accept.'); process.exit(0); }
-if (args.includes('--list')) { sug.overrides.forEach((o, i) => console.log(line(o, i))); process.exit(0); }
+const stale = sug.stale || [];
+if (!sug.overrides.length && !stale.length) { console.log('No suggestions to accept.'); process.exit(0); }
+if (args.includes('--list')) { stale.forEach(o => console.log('will remove (notice gone):', line(o, -1).slice(3))); sug.overrides.forEach((o, i) => console.log(line(o, i))); process.exit(0); }
 const pick = args.length ? args.map(Number).map(n => sug.overrides[n - 1]).filter(Boolean) : sug.overrides;
 const p = path.join(ROOT, 'config', 'overrides.json');
 const cfg = JSON.parse(fs.readFileSync(p, 'utf8'));
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Toronto' });
+// Overrides whose notice the City has since removed or reworded (found by parse.mjs)
+const gone = new Set(stale.map(o => JSON.stringify(o)));
+cfg.overrides = cfg.overrides.filter(o => !gone.has(JSON.stringify(o)));
+stale.forEach(o => console.log('removed (notice gone)', line(o, -1).slice(3)));
 for (const o of pick) { const { suggested, ...rest } = o; cfg.overrides.push({ ...rest, accepted: `${today} from snapshot ${sug.snapshot}` }); }
 fs.writeFileSync(p, JSON.stringify(cfg, null, 1));
 pick.forEach(o => console.log('accepted', line(o, sug.overrides.indexOf(o))));

@@ -5,6 +5,7 @@
   "main": "index.js",
   "scripts": {
     "discover": "node scripts/fetch.mjs discover",
+    "pull": "node scripts/pull.mjs",
     "fetch": "node scripts/fetch.mjs",
     "parse": "node scripts/parse.mjs",
     "verify": "node scripts/verify.mjs",

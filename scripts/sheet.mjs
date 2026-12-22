@@ -4,6 +4,7 @@
 // self-contained: web.mjs copies their source into the page with .toString().
 //
 // sheetHtml(M) -> the pages' HTML. M = {
+//   credit: [attribution lines for the data source, may be empty],
 //   snapshot: 'YYYY-MM-DD', age: days between snapshot and printing,
 //   places: [{ c: code, s: short name, notes: [..] }]   (the places in use; no addresses on the sheet),
 //   days:   [{ d: 'YYYY-MM-DD', s: [{ k: 'pool'|'rink', l: label, a: start min, b: end min, f: code, fr, r, q }],
@@ -99,6 +100,7 @@ ${days.map(row).join('')}
 <footer>
   ${fnotes.length || sus.length ? `<div class="box"><h4>Notes</h4>${fnotes.length ? `<div class="fn">${fnotes.map(esc).join(' · ')}</div>` : ''}${sus.length ? `<div class="sus"><b>? Check:</b> ${sus.map(esc).join(' ')}</div>` : ''}</div>` : '<div></div>'}
   <div class="box"><h4>★ Free with kids</h4>Play Free: “free drop-in activities for children and youth (aged 17 and under), and accompanying adults.” Saturdays, or Sundays at arenas with no Saturday public or family skate. Wave swim not included.</div>
+  ${M.credit?.length ? `<div class="credit">Schedule data from ottrec.ca · ${M.credit.map(esc).join(' · ')}</div>` : ''}
 </footer></div>`;
   };
   return weeks.map(page).join('');
@@ -172,6 +174,7 @@ tr.nt td { font-size: .76em; font-style: italic; padding: 0 .55em .35em; color: 
 tr.nt .sep { margin: 0 .5em; }
 
 footer { flex-shrink: 0; margin-top: auto; padding-top: .55em; display: grid; grid-template-columns: 1.5fr 1fr; gap: .7em; font-size: .74em; line-height: 1.32; }
+footer .credit { grid-column: 1 / -1; font-size: .82em; line-height: 1.2; }
 footer .box { border-top: 2px solid #000; padding-top: .25em; }
 footer h4 { margin: 0 0 .15em; font-size: 1.1em; text-transform: uppercase; letter-spacing: .06em; }
 .sus { font-weight: 600; } .fn { font-style: italic; } .fn + .sus { margin-top: .3em; }

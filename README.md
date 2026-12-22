@@ -3,43 +3,63 @@
 Black-and-white, letter-size printout (one week per page) of City of Ottawa drop-in swimming and skating
 for Kanata, Stittsville, Carp, Bells Corners. One row per day; swims split into Morning / Afternoon / Evening, lane swims in their own am/pm columns, skating as one list per day.
 
-## Daily on GitHub (automatic)
+## Where the data comes from
 
-`.github/workflows/pages.yml` runs every day at 5:15 am Ottawa time (and on demand from the Actions tab).
+[ottrec](https://ottrec.ca) by Patrick Gaskin reads every City of Ottawa recreation page and publishes the result at
+[data.ottrec.ca](https://data.ottrec.ca). `scripts/pull.mjs` downloads it (only when it has changed) and saves our
+facilities as a dated snapshot. Its attribution text must be shown wherever the data is used, so it is on the web page and the printout.
+
+ottrec gives the City's tables and notices as written. This repo still does the rest:
+- **Holidays:** a holiday table replaces the weekly one on its dates.
+- **Notices:** added skates, cancellations and closures are applied. ottrec leaves out the heading above a facility's notice
+  (e.g. "Holiday skates added"), so a dated session listed there counts as added if it isn't in the tables. If it is
+  in the tables, they are kept and the notice is shown.
+- **Play Free:** ottrec leaves out the City's marks, so the City's published rule is used (Saturdays, or Sundays at arenas with no
+  Saturday public or family skate; not wave or adult-only sessions). If the marks ever appear in the data, they are used instead.
+
+**Fallback:** `npm run update -- --scrape` (or tick "scrape" when running the workflow by hand) reads the City's own pages
+in Chrome as before. The next run goes back to ottrec once its data is from a later day.
+
+## On GitHub (automatic)
+
+`.github/workflows/pages.yml` runs four times a day (and on demand from the Actions tab).
 It runs `scripts/update.sh` (below) on a GitHub runner, commits the new snapshot and data to `main`, and
-deploys `site/` to GitHub Pages. ottawa.ca refuses headless browsers, so Chrome runs with a window on a
-virtual screen (`xvfb-run`). Screenshots of each fetched page are kept with the run for 90 days, not committed.
+deploys `site/` to GitHub Pages.
 
-- If anything fails (a City page doesn't load, a check fails), nothing is committed and the last good data
+- If anything fails (ottrec can't be read, a check fails), nothing is committed and the last good data
   is deployed. If the saved schedules get more than 5 days old, it opens an issue (closed once fresh data lands).
 - On a push to `main` (e.g. you edited `config/`), it doesn't fetch: it re-verifies the committed data,
   rebuilds the page and deploys.
-- The job commits to `main` daily, so `git pull` before you edit anything.
+- The job commits to `main` most days, so `git pull` before you edit anything.
 
 ## One command: `npm run update`
 
-`scripts/update.sh` does everything and only publishes if every check passes. The daily job runs it; you can
-also run it yourself (e.g. if ottawa.ca starts refusing the GitHub runner):
+`scripts/update.sh` does everything and only publishes if every check passes. The GitHub job runs it; you can
+also run it yourself:
 
-1. `fetch --unattended` saves the City pages. If a page doesn't load normally it **stops** (exit code 3);
+1. `pull` gets the ottrec data. If it can't, or a facility is missing or out of date, it **stops** (exit code 3).
+   With `--scrape`, `fetch --unattended` saves the City pages instead; if one doesn't load normally it stops too:
    run `npm run fetch` yourself, sort it out in the window, then `npm run update -- --no-fetch`.
 2. `parse`, then **`autodecide`**: new activity names are decided at once using the rules in
    `config/activities.json` → `_rules` (no lane, aquafit, women-only, 50+/seniors, therapeutic, figure skating,
    hockey/ice sports, hot tub, lessons). Anything else is **shown**, marked `"auto": true`. To remove one, set `"show": false`.
 3. `accept` applies **every** override suggested from City notices (added skates, cancellations, closures);
-   each is still checked word for word against the page by `parse`. To undo one, delete it from `config/overrides.json`.
+   each is still checked word for word against the snapshot by `parse`. It also **removes** overrides whose notice the City has
+   taken down or reworded (a reworded one is suggested again). To undo one, delete it from `config/overrides.json`.
 4. `parse` again (must be clean), `verify` for the next 35 days (nothing invented, nothing missing).
 5. Web page → `site/index.html` (print it from there: see below).
 6. `git commit`, `git pull --rebase`, `git push`.
 
-Options: `--no-fetch`, `--no-push`, `--days 42`.
+Options: `--scrape`, `--no-fetch`, `--no-push`, `--days 42`.
 
 The printout uses Avenir Next Condensed / DIN Condensed where installed (Macs) and otherwise the bundled
 Barlow Condensed in `fonts/` (SIL Open Font License), which fits the pages the same way.
 
 ## Step by step (what update does)
 
-1. `npm run fetch` — opens a visible Chrome window and saves each facility page to `snapshots/<today>/`
+1. `npm run pull` — saves the ottrec data to `snapshots/<day it was read>/`: a rebuilt page per facility, plus
+   `_ottrec.json` with ottrec's own parsed dates and times, which `verify` compares with ours.
+   Or, as the fallback, `npm run fetch` — opens a visible Chrome window and saves each facility page to `snapshots/<today>/`
    (HTML, text, screenshot, `_manifest.json` with time saved + sha256). If a page doesn't load normally, sort it
    out in the window and press Enter in the terminal. `npm run fetch -- --force` re-saves pages already saved today.
 2. `npm run parse` — reads the newest snapshot offline and reports:
@@ -49,8 +69,8 @@ Barlow Condensed in `fonts/` (SIL Open Font License), which fits the pages the s
      (or `npm run accept -- --list`, `npm run accept -- 1 3`) and run `npm run parse` again.
    - **NEW activity names** awaiting your yes/no (`config/activities.json`)
    - **SUSPICIOUS times** (before 6am / after 10pm): printed on the sheet with "?" and a note, never silently fixed
-   - **PROBLEMS** (unreadable times, weekday/date mismatches, override quotes not found): exits non-zero
-3. `npm run verify -- --from 2027-01-04 --to 2027-01-31` — two independent checks against the raw HTML:
+   - **PROBLEMS** (unreadable times, weekday/date mismatches, notice dates that don't add up): exits non-zero
+3. `npm run verify -- --from 2027-01-04 --to 2027-01-31` — two independent checks against the snapshot:
    nothing invented (every printed session's cell/row/column/date is really on the page) and
    nothing missing (every wanted session on the page is in the data).
 4. `npm run web` — writes `site/index.html`, an interactive page for phones and desktops that also prints

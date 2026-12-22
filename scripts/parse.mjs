@@ -66,7 +66,18 @@ const browser = await chromium.launch({ channel: 'chrome' });
 const page = await browser.newPage();
 await page.route('**/*', r => r.request().url().startsWith('file:') ? r.continue() : r.abort());
 
-const problems = [], warnings = [], pending = new Map(), skipped = new Map(), facilities = [];
+// Where the snapshot came from: scripts/pull.mjs (ottrec) records _source; scripts/fetch.mjs (the City's pages) doesn't.
+const SOURCE = manifest._source || null;
+// ottrec leaves out the City's "Play Free" marks. Until it has them, use the City's published rule: Saturdays, or
+// Sundays at arenas with no Saturday public or family skate; not wave swims, nor adult-only sessions.
+const FREE_BY_RULE = SOURCE?.name === 'ottrec' && !/play free/i.test(fs.readFileSync(path.join(dir, '_ottrec.json'), 'utf8'));
+function markFree(sessions) {
+  const day = s => weekdayOf(s.date);
+  const satSkate = sessions.some(s => s.kind === 'rink' && day(s) === 'saturday' && /public|family/.test(s.type));
+  for (const s of sessions) s.free = !/wave|adult|18\+/.test(s.type) && (day(s) === 'saturday' || (day(s) === 'sunday' && s.kind === 'rink' && !satSkate));
+}
+
+const problems = [], warnings = [], stale = [], pending = new Map(), skipped = new Map(), facilities = [];
 const OVR_PATH = path.join(ROOT, 'config', 'overrides.json');
 const OVR = fs.existsSync(OVR_PATH) ? JSON.parse(fs.readFileSync(OVR_PATH, 'utf8')).overrides : [];
 const pendingNote = (name, code, ex) => { const k = canon(name); const e = pending.get(k) || { name, kind: guessKind(name, ''), where: new Set(), example: ex, variants: new Set([name]) }; e.where.add(code); pending.set(k, e); };
@@ -82,7 +93,7 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
     document.body.appendChild(main); const lines = main.innerText.split('\n').map(l => l.trim()).filter(Boolean); main.remove();
     const DATE = /(monday|tuesday|wednesday|thursday|friday|saturday|sunday),? (january|february|march|april|may|june|july|august|september|october|november|december) \d{1,2}/i;
     const out = new Set();
-    const HEAD = /schedule changes?|added|cancellations?|winter break hours|holiday hours|closures?/i;
+    const HEAD = /schedule changes?|added|cancellations?|winter break hours|holiday hours|closures?|^city notice$/i;
     const STOP = /^(facility hours|hours|play free|registered programs|drop-in |location and contact|rentals|reserve|amenities|please contact|the schedules listed)/i;
     for (let i = 0; i < lines.length; i++) { if (!HEAD.test(lines[i]) || lines[i].length > 60) continue;
       const block = [lines[i]]; for (let j = i + 1; j < lines.length && !STOP.test(lines[j]) && block.length < 14; j++) block.push(lines[j]);
@@ -152,6 +163,8 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
     for (const k of kinds) coverage.push({ kind: k, from: allDates[0], to: allDates.at(-1), table: t.caption, dated: isDated, span: allDates.length, closedDates: [] });
   });
 
+  if (FREE_BY_RULE) markFree(sessions);
+
   // Tables listing specific dates (holiday schedules) replace the weekly tables on those dates.
   // Otherwise every table covering the date counts (e.g. separate "skating" and "ice sports" tables).
   const datedCover = (kind, date) => coverage.some(c => c.dated && c.kind === kind && c.from <= date && date <= c.to);
@@ -166,7 +179,9 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
   // (e.g. "until Sunday, December 13" read on Dec 12 no longer covers Dec 11). Skip them, don't fail.
   for (const o of OVR.filter(o => o.facility === f.code && o.date >= snapDate)) {
     const missing = [o.dateQuote, o.quote].filter(q => !norm(pageText).includes(norm(q)));
-    if (missing.length) { problems.push(`${f.code} override ${o.date} ${o.activity}: quote not found in snapshot: "${missing.join('", "')}" (notice changed or gone? re-check)`); continue; }
+    // The City reworded or removed the notice: stop applying it (accept.mjs then takes it out of config/overrides.json).
+    // If it was reworded, the new wording is suggested below like any other notice.
+    if (missing.length) { stale.push(o); continue; }
     // The quoted date text must actually cover o.date: "Monday, December 21", "Thursday, December 24 to Saturday, December 26",
     // "Thursday, December 31 and Friday, January 1", "until Sunday, December 13". Weekday names are checked too.
     const ds = [...o.dateQuote.matchAll(/(monday|tuesday|wednesday|thursday|friday|saturday|sunday),?\s+(\w+)\s+(\d{1,2})/gi)].map(x => {
@@ -198,7 +213,7 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
 await browser.close();
 
 fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true });
-fs.writeFileSync(path.join(ROOT, 'data', 'sessions.json'), JSON.stringify({ snapshot: snapDate, facilities }, null, 1));
+fs.writeFileSync(path.join(ROOT, 'data', 'sessions.json'), JSON.stringify({ snapshot: snapDate, source: SOURCE && { name: SOURCE.name, attribution: SOURCE.attribution, freeByRule: FREE_BY_RULE }, facilities }, null, 1));
 
 // ---- suggested overrides: read the notices outside the tables and propose overrides in the same
 // quoted format as config/overrides.json. Nothing is applied until accepted (npm run accept).
@@ -210,15 +225,17 @@ const datesIn = (line) => { // every date a line refers to: single, "A to B", "A
   return ds;
 };
 const suggested = [];
-const already = o => OVR.some(x => x.facility === o.facility && x.action === o.action && x.date === o.date && canon(x.activity || '') === canon(o.activity || '') && (x.kind || '') === (o.kind || ''));
+const already = o => OVR.some(x => !stale.includes(x) && x.facility === o.facility && x.action === o.action && x.date === o.date && canon(x.activity || '') === canon(o.activity || '') && (x.kind || '') === (o.kind || '') && (x.time || '') === (o.time || ''));
 for (const f of facilities) {
   for (const block of f.notices) {
     const lines = block.split(' | ');
-    let dateLine = null, dates = [], adding = false, prev = null;
+    let dateLine = null, dates = [], adding = false, noHead = false, prev = null;
     for (const line of lines) {
-      if (/added/i.test(line) && !DATE_RE.test(line)) { adding = true; prev = line; DATE_RE.lastIndex = 0; continue; }
+      // ottrec drops the City's heading (e.g. "Holiday skates added"), so what a bare list means has to be worked out below
+      if (line === 'City notice') { noHead = true; adding = false; prev = line; continue; }
+      if (/added/i.test(line) && !DATE_RE.test(line)) { adding = true; noHead = false; prev = line; DATE_RE.lastIndex = 0; continue; }
       DATE_RE.lastIndex = 0;
-      if (/cancellations?|schedule changes?/i.test(line) && line.length < 40) { adding = false; prev = line; continue; }
+      if (/cancellations?|schedule changes?/i.test(line) && line.length < 40) { adding = noHead = false; prev = line; continue; }
       const ds = datesIn(line); DATE_RE.lastIndex = 0;
       const push = o => { if (o.date >= snapDate && !already(o) && !suggested.some(x => JSON.stringify(x) === JSON.stringify(o))) suggested.push(o); };
       // "Thursday, December 24 to Saturday, December 26, closed" / "Friday, January 1, closed"
@@ -247,19 +264,26 @@ for (const f of facilities) {
         if (act?.show) {
           for (const d of dates) {
             if (m[3]) push({ facility: f.code, action: 'cancel', date: d, activity: m[1].trim(), ...(m[2] ? { time: m[2].trim() } : {}), dateQuote: dateLine, quote, suggested: true });
+            else if (noHead && m[2]) {
+              // Not in the tables: it can only be an added session. In the tables: could be a cancellation, so don't guess.
+              let t; try { t = parseRange(m[2]); } catch { continue; }
+              const listed = f.sessions.some(s => s.date === d && s.kind === act.kind && s.start === t.start && !s.src.table.startsWith('notice'));
+              if (listed) console.log(`${f.code} ${d}: notice lists "${line}", which is already in the tables, without saying if it's added or cancelled; tables kept, notice shown on the web page`);
+              else push({ facility: f.code, action: 'add', date: d, activity: m[1].trim(), time: m[2].trim(), dateQuote: dateLine, quote, suggested: true });
+            }
             else if (adding && m[2]) push({ facility: f.code, action: 'add', date: d, activity: m[1].trim(), time: m[2].trim(), dateQuote: dateLine, quote, suggested: true });
           }
-        } else if (!act && (m[3] || adding) && guessKind(m[1], '') !== '?') pendingNote(m[1].trim(), f.code, line);
+        } else if (!act && (m[3] || adding || (noHead && m[2])) && guessKind(m[1], '') !== '?') pendingNote(m[1].trim(), f.code, line);
       }
       prev = line;
     }
   }
 }
-fs.writeFileSync(path.join(ROOT, 'out', 'suggested-overrides.json'), JSON.stringify({ snapshot: snapDate, overrides: suggested }, null, 1));
+fs.writeFileSync(path.join(ROOT, 'out', 'suggested-overrides.json'), JSON.stringify({ snapshot: snapDate, overrides: suggested, stale }, null, 1));
 
 // ---- history + diff against the previous snapshot (only dates from this snapshot onward matter)
 const HIST = path.join(ROOT, 'data', 'history'); fs.mkdirSync(HIST, { recursive: true });
-fs.writeFileSync(path.join(HIST, snapDate + '.json'), JSON.stringify({ snapshot: snapDate, facilities }, null, 1));
+fs.writeFileSync(path.join(HIST, snapDate + '.json'), JSON.stringify({ snapshot: snapDate, source: SOURCE && { name: SOURCE.name, attribution: SOURCE.attribution, freeByRule: FREE_BY_RULE }, facilities }, null, 1));
 const prevFile = fs.readdirSync(HIST).filter(x => x.endsWith('.json') && x < snapDate + '.json').sort().at(-1);
 let changes = null;
 if (prevFile) {
@@ -313,6 +337,8 @@ console.log(`${facilities.length} facilities, ${n} dated sessions -> data/sessio
 if (suggested.length) console.log(`\n${suggested.length} SUGGESTED overrides from notices on the pages (not applied; review out/suggested-overrides.json, then \`npm run accept\`):\n  ` +
   suggested.map(o => `${o.facility} ${o.action} ${o.date} ${o.activity || o.kind}${o.time ? ' ' + o.time : ''}  ← "${o.quote}"`).join('\n  '));
 else console.log('\nNotices outside tables: all already handled in config/overrides.json (or not about swim/skate).');
+if (stale.length) console.log(`\n${stale.length} overrides no longer apply: their notice isn't on the City's page any more (\`npm run accept\` removes them):\n  ` +
+  stale.map(o => `${o.facility} ${o.action} ${o.date} ${o.activity || o.kind}  ← "${o.quote}"`).join('\n  '));
 if (changes) { const c = changes;
   console.log(`\nChanges since ${c.since}: +${c.added.length} / -${c.removed.length} sessions, ${c.newTables.length} new tables, ${c.newNotices.length} new notices (see out/changes.md)`); }
 if (pending.size) console.log(`\n${pending.size} NEW activity names need a yes/no (see out/new-activities.md):\n  ` + [...pending.values()].map(e => `${e.name} (${[...e.where].join(', ')})`).join('\n  '));

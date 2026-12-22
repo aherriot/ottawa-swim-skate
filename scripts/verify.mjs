@@ -45,7 +45,21 @@ for (const f of data.facilities) {
     if (!new RegExp(`(^|[^\\d:])${startTxt}(?![\\d])`, 'i').test(s.src.cell)) fails.push(`${where}: start ${startTxt} not written in cell "${s.src.cell}"`);
   }
 }
-console.log(`1. Nothing invented: checked ${checked} sessions between ${FROM} and ${TO} against raw HTML: ${fails.length} failures`);
+// Snapshots from ottrec also carry ottrec's own reading of each date and time: ours must agree with it.
+const twin = path.join(ROOT, data.facilities[0].snapshot.dir, '_ottrec.json');
+if (fs.existsSync(twin)) {
+  const theirs = JSON.parse(fs.readFileSync(twin, 'utf8')); let n = 0;
+  const hhmm = m => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+  for (const f of data.facilities) for (const s of f.sessions.filter(s => s.date >= FROM && s.date <= TO && !s.src.table.startsWith('notice'))) {
+    n++;
+    if (!theirs[f.code].some(a => norm(a.rawSchedule) === norm(s.src.table) && norm(a.rawActivity) === norm(s.src.row) && norm(a.rawDay) === norm(s.src.col)
+      && a.startTime === hhmm(s.start) && a.endTime === hhmm(s.end)
+      && (a.weekday === s.date || (a.weekday === WD[new Date(s.date + 'T12:00:00Z').getUTCDay()] && a.startDate <= s.date && s.date <= a.endDate))))
+      fails.push(`${f.code} ${s.date} ${s.label} ${hhmm(s.start)}-${hhmm(s.end)}: ottrec reads this cell differently ("${s.src.cell}", ${s.src.col})`);
+  }
+  console.log(`0. Same dates and times as ottrec's own parsing: compared ${n} sessions`);
+}
+console.log(`1. Nothing invented: checked ${checked} sessions between ${FROM} and ${TO} against the snapshot: ${fails.length} failures`);
 fails.slice(0, 40).forEach(x => console.log('  FAIL', x));
 
 // ---------------------------------------------------------------------------------------------
@@ -111,6 +125,6 @@ for (const k of new Set([...expected.keys(), ...actual.keys()])) {
   if (e !== a) missing.push(`${k.replace(/\|/g, ' ')}: page has ${e}, sheet data has ${a}`);
 }
 const totalExp = [...expected.values()].reduce((a, b) => a + b, 0);
-console.log(`2. Nothing missing: raw HTML implies ${totalExp} sessions between ${FROM} and ${TO}; data has ${checked}: ${missing.length} mismatches`);
+console.log(`2. Nothing missing: snapshot implies ${totalExp} sessions between ${FROM} and ${TO}; data has ${checked}: ${missing.length} mismatches`);
 missing.slice(0, 40).forEach(x => console.log('  MISSING/EXTRA', x));
 process.exitCode = fails.length || missing.length ? 1 : 0;

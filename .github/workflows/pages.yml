@@ -1,8 +1,8 @@
-# Daily: fetch the City pages, run every check, commit the new data and deploy the web page.
-#   schedule / manual run -> scripts/update.sh (fetch -> parse -> autodecide -> accept -> parse ->
+# Four times a day: get the ottrec dataset (https://data.ottrec.ca), run every check, commit the new data and deploy the web page.
+#   schedule / manual run -> scripts/update.sh (pull -> parse -> autodecide -> accept -> parse ->
 #                            verify -> web page -> commit + push), then deploy.
-#   push to main          -> no fetch: re-verify the committed data, rebuild the page, deploy.
-# If the update fails (a City page didn't load, or a check failed), nothing new is committed and the
+#   push to main          -> no download: re-verify the committed data, rebuild the page, deploy.
+# If the update fails (ottrec couldn't be read, or a check failed), nothing new is committed and the
 # last good data is deployed instead. An issue is opened if the saved schedules get more than 5 days old.
 # Note: commits pushed by this job don't start another run (GitHub rule), so it deploys itself.
 name: Update and deploy
@@ -10,9 +10,13 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '15 10 * * *'   # 10:15 UTC = 5:15 am Ottawa (EST) / 6:15 am (EDT)
-    - cron: '15 22 * * *'   # 22:15 UTC = 5:15 pm Ottawa (EST); a second try in case GitHub delays or skips the first
+    - cron: '15 10,15,19,23 * * *'   # UTC = 5:15 am, 10:15 am, 2:15 pm, 6:15 pm Ottawa (EST); an hour later in summer
   workflow_dispatch:
+    inputs:
+      scrape:
+        description: Read the City's own pages instead of ottrec (fallback)
+        type: boolean
+        default: false
 permissions:
   contents: write
   pages: write
@@ -38,17 +42,17 @@ jobs:
           echo "FROM=$(TZ=America/Toronto date +%F)" >> $GITHUB_ENV
           echo "TO=$(TZ=America/Toronto date -d '+34 days' +%F)" >> $GITHUB_ENV
 
-      # The City's site refuses headless browsers, so Chrome runs with a window on a virtual screen.
-      - name: Fetch and update (scheduled or manual runs only)
+      # Only the fallback opens the City's site; it refuses headless browsers, so Chrome gets a window on a virtual screen.
+      - name: Get data and update (scheduled or manual runs only)
         id: update
         if: github.event_name != 'push'
         continue-on-error: true
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          xvfb-run -a scripts/update.sh
-      - name: Keep the screenshots of what was fetched (90 days)
-        if: always() && github.event_name != 'push'
+          if [ "${{ inputs.scrape }}" = true ]; then xvfb-run -a scripts/update.sh --scrape; else scripts/update.sh; fi
+      - name: Keep the screenshots of what was scraped (90 days)
+        if: always() && inputs.scrape
         uses: actions/upload-artifact@v4
         with:
           name: snapshots-${{ env.FROM }}
@@ -61,7 +65,7 @@ jobs:
           git reset -q --hard origin/main
           git clean -qfd snapshots data config site
 
-      - name: Verify data against the saved City pages (nothing invented, nothing missing)
+      - name: Verify data against the saved snapshot (nothing invented, nothing missing)
         run: node scripts/verify.mjs --from "$FROM" --to "$TO"
       - name: Build web page
         run: node scripts/web.mjs --from "$FROM"
@@ -75,7 +79,7 @@ jobs:
           TITLE="Schedules are getting old: the daily update is failing"
           OPEN=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number --jq '.[0].number')
           if [ "$AGE" -gt 5 ]; then
-            BODY="The saved City pages are from $SNAP ($AGE days ago). Check the latest \"Update and deploy\" run in the Actions tab. If ottawa.ca is refusing the job, run \`npm run update\` on your machine; it pushes, and this closes on the next run."
+            BODY="The saved schedules are from $SNAP ($AGE days ago). Check the latest \"Update and deploy\" run in the Actions tab. If ottrec has stopped updating, run the workflow by hand with the scrape box ticked, or \`npm run update -- --scrape\` on your machine; it pushes, and this closes on the next run."
             if [ -z "$OPEN" ]; then gh issue create --title "$TITLE" --body "$BODY"; else gh issue comment "$OPEN" --body "Still $AGE days old ($SNAP)."; fi
           elif [ -n "$OPEN" ]; then gh issue close "$OPEN" --comment "Fresh data from $SNAP. Closing."; fi
       - uses: actions/upload-pages-artifact@v3
