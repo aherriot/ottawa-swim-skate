@@ -2,24 +2,6 @@
  "_comment": "Changes announced in notices outside the schedule tables (reviewed by Claude 2026-12-11 from the saved pages). quote and dateQuote must appear word-for-word in the snapshot, and dateQuote must cover date, or parse.mjs reports a problem.",
  "overrides": [
   {
-   "facility": "JCA",
-   "action": "add",
-   "date": "2026-12-21",
-   "dateQuote": "Monday, December 21",
-   "quote": "Monday, December 21 Family Skate, noon to 12:50 pm",
-   "activity": "Family Skate",
-   "time": "noon to 12:50 pm"
-  },
-  {
-   "facility": "JCA",
-   "action": "add",
-   "date": "2026-12-21",
-   "dateQuote": "Monday, December 21",
-   "quote": "Family Skate, noon to 12:50 pm Public Skate, 1 to 1:50 pm",
-   "activity": "Public Skate",
-   "time": "1 to 1:50 pm"
-  },
-  {
    "facility": "BCA",
    "action": "cancel-all",
    "date": "2026-12-26",
@@ -192,6 +174,26 @@
    "dateQuote": "Friday, January 1",
    "quote": "Friday, January 1, closed",
    "accepted": "2026-12-15 from snapshot 2026-12-15"
+  },
+  {
+   "facility": "JCA",
+   "action": "add",
+   "date": "2026-12-29",
+   "activity": "Family Skate",
+   "time": "noon to 12:50 pm",
+   "dateQuote": "Tuesday, December 29",
+   "quote": "Tuesday, December 29 Family Skate, noon to 12:50 pm",
+   "accepted": "2026-12-21 from snapshot 2026-12-21"
+  },
+  {
+   "facility": "JCA",
+   "action": "add",
+   "date": "2026-12-29",
+   "activity": "Public Skate",
+   "time": "1 to 1:50 pm",
+   "dateQuote": "Tuesday, December 29",
+   "quote": "Family Skate, noon to 12:50 pm Public Skate, 1 to 1:50 pm",
+   "accepted": "2026-12-21 from snapshot 2026-12-21"
   }
  ]
 }
