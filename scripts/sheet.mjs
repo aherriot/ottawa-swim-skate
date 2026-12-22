@@ -100,7 +100,7 @@ ${days.map(row).join('')}
 <footer>
   ${fnotes.length || sus.length ? `<div class="box"><h4>Notes</h4>${fnotes.length ? `<div class="fn">${fnotes.map(esc).join(' · ')}</div>` : ''}${sus.length ? `<div class="sus"><b>? Check:</b> ${sus.map(esc).join(' ')}</div>` : ''}</div>` : '<div></div>'}
   <div class="box"><h4>★ Free with kids</h4>Play Free: “free drop-in activities for children and youth (aged 17 and under), and accompanying adults.” Saturdays, or Sundays at arenas with no Saturday public or family skate. Wave swim not included.</div>
-  ${M.credit?.length ? `<div class="credit">Schedule data from ottrec.ca · ${M.credit.map(esc).join(' · ')}</div>` : ''}
+  <div class="credit"><b>Created by Andrew Herriot · aherriot.com</b>${M.credit?.length ? `<br>Schedule data from ottrec.ca · ${M.credit.map(esc).join(' · ')}` : ''}</div>
 </footer></div>`;
   };
   return weeks.map(page).join('');
