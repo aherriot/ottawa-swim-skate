@@ -302,5 +302,10 @@
   "show": false,
   "auto": true,
   "decided": "auto 2026-12-20: hidden by your rule \"no hot tub or sauna\" (seen at KLC)"
+ },
+ "Lane Swim - Shared pool": {
+  "show": false,
+  "auto": true,
+  "decided": "auto 2026-12-23: hidden by your rule \"no lane swims\" (seen at RRC)"
  }
 }

@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-12-22",
+ "snapshot": "2026-12-23",
  "source": {
   "name": "ottrec",
   "attribution": [
@@ -18,11 +18,11 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
    "short": "Kanata Leisure",
    "snapshot": {
-    "dir": "snapshots/2026-12-22",
+    "dir": "snapshots/2026-12-23",
     "file": "kanata-leisure-centre-and-wave-pool.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
-    "scrapedAt": "2026-12-22",
-    "savedAt": "2026-12-22T17:32:25.544Z",
+    "scrapedAt": "2026-12-23",
+    "savedAt": "2026-12-23T17:13:36.275Z",
     "sha256": "3de2bfad0088c2d8931b98f2a9709bd31e3b87f8de3cfa9a7c90bd3290b8b04b"
    },
    "coverage": [
@@ -2959,12 +2959,12 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
    "short": "Jack Charron",
    "snapshot": {
-    "dir": "snapshots/2026-12-22",
+    "dir": "snapshots/2026-12-23",
     "file": "jack-charron-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
-    "scrapedAt": "2026-12-22",
-    "savedAt": "2026-12-22T17:32:25.546Z",
-    "sha256": "28fe85700f7cabe7994a69559fd34f4bd69f9867964b4c35a0834d48b9845f5f"
+    "scrapedAt": "2026-12-23",
+    "savedAt": "2026-12-23T17:13:36.276Z",
+    "sha256": "ff87ed61e090184c92de656e7e05239fba36e00f45b12b6a6f5dcb5404a0475c"
    },
    "coverage": [
     {
@@ -2984,10 +2984,32 @@
      "span": 1,
      "closedDates": [],
      "partial": true
+    },
+    {
+     "kind": "rink",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "table": "notice: Saturday, December 26 All drop-in skating, cancelled",
+     "dated": true,
+     "span": 1,
+     "closedDates": [
+      "2026-12-26"
+     ]
+    },
+    {
+     "kind": "rink",
+     "from": "2027-01-01",
+     "to": "2027-01-01",
+     "table": "notice: Friday, January 1 All drop-in skating, cancelled",
+     "dated": true,
+     "span": 1,
+     "closedDates": [
+      "2027-01-01"
+     ]
     }
    ],
    "notices": [
-    "City notice | Notice: Tuesday, November 22 | No drop-in skating available at this location. | You can find additional Holiday Skates running at W. Erskine Johnston Arena and Tony Graham Recreation Complex. | Holiday skates added | Tuesday, December 29 | Family Skate, noon to 12:50 pm | Public Skate, 1 to 1:50 pm | Stick and puck - preschool to youth (3 to 17 years), 2 to 2:50 pm (reservations required)"
+    "City notice | Notice: Tuesday, November 22 | No drop-in skating available at this location. | You can find additional Holiday Skates running at W. Erskine Johnston Arena and Tony Graham Recreation Complex. | Schedule changes | Saturday, December 26 | All drop-in skating, cancelled | Friday, January 1 | All drop-in skating, cancelled | Holiday skates added | Tuesday, December 29 | Family Skate, noon to 12:50 pm | Public Skate, 1 to 1:50 pm | Stick and puck - preschool to youth (3 to 17 years), 2 to 2:50 pm (reservations required)"
    ],
    "overrides": [
     {
@@ -3009,6 +3031,24 @@
      "dateQuote": "Tuesday, December 29",
      "quote": "Family Skate, noon to 12:50 pm Public Skate, 1 to 1:50 pm",
      "accepted": "2026-12-21 from snapshot 2026-12-21"
+    },
+    {
+     "facility": "JCA",
+     "action": "cancel-all",
+     "date": "2026-12-26",
+     "kind": "rink",
+     "dateQuote": "Saturday, December 26",
+     "quote": "Saturday, December 26 All drop-in skating, cancelled",
+     "accepted": "2026-12-23 from snapshot 2026-12-23"
+    },
+    {
+     "facility": "JCA",
+     "action": "cancel-all",
+     "date": "2027-01-01",
+     "kind": "rink",
+     "dateQuote": "Friday, January 1",
+     "quote": "Friday, January 1 All drop-in skating, cancelled",
+     "accepted": "2026-12-23 from snapshot 2026-12-23"
     }
    ],
    "sessions": [
@@ -3913,11 +3953,11 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
    "short": "Tony Graham",
    "snapshot": {
-    "dir": "snapshots/2026-12-22",
+    "dir": "snapshots/2026-12-23",
     "file": "tony-graham-recreation-complex-kanata.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
-    "scrapedAt": "2026-12-22",
-    "savedAt": "2026-12-22T17:32:25.547Z",
+    "scrapedAt": "2026-12-23",
+    "savedAt": "2026-12-23T17:13:36.276Z",
     "sha256": "2314a1efb3dde73a6b293ed39f7a05f8870bcbcc0f8ae880f88896d14dcff36c"
    },
    "coverage": [
@@ -5558,12 +5598,12 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
    "short": "Richcraft",
    "snapshot": {
-    "dir": "snapshots/2026-12-22",
+    "dir": "snapshots/2026-12-23",
     "file": "richcraft-recreation-complex-kanata.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
-    "scrapedAt": "2026-12-22",
-    "savedAt": "2026-12-22T17:32:25.548Z",
-    "sha256": "3771e730b6be8a98d4e6b32b573b4fb75d24517656adce32c7fc559cd715f509"
+    "scrapedAt": "2026-12-23",
+    "savedAt": "2026-12-23T17:13:36.277Z",
+    "sha256": "f492ee5c7d774fe997b6d5a06848c99f403b5c706f88dec4d9d6966cfabe2a96"
    },
    "coverage": [
     {
@@ -6037,15 +6077,15 @@
      "label": "Public - Leisure pool",
      "style": "other",
      "start": 510,
-     "end": 630,
-     "time": "8:30–10:30a",
+     "end": 810,
+     "time": "8:30a–1:30p",
      "free": true,
      "suspect": null,
      "src": {
       "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim - Leisure pool",
       "col": "Saturday, January 2",
-      "cell": "8:30 - 10:30 am"
+      "cell": "8:30 am - 1:30 pm"
      }
     },
     {
@@ -6056,15 +6096,15 @@
      "label": "Public - Leisure pool",
      "style": "other",
      "start": 510,
-     "end": 630,
-     "time": "8:30–10:30a",
+     "end": 810,
+     "time": "8:30a–1:30p",
      "free": false,
      "suspect": null,
      "src": {
       "table": "Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3",
       "row": "Public Swim - Leisure pool",
       "col": "Sunday, January 3",
-      "cell": "8:30 - 10:30 am"
+      "cell": "8:30 am - 1:30 pm"
      }
     }
    ]
@@ -6077,11 +6117,11 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
    "short": "Mlacak",
    "snapshot": {
-    "dir": "snapshots/2026-12-22",
+    "dir": "snapshots/2026-12-23",
     "file": "john-g-mlacak-centre.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
-    "scrapedAt": "2026-12-22",
-    "savedAt": "2026-12-22T17:32:25.548Z",
+    "scrapedAt": "2026-12-23",
+    "savedAt": "2026-12-23T17:13:36.277Z",
     "sha256": "be2d285581b8302650e53ecb7f70741fd826c04726bfb6bc84d9ff22e9a442f2"
    },
    "coverage": [],
@@ -6097,12 +6137,12 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
    "short": "Goulbourn",
    "snapshot": {
-    "dir": "snapshots/2026-12-22",
+    "dir": "snapshots/2026-12-23",
     "file": "cardelrec-recreation-complex-goulbourn.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
-    "scrapedAt": "2026-12-22",
-    "savedAt": "2026-12-22T17:32:25.549Z",
-    "sha256": "6a68e2ec7a99b753fde53dd9850369324c067d5db31c016a7ffc102b1a964b75"
+    "scrapedAt": "2026-12-23",
+    "savedAt": "2026-12-23T17:13:36.278Z",
+    "sha256": "17874d146b525caba3a31c0960f0b042dbb55a2979012177f8a11b83264b4db0"
    },
    "coverage": [
     {
@@ -12870,11 +12910,11 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
    "short": "Johnny Leroux",
    "snapshot": {
-    "dir": "snapshots/2026-12-22",
+    "dir": "snapshots/2026-12-23",
     "file": "johnny-leroux-stittsville-community-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
-    "scrapedAt": "2026-12-22",
-    "savedAt": "2026-12-22T17:32:25.549Z",
+    "scrapedAt": "2026-12-23",
+    "savedAt": "2026-12-23T17:13:36.278Z",
     "sha256": "e26fccf137cc0821f84af632c4baa991e1fe64bbbd301f6fedda07775aa13277"
    },
    "coverage": [],
@@ -12883,14 +12923,6 @@
     "Schedule changes | Tuesday, December 22 | Hockey 60+, cancelled | Tuesday, December 29 | Hockey 60+, cancelled"
    ],
    "overrides": [
-    {
-     "facility": "JLA",
-     "action": "cancel",
-     "date": "2026-12-22",
-     "dateQuote": "Tuesday, December 22",
-     "quote": "Tuesday, December 22 Hockey 60+, cancelled",
-     "activity": "Hockey 60+"
-    },
     {
      "facility": "JLA",
      "action": "cancel",
@@ -12910,12 +12942,12 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
    "short": "Carp",
    "snapshot": {
-    "dir": "snapshots/2026-12-22",
+    "dir": "snapshots/2026-12-23",
     "file": "w-erskine-johnston-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
-    "scrapedAt": "2026-12-22",
-    "savedAt": "2026-12-22T17:32:25.549Z",
-    "sha256": "77e20ee4812c2eb79055d1251380b4c6e888004f600d1123e4de3cb121255f51"
+    "scrapedAt": "2026-12-23",
+    "savedAt": "2026-12-23T17:13:36.278Z",
+    "sha256": "015b8487af1a11b2b0eb436c9c923750c1271770162ad377759f0942ad24f549"
    },
    "coverage": [
     {
@@ -12937,11 +12969,33 @@
      "closedDates": [
       "2026-12-25"
      ]
+    },
+    {
+     "kind": "rink",
+     "from": "2026-12-26",
+     "to": "2026-12-26",
+     "table": "notice: Saturday, December 26 All drop-in skating and ice sports, cancelled",
+     "dated": true,
+     "span": 1,
+     "closedDates": [
+      "2026-12-26"
+     ]
+    },
+    {
+     "kind": "rink",
+     "from": "2027-01-01",
+     "to": "2027-01-01",
+     "table": "notice: Friday, January 1 All drop-in skating and ice sports, cancelled",
+     "dated": true,
+     "span": 1,
+     "closedDates": [
+      "2027-01-01"
+     ]
     }
    ],
    "notices": [
-    "City notice | Friday, December 25 | All drop-in skating and ice sports, cancelled | Holiday skates added | Tuesday, December 22 | Stick and puck - preschool to youth (3 to 17 years), 12:30 to 1:20 pm (reservations required) | Tuesday, December 29 | Stick and puck - preschool to youth (3 to 17 years), 12:30 to 1:20 pm (reservations required)",
-    "Schedule changes | Friday, December 25 | All drop-in skating and ice sports, cancelled"
+    "City notice | Friday, December 25 | All drop-in skating and ice sports, cancelled | Saturday, December 26 | All drop-in skating and ice sports, cancelled | Friday, January 1 | All drop-in skating and ice sports, cancelled | Holiday skates added | Tuesday, December 22 | Stick and puck - preschool to youth (3 to 17 years), 12:30 to 1:20 pm (reservations required) | Tuesday, December 29 | Stick and puck - preschool to youth (3 to 17 years), 12:30 to 1:20 pm (reservations required)",
+    "Schedule changes | Friday, December 25 | All drop-in skating and ice sports, cancelled | Saturday, December 26 | All drop-in skating and ice sports, cancelled | Friday, January 1 | All drop-in skating and ice sports, cancelled"
    ],
    "overrides": [
     {
@@ -12951,6 +13005,24 @@
      "dateQuote": "Friday, December 25",
      "quote": "Friday, December 25 All drop-in skating and ice sports, cancelled",
      "kind": "rink"
+    },
+    {
+     "facility": "CRP",
+     "action": "cancel-all",
+     "date": "2026-12-26",
+     "kind": "rink",
+     "dateQuote": "Saturday, December 26",
+     "quote": "Saturday, December 26 All drop-in skating and ice sports, cancelled",
+     "accepted": "2026-12-23 from snapshot 2026-12-23"
+    },
+    {
+     "facility": "CRP",
+     "action": "cancel-all",
+     "date": "2027-01-01",
+     "kind": "rink",
+     "dateQuote": "Friday, January 1",
+     "quote": "Friday, January 1 All drop-in skating and ice sports, cancelled",
+     "accepted": "2026-12-23 from snapshot 2026-12-23"
     }
    ],
    "sessions": [
@@ -14275,11 +14347,11 @@
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
    "short": "Bell Centennial",
    "snapshot": {
-    "dir": "snapshots/2026-12-22",
+    "dir": "snapshots/2026-12-23",
     "file": "bell-centennial-arena.html",
     "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
-    "scrapedAt": "2026-12-22",
-    "savedAt": "2026-12-22T17:32:25.549Z",
+    "scrapedAt": "2026-12-23",
+    "savedAt": "2026-12-23T17:13:36.278Z",
     "sha256": "2ce49fe46a0f6188ee1d8a40fdf1eaa567c214f007ed1e88514630b508624e90"
    },
    "coverage": [
