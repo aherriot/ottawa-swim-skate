@@ -1258,6 +1258,132 @@
    "dateQuote": "Thursday, December 31 and Friday, January 1",
    "quote": "Thursday, December 31 and Friday, January 1, closed",
    "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "RRC",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "December 25 and 26",
+   "quote": "December 25 and 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "RRC",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "December 25 and 26",
+   "quote": "December 25 and 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JPC",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "December 25 and December 26",
+   "quote": "December 25 and December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JPC",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "December 25 and December 26",
+   "quote": "December 25 and December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "LCC",
+   "action": "cancel-all",
+   "date": "2026-12-24",
+   "kind": "all",
+   "dateQuote": "December 24 to 26",
+   "quote": "December 24 to 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "LCC",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "December 24 to 26",
+   "quote": "December 24 to 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "LCC",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "December 24 to 26",
+   "quote": "December 24 to 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "LCC",
+   "action": "cancel-all",
+   "date": "2026-12-31",
+   "kind": "all",
+   "dateQuote": "December 31 and January 1",
+   "quote": "December 31 and January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "LCC",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "December 31 and January 1",
+   "quote": "December 31 and January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "PR2",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "December 25 and 26, and January 1",
+   "quote": "December 25 and 26, and January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "PR2",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "December 25 and 26, and January 1",
+   "quote": "December 25 and 26, and January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "PR2",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "December 25 and 26, and January 1",
+   "quote": "December 25 and 26, and January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "SWP",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "December 25 and 26",
+   "quote": "December 25 and 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "SWP",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "December 25 and 26",
+   "quote": "December 25 and 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
   }
  ]
 }

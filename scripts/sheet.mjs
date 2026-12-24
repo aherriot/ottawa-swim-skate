@@ -1,10 +1,11 @@
-// The printed sheet: ONE WEEK PER PAGE, letter portrait, for a black & white printer. Each day is a row split
+// The printed sheet: ONE WEEK PER PAGE (fewer days if a week doesn't fit), letter portrait, for a black & white printer. Each day is a row split
 // into Morning / Afternoon / Evening; swims (wave icon) then skates (skate icon) in each, in time order.
 // Printed from the web page's "Print" button (and Ctrl/Cmd+P) with the viewer's filters. These functions must stay
 // self-contained: web.mjs copies their source into the page with .toString().
 //
 // sheetHtml(M) -> the pages' HTML. M = {
 //   credit: [attribution lines for the data source, may be empty],
+//   per: most days on one page (7 = a week), where: the places in a few words,
 //   snapshot: 'YYYY-MM-DD', age: days between snapshot and printing,
 //   places: [{ c: code, s: short name, notes: [..] }]   (the places in use; no addresses on the sheet),
 //   days:   [{ d: 'YYYY-MM-DD', s: [{ k: 'pool'|'rink', l: label, a: start min, b: end min, f: code, fr, r, q }],
@@ -65,14 +66,14 @@ export function sheetHtml(M) {
   // each session carries its date for the "? Check" lines
   // (swims before skates, so the "? Check" lines read the same however the caller sorted)
   const DD = M.days.map(d => ({ ...d, s: ['pool', 'rink'].flatMap(k => d.s.filter(s => s.k === k)).map(s => ({ ...s, d: d.d })) }));
-  const weeks = []; for (const dd of DD) { if (!weeks.length || wdi(dd.d) === 0) weeks.push([]); weeks.at(-1).push(dd); }
+  const weeks = []; for (const dd of DD) { if (!weeks.length || wdi(dd.d) === 0 || weeks.at(-1).length >= (M.per || 7)) weeks.push([]); weeks.at(-1).push(dd); }
   const all = DD.flatMap(d => d.s);
   const fnotes = M.places.flatMap(p => p.notes.map(n => `${p.s}: ${n}`));
   const idle = M.places.filter(p => !all.some(s => s.f === p.c));
   if (idle.length) fnotes.push(`${idle.map(p => p.s).join(', ')}: ${M.idle}`);
 
   const rangeTitle = wk => { const a = D(wk[0].d), b = D(wk.at(-1).d);
-    return a.getUTCMonth() === b.getUTCMonth() ? `${MONTHS[a.getUTCMonth()]} ${a.getUTCDate()}–${b.getUTCDate()}`
+    return wk.length === 1 ? `${DAYS[wdi(wk[0].d)]}, ${MONTHS[a.getUTCMonth()]} ${a.getUTCDate()}` : a.getUTCMonth() === b.getUTCMonth() ? `${MONTHS[a.getUTCMonth()]} ${a.getUTCDate()}–${b.getUTCDate()}`
       : `${MON[a.getUTCMonth()]} ${a.getUTCDate()} – ${MON[b.getUTCMonth()]} ${b.getUTCDate()}`; };
 
   const page = wk => {
@@ -83,7 +84,7 @@ export function sheetHtml(M) {
     return `<div class="page">
 <header>
   <div class="ttl"><span class="h">Swim &amp; Skate</span><span class="r">${rangeTitle(wk)}, ${D(wk.at(-1).d).getUTCFullYear()}</span></div>
-  <div class="sub">City of Ottawa drop-ins · Kanata · Stittsville · Carp · Bells Corners<br>Schedules saved ${esc(M.snapshot)} · they change, so check ottawa.ca before you go</div>
+  <div class="sub">City of Ottawa drop-ins · ${esc(M.where || '')}<br>Schedules saved ${esc(M.snapshot)} · they change, so check ottawa.ca before you go</div>
 </header>
 ${M.age > 5 ? `<div class="stale">These schedules were saved ${M.age} days before printing (${esc(M.snapshot)}). Recent cancellations may be missing.</div>` : ''}
 <div class="key">
@@ -112,9 +113,15 @@ ${days.map(row).join('')}
 export function fitSheet(pages) {
   const over = p => p.scrollHeight > p.clientHeight + 1 ||
     p.querySelector('tbody:last-of-type').getBoundingClientRect().bottom > p.querySelector('footer').getBoundingClientRect().top + 1;
-  return Array.from(pages, p => { let f = 10; p.style.fontSize = '';
-    while (over(p) && f > 6.5) { f -= 0.1; p.style.fontSize = f.toFixed(1) + 'pt'; }
-    return { f: +f.toFixed(1), fits: !over(p) }; });
+  const size = (p, f) => { p.style.fontSize = f === 100 ? '' : (f / 10).toFixed(1) + 'pt'; return !over(p); };   // f in tenths of a point
+  // First everything at the smallest size, in one layout: if a page is too full even then, don't try the others.
+  const all = Array.from(pages);
+  for (const p of all) p.style.fontSize = '6.5pt';
+  if (all.some(over)) return all.map(() => ({ f: 6.5, fits: false }));
+  return all.map(p => {
+    if (size(p, 100)) return { f: 10, fits: true };
+    let lo = 65, hi = 100; while (hi - lo > 1) { const mid = (lo + hi) >> 1; size(p, mid) ? lo = mid : hi = mid; }
+    size(p, lo); return { f: lo / 10, fits: true }; });
 }
 
 // Fonts: Avenir Next / DIN Condensed where installed (Macs), else Barlow Condensed (declare its @font-face yourself).

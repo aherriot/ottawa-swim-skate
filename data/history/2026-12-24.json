@@ -250,7 +250,7 @@
 {"date":"2026-12-27","kind":"rink","label":"Public","start":720,"end":770,"free":true},
 {"date":"2026-12-27","kind":"rink","label":"Public","start":780,"end":830,"free":true}
 ]},
-{"code":"RRC","coverage":[{"kind":"pool","to":"2026-12-27","table":"Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27"},{"kind":"pool","to":"2027-01-03","table":"Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3"},{"kind":"pool","to":"2027-01-01","table":"notice: Friday, January 1, closed"}],"notices":["City notice | December 21, 22, 23, 6 am to 10 pm | Thursday, December 24, 7 am to 4 pm | December 25 and 26, closed | Sunday, December 27, 8 am to 8 pm | December 28, 29, 30, 6 am to 10 pm | Thursday, December 31, 7 am to 4 pm | Friday, January 1, closed | January 2 and 3, 8 am to 8 pm"],
+{"code":"RRC","coverage":[{"kind":"pool","to":"2026-12-27","table":"Richcraft Recreation Complex Kanata - all drop-ins - December 21 to 27"},{"kind":"pool","to":"2027-01-03","table":"Richcraft Recreation Complex Kanata - all drop-ins - December 28 to January 3"},{"kind":"pool","to":"2027-01-01","table":"notice: Friday, January 1, closed"},{"kind":"pool","to":"2026-12-25","table":"notice: December 25 and 26, closed"},{"kind":"pool","to":"2026-12-26","table":"notice: December 25 and 26, closed"}],"notices":["City notice | December 21, 22, 23, 6 am to 10 pm | Thursday, December 24, 7 am to 4 pm | December 25 and 26, closed | Sunday, December 27, 8 am to 8 pm | December 28, 29, 30, 6 am to 10 pm | Thursday, December 31, 7 am to 4 pm | Friday, January 1, closed | January 2 and 3, 8 am to 8 pm"],
 "sessions":[
 {"date":"2026-12-24","kind":"pool","label":"Aquafit deep","start":510,"end":570},
 {"date":"2026-12-24","kind":"pool","label":"Aquafit deep","start":570,"end":630},
@@ -3494,7 +3494,7 @@
 {"date":"2027-02-11","kind":"rink","label":"Figure skating 6+","start":1140,"end":1190},
 {"date":"2027-02-18","kind":"rink","label":"Figure skating 6+","start":1140,"end":1190}
 ]},
-{"code":"JPC","coverage":[{"kind":"pool","to":"2026-12-25","table":"Jack Purcell Pool - all drop-ins - December 20 to 25"},{"kind":"pool","to":"2027-01-01","table":"Jack Purcell Pool - all drop-ins - December 26 to January 1"},{"kind":"pool","to":"2027-06-27","table":"Jack Purcell Community Centre - Swimming and Aquafitness - January 2 to June 27"},{"kind":"pool","to":"2027-01-01","table":"notice: Friday, January 1, closed"}],"notices":["City notice | December 25 and December 26, closed | Friday, January 1, closed"],
+{"code":"JPC","coverage":[{"kind":"pool","to":"2026-12-25","table":"Jack Purcell Pool - all drop-ins - December 20 to 25"},{"kind":"pool","to":"2027-01-01","table":"Jack Purcell Pool - all drop-ins - December 26 to January 1"},{"kind":"pool","to":"2027-06-27","table":"Jack Purcell Community Centre - Swimming and Aquafitness - January 2 to June 27"},{"kind":"pool","to":"2027-01-01","table":"notice: Friday, January 1, closed"},{"kind":"pool","to":"2026-12-25","table":"notice: December 25 and December 26, closed"},{"kind":"pool","to":"2026-12-26","table":"notice: December 25 and December 26, closed"}],"notices":["City notice | December 25 and December 26, closed | Friday, January 1, closed"],
 "sessions":[
 {"date":"2026-12-24","kind":"pool","label":"Lanes","start":720,"end":780},
 {"date":"2026-12-24","kind":"pool","label":"Aqua therapy","start":780,"end":840},
@@ -3527,7 +3527,6 @@
 {"date":"2026-12-31","kind":"pool","label":"Public","start":660,"end":720},
 {"date":"2026-12-28","kind":"pool","label":"Women's","start":1140,"end":1200},
 {"date":"2026-12-30","kind":"pool","label":"Women's","start":1140,"end":1200},
-{"date":"2026-12-26","kind":"pool","label":"Women's","start":900,"end":960},
 {"date":"2027-01-04","kind":"pool","label":"Aquafit lite (main pool)","start":900,"end":960},
 {"date":"2027-01-11","kind":"pool","label":"Aquafit lite (main pool)","start":900,"end":960},
 {"date":"2027-01-18","kind":"pool","label":"Aquafit lite (main pool)","start":900,"end":960},
@@ -4378,7 +4377,7 @@
 {"date":"2027-02-14","kind":"rink","label":"Family","start":900,"end":950,"free":true},
 {"date":"2027-02-21","kind":"rink","label":"Family","start":900,"end":950,"free":true}
 ]},
-{"code":"LCC","coverage":[{"kind":"pool","to":"2026-12-27","table":"Lowertown Community Centre and Pool - all drop-ins - December 21 to 27"},{"kind":"pool","to":"2027-01-03","table":"Lowertown Community Centre and Pool - all drop-ins - December 28 to January 3"},{"kind":"pool","to":"2027-03-14","table":"Lowertown Community Centre and Pool - Swimming and Aquafitness - January 4 to March 14"}],"notices":["City notice | December 24 to 26, closed | Sunday, December 27, 9 am to 4 pm | December 31 and January 1, closed | January 2 and 3, 9 am to 4 pm"],
+{"code":"LCC","coverage":[{"kind":"pool","to":"2026-12-27","table":"Lowertown Community Centre and Pool - all drop-ins - December 21 to 27"},{"kind":"pool","to":"2027-01-03","table":"Lowertown Community Centre and Pool - all drop-ins - December 28 to January 3"},{"kind":"pool","to":"2027-03-14","table":"Lowertown Community Centre and Pool - Swimming and Aquafitness - January 4 to March 14"},{"kind":"pool","to":"2026-12-24","table":"notice: December 24 to 26, closed"},{"kind":"pool","to":"2026-12-25","table":"notice: December 24 to 26, closed"},{"kind":"pool","to":"2026-12-26","table":"notice: December 24 to 26, closed"},{"kind":"pool","to":"2026-12-31","table":"notice: December 31 and January 1, closed"},{"kind":"pool","to":"2027-01-01","table":"notice: December 31 and January 1, closed"}],"notices":["City notice | December 24 to 26, closed | Sunday, December 27, 9 am to 4 pm | December 31 and January 1, closed | January 2 and 3, 9 am to 4 pm"],
 "sessions":[
 {"date":"2026-12-27","kind":"pool","label":"Lanes","start":540,"end":720},
 {"date":"2026-12-27","kind":"pool","label":"Lanes","start":900,"end":960},
@@ -5548,7 +5547,7 @@
 {"date":"2027-01-02","kind":"rink","label":"Family","start":720,"end":770,"free":true},
 {"date":"2027-01-02","kind":"rink","label":"Public","start":780,"end":830,"free":true}
 ]},
-{"code":"PR2","coverage":[{"kind":"pool","to":"2026-12-27","table":"Plant Recreation Centre - all drop-ins - December 21 to 27"},{"kind":"pool","to":"2027-01-01","table":"Plant Recreation Centre - all drop-ins - December 28 to January 1"}],"notices":["City notice | December 25 and 26, and January 1, closed | Closure | Wednesday, December 23 | The hot tub is closed."],
+{"code":"PR2","coverage":[{"kind":"pool","to":"2026-12-27","table":"Plant Recreation Centre - all drop-ins - December 21 to 27"},{"kind":"pool","to":"2027-01-01","table":"Plant Recreation Centre - all drop-ins - December 28 to January 1"},{"kind":"pool","to":"2026-12-25","table":"notice: December 25 and 26, and January 1, closed"},{"kind":"pool","to":"2026-12-26","table":"notice: December 25 and 26, and January 1, closed"},{"kind":"pool","to":"2027-01-01","table":"notice: December 25 and 26, and January 1, closed"}],"notices":["City notice | December 25 and 26, and January 1, closed | Closure | Wednesday, December 23 | The hot tub is closed."],
 "sessions":[
 {"date":"2026-12-24","kind":"pool","label":"Lanes","start":630,"end":780},
 {"date":"2026-12-27","kind":"pool","label":"Lanes","start":540,"end":600},
@@ -6300,7 +6299,7 @@
 {"date":"2026-12-30","kind":"pool","label":"Aquafit deep","start":540,"end":600},
 {"date":"2026-12-30","kind":"pool","label":"Aquafit deep","start":600,"end":660}
 ]},
-{"code":"SWP","coverage":[{"kind":"pool","to":"2026-12-27","table":"Splash Wave Pool - all drop-ins - December 21 to 27"},{"kind":"pool","to":"2027-01-01","table":"Splash Wave Pool - all drop-ins - December 28, 2026 to January 1, 2027"},{"kind":"pool","to":"2027-01-01","table":"notice: Friday, January 1, closed"}],"notices":["City notice | Thursday, December 24, the facility is closed at 1 pm. | December 25 and 26, closed | Friday, January 1, closed"],
+{"code":"SWP","coverage":[{"kind":"pool","to":"2026-12-27","table":"Splash Wave Pool - all drop-ins - December 21 to 27"},{"kind":"pool","to":"2027-01-01","table":"Splash Wave Pool - all drop-ins - December 28, 2026 to January 1, 2027"},{"kind":"pool","to":"2027-01-01","table":"notice: Friday, January 1, closed"},{"kind":"pool","to":"2026-12-25","table":"notice: December 25 and 26, closed"},{"kind":"pool","to":"2026-12-26","table":"notice: December 25 and 26, closed"}],"notices":["City notice | Thursday, December 24, the facility is closed at 1 pm. | December 25 and 26, closed | Friday, January 1, closed"],
 "sessions":[
 {"date":"2026-12-24","kind":"pool","label":"Lanes","start":600,"end":780},
 {"date":"2026-12-27","kind":"pool","label":"Lanes","start":660,"end":960},

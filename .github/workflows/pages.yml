@@ -1,5 +1,5 @@
 # Four times a day: get the ottrec dataset (https://data.ottrec.ca), run every check, commit the new data and deploy the web page.
-#   schedule / manual run -> scripts/update.sh (pull -> parse -> autodecide -> accept -> parse ->
+#   schedule / manual run -> scripts/update.sh (pull -> parse -> accept -> parse ->
 #                            verify -> web page -> commit + push), then deploy.
 #   push to main          -> no download: re-verify the committed data, rebuild the page, deploy.
 # If the update fails (ottrec couldn't be read, or a check failed), nothing new is committed and the

@@ -104,8 +104,16 @@ function table(rows) {
     [...group(rows, r => r.rawActivity)].map(([name, rs]) => `<tr><th>${esc(name)}</th>${keys.map(k =>
       `<td>${esc(rs.filter(r => (r.weekday || r.rawDay) === k).map(r => r.rawTime).join(', '))}</td>`).join('')}</tr>`).join('\n') + '\n</table>';
 }
-const dir = path.join(snapRoot, snap);
+const dir = path.join(snapRoot, snap), rel = path.relative(ROOT, dir);
+// Updates run several times a day into the same folder. Set aside the pages the current data was built from (in prev/),
+// so that if a new one turns out unreadable, parse.mjs can keep the earlier schedule with the page that proves it.
+const readJson = p => fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : null;
+const inUse = (readJson(path.join(ROOT, 'data', 'sessions.json'))?.facilities || []).filter(f => (f.snapshot.dir === rel || f.snapshot.dir === rel + '/prev') && fs.existsSync(path.join(ROOT, f.snapshot.dir, f.snapshot.file)))
+  .map(f => ({ code: f.code, file: f.snapshot.file, html: fs.readFileSync(path.join(ROOT, f.snapshot.dir, f.snapshot.file), 'utf8'), rows: readJson(path.join(ROOT, f.snapshot.dir, '_ottrec.json'))?.[f.code] || [] }));
 fs.rmSync(dir, { recursive: true, force: true }); fs.mkdirSync(dir, { recursive: true });
+if (inUse.length) { fs.mkdirSync(path.join(dir, 'prev'));
+  for (const x of inUse) fs.writeFileSync(path.join(dir, 'prev', x.file), x.html);
+  fs.writeFileSync(path.join(dir, 'prev', '_ottrec.json'), '{\n' + inUse.map(x => `${JSON.stringify(x.code)}: [\n${x.rows.map(r => JSON.stringify(r)).join(',\n')}\n]`).join(',\n') + '\n}\n'); }
 const manifest = { _source: { name: 'ottrec', url: URL_, etag, attribution: data.attribution.map(a => a.text), errors: mine.flatMap(m => m.errors.map(e => `${m.f.code}: ${e}`)) } };
 for (const { f, fac, rows } of mine) {
   const slug = slugOf(f.url);

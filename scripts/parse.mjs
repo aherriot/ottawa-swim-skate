@@ -5,8 +5,10 @@
 // Fails loudly on anything it doesn't understand instead of guessing.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { chromium } from 'playwright';
 import { classify, canon } from './classify.mjs';
+import { plainDates } from './dates.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const snapRoot = path.join(ROOT, 'snapshots');
@@ -15,10 +17,7 @@ const snapDate = path.basename(dir);
 const manifest = JSON.parse(fs.readFileSync(path.join(dir, '_manifest.json'), 'utf8'));
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'facilities.json'), 'utf8'));
 
-// "January 1 to 31", "December 28 to January 3": a line that is only a date range, without weekdays
-const RANGE = /^(january|february|march|april|may|june|july|august|september|october|november|december) (\d{1,2}) to (?:(january|february|march|april|may|june|july|august|september|october|november|december) )?(\d{1,2}):?$/i;
-const bareRange = line => { const m = line.trim().match(RANGE); if (!m) return null; const out = [], to = mdToIso(m[3] || m[1], m[4]);
-  for (let d = mdToIso(m[1], m[2]); d <= to; d = addDays(d, 1)) out.push(d); return out; };
+const bareRange = line => { const p = plainDates(line, mdToIso); return p && !p.rest ? p.dates : null; };   // a line that is only dates, without weekdays
 const NOTE = /\s*\((?:reservations?[^)]*|play free)\)/ig;
 // "All drop-in skating, cancelled" leaves hockey, ringette and figure skating on; "... skating and ice sports" doesn't.
 const scopeOf = quote => { const m = [...quote.matchAll(/all drop-in (skating|ice sports)( and ice sports)?/ig)].at(-1); return m && !m[2] ? m[1].toLowerCase() : null; };
@@ -227,17 +226,19 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
   const old = m.carried ? { since: m.scrapedAt, why: m.carried } : null;
   if (problems.length) {
     allProblems.push(...problems);
-    const p = before.facilities.find(x => x.code === f.code && fs.existsSync(path.join(ROOT, x.snapshot.dir, x.snapshot.file)));
-    if (p) { facilities.push({ ...p, ...f, old: { since: p.old?.since || p.snapshot.scrapedAt || path.basename(p.snapshot.dir), why: problems.join('; ') } }); continue; }
+    // the page its last good schedule came from, which must be the very same file (today's folder may have been rewritten since)
+    const p = before.facilities.find(x => x.code === f.code), sha = d => { const x = p && path.join(ROOT, d, p.snapshot.file); return x && fs.existsSync(x) && crypto.createHash('sha256').update(fs.readFileSync(x)).digest('hex'); };
+    const from = p && [p.snapshot.dir, path.relative(ROOT, dir) + '/prev'].find(d => sha(d) === p.snapshot.sha256);
+    if (from && !(p.snapshot.sha256 === m.sha256)) { facilities.push({ ...p, ...f, snapshot: { ...p.snapshot, dir: from }, old: { since: p.old?.since || p.snapshot.scrapedAt || path.basename(p.snapshot.dir), why: problems.join('; ') } }); continue; }
   }
   facilities.push({ ...f, ...(old || problems.length ? { old: old || { since: null, why: problems.join('; ') } } : {}), snapshot: { dir: path.relative(ROOT, dir), file: slug + '.html', ...m }, coverage, notices, gaps, overrides: used, sessions: kept });
 }
 await browser.close();
 
 fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true });
-// one session per line: small enough to commit, and git diffs stay readable
+// one session per line, for the next 75 days (the page shows 9 weeks): small enough to commit, and git diffs stay readable
 const source = SOURCE && { name: SOURCE.name, attribution: SOURCE.attribution, freeByRule: FREE_BY_RULE };
-const facLines = f => { const { sessions, ...rest } = f; return `${JSON.stringify(rest).slice(0, -1)},\n"sessions":[\n${sessions.map(s => JSON.stringify(s)).join(',\n')}\n]}`; };
+const facLines = f => { const { sessions, ...rest } = f; return `${JSON.stringify(rest).slice(0, -1)},\n"sessions":[\n${sessions.filter(s => s.date >= snapDate && s.date <= addDays(snapDate, 75)).map(s => JSON.stringify(s)).join(',\n')}\n]}`; };
 fs.writeFileSync(SESS, `{"snapshot":"${snapDate}","source":${JSON.stringify(source)},\n"facilities":[\n${facilities.map(facLines).join(',\n')}\n]}\n`);
 
 // ---- suggested overrides: read the notices outside the tables and propose overrides in the same
@@ -260,6 +261,12 @@ for (const f of facilities) {
       if (/^(pool|arena|rink|ice)s?:?$/i.test(line)) { part = /pool/i.test(line) ? 'pool' : 'rink'; prev = line; continue; }
       if (/^(community centre|fitness|gym|weight|hall|library|office|customer)[a-z ]*:?$/i.test(line)) { part = 'other'; prev = line; continue; }
       if (line === 'City notice' || (/hours|changes?|added|cancellations?|closures?$/i.test(line) && line.length < 40 && !/\d/.test(line))) part = null;
+      const pd = plainDates(line, mdToIso);
+      if (pd && /^closed\.?$/i.test(pd.rest)) {   // "December 25 and 26, closed"
+        if (part !== 'other') for (const d of pd.dates) if (d >= snapDate) { const o = { facility: f.code, action: 'cancel-all', date: d, kind: part || 'all', dateQuote: pd.text, quote: line, suggested: true };
+          if (!already(o) && !suggested.some(x => JSON.stringify(x) === JSON.stringify(o))) suggested.push(o); }
+        dateLine = null; prev = line; continue;
+      }
       if (bareRange(line)) { dateLine = line; dates = bareRange(line); prev = line; continue; }
       if (/^(until|starting|january|february|march|april|may|june|july|august|september|october|november|december)\b/i.test(line) && !datesIn(line).length) { dateLine = null; prev = line; continue; }
       if (part === 'other') { prev = line; continue; }
