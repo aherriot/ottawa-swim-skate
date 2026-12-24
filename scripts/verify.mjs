@@ -59,8 +59,11 @@ if (data.facilities.some(f => twinOf(f)[f.code])) {
       && a.startTime === hhmm(s.start) && a.endTime === hhmm(s.end)
       && (a.weekday === s.date || (a.weekday === WD[new Date(s.date + 'T12:00:00Z').getUTCDay()] && a.startDate <= s.date && s.date <= a.endDate))))
       fails.push(`${f.code} ${s.date} ${s.label} ${hhmm(s.start)}-${hhmm(s.end)}: ottrec reads this cell differently ("${s.src.cell}", ${s.src.col})`);
+    const row = twinOf(f)[f.code].find(a => norm(a.rawSchedule) === norm(s.src.table) && norm(a.rawActivity) === norm(s.src.row));
+    if (row && !!row.resv !== ['required', 'booking'].includes(s.reserve)) fails.push(`${f.code} ${s.date} ${s.label}: reservation is "${s.reserve}", ottrec says ${!!row.resv}`);
+    if (s.book && row?.links && !row.links.includes(s.book)) fails.push(`${f.code} ${s.date} ${s.label}: booking link ${s.book} isn't one of the City's for it`);
   }
-  console.log(`0. Same dates and times as ottrec's own parsing: compared ${n} sessions`);
+  console.log(`0. Same dates, times and reservations as ottrec's own parsing: compared ${n} sessions`);
 }
 console.log(`1. Nothing invented: checked ${checked} sessions between ${FROM} and ${TO} against the snapshot: ${fails.length} failures`);
 fails.slice(0, 40).forEach(x => console.log('  FAIL', x));

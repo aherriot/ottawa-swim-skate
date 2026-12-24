@@ -28,6 +28,25 @@ const inScope = (quote, s) => { const k = scopeOf(quote); return !k || classify(
 const RESV = /\*?\s*[-–—]?\s*reservations?\s+(not\s+)?required\.?\s*$/i;
 const reserve = name => { const m = name.match(RESV); return m ? (m[1] ? 'not required' : 'required') : null; };
 const actFor = name => { const c = classify(name); return c && { ...c, show: !c.skip, label: c.short }; };
+// Booking. reserve: "required" (the City says so), "booking" (the City has a "Reserve a spot" button above that schedule and doesn't
+// say it's optional; ottrec works this out), "not required" or null. book: the City's booking page for that session.
+const readRows = d => { const p = path.join(d, '_ottrec.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; };
+const ROWS = readRows(dir);
+// Goulbourn, Pinecrest and Minto have one booking page for the pool and one for the arena
+const pickLink = (links, kind) => { const ok = [...new Set(links)].filter(l => /^https:\/\/reservation\.frontdesksuite\.ca\//.test(l)), arena = l => /\/rcfs\/[^/]*(arena|rink)/i.test(l);
+  return ok.length < 2 ? ok[0] : ok.find(l => arena(l) === (kind === 'rink')) || ok[0]; };
+function addBooking(code, sessions) {
+  const rows = (ROWS[code] || []).filter(r => r.resv), key = (t, a) => (t + '|' + a).replace(/\s+/g, ' ').trim().toLowerCase();
+  const at = new Map(rows.map(r => [key(r.rawSchedule, r.rawActivity), r.links]));
+  const old = SOURCE ? [] : before.facilities.find(f => f.code === code)?.sessions || [];   // the City's own pages (--scrape): reuse what we knew
+  for (const s of sessions) {
+    const links = at.get(key(s.src.table, s.src.row)), was = old.find(o => o.type === s.type && o.reserve);
+    if (!s.reserve && (links || was?.reserve === 'booking')) s.reserve = 'booking';
+    if (s.reserve !== 'required' && s.reserve !== 'booking') continue;
+    const book = pickLink(links || (was?.book ? [was.book] : rows.filter(r => classify(r.rawActivity)?.kind === s.kind).flatMap(r => r.links)), s.kind);
+    if (book) s.book = book;
+  }
+}
 const isOther = act => act?.types?.some(t => t.endsWith('other'));
 const guessKind = (name, cap) => /swim|pool|aqua|wave|diving|slide|tot dock/i.test(name) ? 'pool' : /skat|shinny|hockey|ringette|ice|arena/i.test(name) ? 'rink' : /swim|aqua/i.test(cap) ? 'pool?' : /skat|arena/i.test(cap) ? 'rink?' : '?';
 
@@ -222,6 +241,7 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
     }
     used.push(o);
   }
+  addBooking(f.code, kept);
   // When this facility was last read, if that's older than the rest (pull.mjs kept it), or if we keep it ourselves
   const old = m.carried ? { since: m.scrapedAt, why: m.carried } : null;
   if (problems.length) {

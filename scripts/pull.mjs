@@ -128,7 +128,8 @@ for (const { f, fac, rows } of mine) {
   manifest[slug] = { url: f.url, scrapedAt: fac.scrapedAt, savedAt: new Date().toISOString(), sha256: crypto.createHash('sha256').update(html).digest('hex') };
 }
 for (const c of carried) { fs.writeFileSync(path.join(dir, c.slug + '.html'), c.html); manifest[c.slug] = c.entry; }
-const keep = ({ rawSchedule, rawActivity, rawDay, rawTime, startDate, endDate, weekday, startTime, endTime }) => ({ rawSchedule, rawActivity, rawDay, rawTime, startDate, endDate, weekday, startTime, endTime });
+const keep = ({ rawSchedule, rawActivity, rawDay, rawTime, startDate, endDate, weekday, startTime, endTime, reservationRequired, reservationLinks }) => ({ rawSchedule, rawActivity, rawDay, rawTime, startDate, endDate, weekday, startTime, endTime,
+  ...(reservationRequired ? { resv: true, links: reservationLinks || [] } : {}) });
 fs.writeFileSync(path.join(dir, '_ottrec.json'), '{\n' + [...mine, ...carried].map(m => `${JSON.stringify(m.f.code)}: [\n${m.rows.map(r => JSON.stringify(keep(r))).join(',\n')}\n]`).join(',\n') + '\n}\n');
 fs.writeFileSync(path.join(dir, '_manifest.json'), JSON.stringify(manifest, null, 1));
 console.log(`ottrec: saved ${mine.length} facilities${carried.length ? ` and kept ${carried.length} from before` : ''} (${mine.reduce((n, m) => n + m.rows.length, 0)} table entries) to snapshots/${snap}`);

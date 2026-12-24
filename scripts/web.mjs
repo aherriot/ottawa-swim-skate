@@ -44,7 +44,7 @@ const days = dates.map(date => {
         if (p) { p.end = s.end; p.srcs.push(s.src); } else acc.push({ ...s, srcs: [s.src] }); return acc; }, [])
       .sort((a, b) => a.start - b.start || a.end - b.end || a.f.code.localeCompare(b.f.code));
     for (const s of list) out.s.push({ i: s.def, a: s.start, b: s.end, f: s.f.code,
-      ...(s.free ? { fr: 1 } : {}), ...(s.reserve === 'required' ? { r: 1 } : {}), ...(s.suspect ? { q: s.suspect } : {}) });
+      ...(s.free ? { fr: 1 } : {}), ...(s.reserve === 'required' ? { r: 1 } : s.reserve === 'booking' ? { r: 2 } : {}), ...(s.suspect ? { q: s.suspect } : {}) });
     const closed = fs_.filter(f => f.coverage.some(c => c.kind === kind && c.closedDates?.includes(date))).map(f => f.code);
     const unknown = fs_.filter(f => !f.coverage.some(c => c.kind === kind && c.from <= date && date <= c.to)).map(f => f.code);
     if (closed.length) out.n.push({ k: kind, x: 'closed', f: closed });
@@ -94,7 +94,11 @@ for (const f of facilities) { const seen = new Set();
   for (const g of f.gaps || []) for (const d of g.dates) { const day = days.find(x => x.d === d);
     if (day) (day.c ||= []).push({ f: f.code, i: defOf(g.row), t: `${classify(g.row).label}: the City lists “${g.piece}”, which isn't clear, so it's left out here. Check the City page.` }); } }
 
+// the City's booking page for a place's pool and rink
+const bookOf = f => { const b = {}; for (const s of f.sessions) if (s.book) { if (b[s.kind] && b[s.kind] !== s.book) console.log(`WARNING ${f.code}: more than one ${s.kind} booking page, ${b[s.kind]} and ${s.book}`); b[s.kind] ??= s.book; }
+  return Object.keys(b).length ? b : null; };
 const places = facilities.map(f => ({ c: f.code, s: f.short, n: f.name, ad: f.address || '', u: f.url || '', a: f.sector, h: f.area,
+  ...(bookOf(f) ? { b: bookOf(f) } : {}),
   t: [...new Set(f.sessions.flatMap(s => classify(s.src.row).types))],
   k: [...kindsOf(f)].filter(k => f.sessions.some(s => s.kind === k)),
   notes: [...new Set([...f.coverage.filter(c => c.note && c.to >= FROM).map(c => c.note), ...(f.old?.since ? [`schedule last read ${f.old.since}; newer changes may be missing`] : f.old ? ['parts of the City page could not be read'] : [])])] }))
@@ -240,6 +244,8 @@ details.s.free[open] summary{background:var(--hl)}
 .more p{margin:4px 0}
 .more b{color:var(--ink)}
 .more .links{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0}
+.more .links a.rsv{background:var(--ink);color:var(--paper);border:0;border-radius:2px;padding:9px 14px 8px}
+.more .links{align-items:center}
 .more .links a,.spot .links a{font-weight:700;font-size:14px;letter-spacing:.07em;text-transform:uppercase;text-decoration:none;border-bottom:1.5px solid var(--ink);color:var(--ink);padding-bottom:1px}
 .xtra,.empty{grid-column:2/-1}
 .xtra{border-top:1px dashed var(--hair);padding:8px 0 10px;font-size:15px}
@@ -325,7 +331,7 @@ details.s.free[open] summary{background:var(--hl)}
  <section class="places"><h2>Your places</h2><div class="pgrid" id="places"></div></section>
  <section class="about"><h2>About</h2><div class="cols">
   <p><b>★ Free</b> is the City's Play Free: “free drop-in activities for children and youth (aged 17 and under), and accompanying adults.” Saturdays, or Sundays at arenas with no Saturday public or family skate. Wave swim is not included.${data.source?.freeByRule ? ' Sessions are marked free using that rule, so check the City page for exceptions.' : ''}</p>
-  <p><b>Reserve</b> means the City asks you to book a spot online.</p>
+  <p><b>Reserve</b> means the City requires a reservation, or has a booking page for that schedule and doesn't say it's optional. Tap the session for the link.</p>
   <p>Built from the City's facility pages as saved on the date at the top. Hot tubs and saunas are left out. Schedules change, so check the facility page before you go. Tap any session for directions and the City page.</p>
  </div>${creditHtml}</section>
 </main>
@@ -413,7 +419,7 @@ const BANDS = [['Morning', 0, 720], ['Afternoon', 720, 1020], ['Evening', 1020, 
 const mapUrl = p => 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(p.ad + ', Ottawa, ON');
 
 const row = (s, now, isToday) => { const p = PLACE[s.f];
- const past = isToday && s.b <= now.min, on = isToday && s.a <= now.min && now.min < s.b;
+ const past = isToday && s.b <= now.min, on = isToday && s.a <= now.min && now.min < s.b, book = s.r && p.b?.[s.k];
  return '<details class="s k-' + s.k + (s.fr ? ' free' : '') + (past ? ' past' : '') + (on ? ' now' : '') + '"><summary>' +
   '<span class="ic" aria-label="' + (s.k === 'pool' ? 'Swim' : 'Skate') + '">' + ICON[s.k] + '</span>' +
   '<span class="tm">' + span(s) + '</span>' +
@@ -422,8 +428,8 @@ const row = (s, now, isToday) => { const p = PLACE[s.f];
   '</summary><div class="more">' +
   (s.q ? '<p style="color:var(--accent);font-weight:600">' + esc(s.q) + '.</p>' : '') +
   '<p><b>' + esc(p.n) + '</b><br>' + esc(p.ad) + '</p>' +
-  (s.r ? '<p>Reservations required: book a spot online.</p>' : '') +
-  '<div class="links"><a href="' + esc(mapUrl(p)) + '" target="_blank" rel="noopener">Directions</a>' + (p.u ? '<a href="' + esc(p.u) + '" target="_blank" rel="noopener">City page</a>' : '') + '</div>' +
+  (s.r && !past ? '<p>' + (s.r === 1 ? 'Reservations required.' : 'The City takes reservations for this session.') + (book ? ' Pick the activity and time on its booking page.' : ' See the City page to book.') + '</p>' : '') +
+  '<div class="links">' + (book && !past ? '<a class="rsv" href="' + esc(book) + '" target="_blank" rel="noopener">Reserve a spot</a>' : '') + '<a href="' + esc(mapUrl(p)) + '" target="_blank" rel="noopener">Directions</a>' + (p.u ? '<a href="' + esc(p.u) + '" target="_blank" rel="noopener">City page</a>' : '') + '</div>' +
   '</div></details>'; };
 
 const label = d => { const x = dt(d); return { w: WD[x.getUTCDay()], n: x.getUTCDate(), m: MO[x.getUTCMonth()], we: x.getUTCDay() % 6 === 0 }; };

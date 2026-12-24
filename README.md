@@ -94,6 +94,8 @@ Barlow Condensed in `fonts/` (SIL Open Font License), which fits the pages the s
   and a place's sessions within 20 minutes of each other (Zamboni breaks) are kept together with a ditto mark.
 - Hockey, ringette, figure skating, aquafit and lane swims are never marked free: the City's pages don't mark the first four, and mark lanes only at some pools.
 - "All drop-in skating, cancelled" leaves hockey and other ice sports on; the City writes "skating and ice sports" when it means both.
+- "Reserve" means the City writes "Reservations required", or has a "Reserve a spot" button above that schedule without saying it's optional (ottrec's rule).
+  The link opens the place's booking page (pool or arena), not the exact time. With `--scrape`, the links already known are reused.
 - An activity with no stated age is shown whatever ages are picked.
 - A date-specific (holiday) table replaces the weekly tables for its dates.
 
