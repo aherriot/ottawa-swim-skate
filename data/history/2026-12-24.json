@@ -279,7 +279,6 @@
 {"date":"2026-12-28","kind":"pool","label":"Lanes (shared pool)","start":375,"end":510},
 {"date":"2026-12-29","kind":"pool","label":"Lanes (shared pool)","start":375,"end":450},
 {"date":"2026-12-30","kind":"pool","label":"Lanes (shared pool)","start":450,"end":510},
-{"date":"2026-12-31","kind":"pool","label":"Lanes (shared pool)","start":375,"end":450},
 {"date":"2026-12-28","kind":"pool","label":"Public","start":840,"end":960},
 {"date":"2026-12-28","kind":"pool","label":"Public","start":1080,"end":1200},
 {"date":"2026-12-29","kind":"pool","label":"Public","start":840,"end":960},
@@ -5516,8 +5515,16 @@
 {"date":"2027-02-16","kind":"rink","label":"Public","start":780,"end":840},
 {"date":"2027-02-23","kind":"rink","label":"Public","start":780,"end":840}
 ]},
-{"code":"OCC","coverage":[{"kind":"rink","to":"2026-12-27","table":"Stuart Holmes Arena - skating - September 6 to December 27"},{"kind":"rink","to":"2027-03-29","table":"Osgoode Community Centre and Stuart Holmes Arena - Skating - January 3 to March 29"},{"kind":"rink","to":"2027-01-02","table":"notice: Saturday, January 2 Family Skate (Play Free), noon to 12:50 pm"}],"notices":["City notice | Tuesday, December 22 | Family Skate, noon to 12:50 pm | Public Skate, 1 to 1:50 pm | Saturday, January 2 | Family Skate (Play Free), noon to 12:50 pm | Public Skate (Play Free), 1 to 1:50 pm"],
+{"code":"OCC","coverage":[{"kind":"rink","to":"2027-03-29","table":"Osgoode Community Centre and Stuart Holmes Arena - Ice Sports - January 3 to March 29"},{"kind":"rink","to":"2026-12-27","table":"Stuart Holmes Arena - skating - September 6 to December 27"},{"kind":"rink","to":"2027-03-29","table":"Osgoode Community Centre and Stuart Holmes Arena - Skating - January 3 to March 29"},{"kind":"rink","to":"2027-01-02","table":"notice: Saturday, January 2 Family Skate (Play Free), noon to 12:50 pm"}],"notices":["City notice | Saturday, January 2 | Family Skate (Play Free), noon to 12:50 pm | Public Skate (Play Free), 1 to 1:50 pm"],
 "sessions":[
+{"date":"2027-01-04","kind":"rink","label":"Stick & puck 13+","start":960,"end":1010},
+{"date":"2027-01-11","kind":"rink","label":"Stick & puck 13+","start":960,"end":1010},
+{"date":"2027-01-18","kind":"rink","label":"Stick & puck 13+","start":960,"end":1010},
+{"date":"2027-01-25","kind":"rink","label":"Stick & puck 13+","start":960,"end":1010},
+{"date":"2027-02-01","kind":"rink","label":"Stick & puck 13+","start":960,"end":1010},
+{"date":"2027-02-08","kind":"rink","label":"Stick & puck 13+","start":960,"end":1010},
+{"date":"2027-02-15","kind":"rink","label":"Stick & puck 13+","start":960,"end":1010},
+{"date":"2027-02-22","kind":"rink","label":"Stick & puck 13+","start":960,"end":1010},
 {"date":"2026-12-27","kind":"rink","label":"Public","start":840,"end":890,"free":true},
 {"date":"2026-12-27","kind":"rink","label":"Family","start":780,"end":830,"free":true},
 {"date":"2027-01-04","kind":"rink","label":"Public","start":900,"end":950},
@@ -5547,7 +5554,7 @@
 {"date":"2027-01-02","kind":"rink","label":"Family","start":720,"end":770,"free":true},
 {"date":"2027-01-02","kind":"rink","label":"Public","start":780,"end":830,"free":true}
 ]},
-{"code":"PR2","coverage":[{"kind":"pool","to":"2026-12-27","table":"Plant Recreation Centre - all drop-ins - December 21 to 27"},{"kind":"pool","to":"2027-01-01","table":"Plant Recreation Centre - all drop-ins - December 28 to January 1"},{"kind":"pool","to":"2026-12-25","table":"notice: December 25 and 26, and January 1, closed"},{"kind":"pool","to":"2026-12-26","table":"notice: December 25 and 26, and January 1, closed"},{"kind":"pool","to":"2027-01-01","table":"notice: December 25 and 26, and January 1, closed"}],"notices":["City notice | December 25 and 26, and January 1, closed | Closure | Wednesday, December 23 | The hot tub is closed."],
+{"code":"PR2","coverage":[{"kind":"pool","to":"2026-12-27","table":"Plant Recreation Centre - all drop-ins - December 21 to 27"},{"kind":"pool","to":"2027-01-01","table":"Plant Recreation Centre - all drop-ins - December 28 to January 1"},{"kind":"pool","to":"2026-12-25","table":"notice: December 25 and 26, and January 1, closed"},{"kind":"pool","to":"2026-12-26","table":"notice: December 25 and 26, and January 1, closed"},{"kind":"pool","to":"2027-01-01","table":"notice: December 25 and 26, and January 1, closed"}],"notices":[],
 "sessions":[
 {"date":"2026-12-24","kind":"pool","label":"Lanes","start":630,"end":780},
 {"date":"2026-12-27","kind":"pool","label":"Lanes","start":540,"end":600},
