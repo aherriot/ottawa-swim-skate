@@ -35,7 +35,7 @@ const ROWS = readRows(dir);
 // Goulbourn, Pinecrest and Minto have one booking page for the pool and one for the arena
 const pickLink = (links, kind) => { const ok = [...new Set(links)].filter(l => /^https:\/\/reservation\.frontdesksuite\.ca\//.test(l)), arena = l => /\/rcfs\/[^/]*(arena|rink)/i.test(l);
   return ok.length < 2 ? ok[0] : ok.find(l => arena(l) === (kind === 'rink')) || ok[0]; };
-function addBooking(code, sessions) {
+function addBooking({ code, book: known }, sessions) {
   const rows = (ROWS[code] || []).filter(r => r.resv), key = (t, a) => (t + '|' + a).replace(/\s+/g, ' ').trim().toLowerCase();
   const at = new Map(rows.map(r => [key(r.rawSchedule, r.rawActivity), r.links]));
   const old = SOURCE ? [] : before.facilities.find(f => f.code === code)?.sessions || [];   // the City's own pages (--scrape): reuse what we knew
@@ -43,7 +43,7 @@ function addBooking(code, sessions) {
     const links = at.get(key(s.src.table, s.src.row)), was = old.find(o => o.type === s.type && o.reserve);
     if (!s.reserve && (links || was?.reserve === 'booking')) s.reserve = 'booking';
     if (s.reserve !== 'required' && s.reserve !== 'booking') continue;
-    const book = pickLink(links || (was?.book ? [was.book] : rows.filter(r => classify(r.rawActivity)?.kind === s.kind).flatMap(r => r.links)), s.kind);
+    const book = pickLink(links || (was?.book ? [was.book] : rows.filter(r => classify(r.rawActivity)?.kind === s.kind).flatMap(r => r.links)), s.kind) || known?.[s.kind];
     if (book) s.book = book;
   }
 }
@@ -241,7 +241,7 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
     }
     used.push(o);
   }
-  addBooking(f.code, kept);
+  addBooking(f, kept);
   // When this facility was last read, if that's older than the rest (pull.mjs kept it), or if we keep it ourselves
   const old = m.carried ? { since: m.scrapedAt, why: m.carried } : null;
   if (problems.length) {

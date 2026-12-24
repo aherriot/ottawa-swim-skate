@@ -1,5 +1,5 @@
 {
- "_comment": "Every City facility with drop-in swimming or skating. scripts/pull.mjs adds new ones by itself; edit short, sector (West/Central/East/South) or area (neighbourhood) freely. exclude:true = not fetched or shown. Pinecrest is in West by choice (the dataset says South).",
+ "_comment": "Every City facility with drop-in swimming or skating. scripts/pull.mjs adds new ones by itself; edit short, sector (West/Central/East/South) or area (neighbourhood) freely. exclude:true = not fetched or shown. Pinecrest is in West by choice (the dataset says South). book: {pool, rink} = booking page to use when a session needs a reservation and the City's page has no link (found by hand).",
  "facilities": [
   {
    "code": "KLC",
@@ -17,7 +17,10 @@
    "address": "10 McKitrick Drive, K2L 1T7",
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
    "short": "Jack Charron",
-   "sector": "West"
+   "sector": "West",
+   "book": {
+    "rink": "https://reservation.frontdesksuite.ca/rcfs/ArenaJackCharron"
+   }
   },
   {
    "code": "TGR",
