@@ -1,7 +1,6 @@
 #!/bin/bash
 # One command to refresh everything; safe to run from cron.
-#   pull (ottrec dataset; downloads only if it changed) -> parse -> auto-decide new
-#   activity names -> apply City notices -> parse -> verify -> web page -> commit + push.
+#   pull (ottrec dataset; downloads only if it changed) -> parse -> apply City notices -> parse -> verify -> web page -> commit + push.
 # Publishes nothing unless verify passes.
 # --scrape reads the City's own pages instead, if ottrec stops working (opens Chrome).
 # Usage: scripts/update.sh [--scrape] [--no-fetch] [--no-push] [--days 35]
@@ -19,8 +18,7 @@ echo "== update $FROM to $TO ($(date))"
 if [ $FETCH = 1 ]; then
   if [ $SCRAPE = 1 ]; then node scripts/fetch.mjs --unattended --force; else node scripts/pull.mjs; fi
 fi
-node scripts/parse.mjs || true                 # first pass only collects new names and notices
-node scripts/autodecide.mjs
+node scripts/parse.mjs || true                 # first pass only collects notices
 node scripts/accept.mjs                        # apply every suggested override, drop ones whose notice is gone (each still quote-checked by parse)
 node scripts/parse.mjs                         # must be clean
 node scripts/verify.mjs --from "$FROM" --to "$TO"

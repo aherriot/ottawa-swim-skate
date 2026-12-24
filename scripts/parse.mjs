@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { classify, canon } from './classify.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const snapRoot = path.join(ROOT, 'snapshots');
@@ -14,18 +15,21 @@ const snapDate = path.basename(dir);
 const manifest = JSON.parse(fs.readFileSync(path.join(dir, '_manifest.json'), 'utf8'));
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'facilities.json'), 'utf8'));
 
-// ---- activity names: every decision lives in config/activities.json (exact City wording, case-insensitive).
-// Names not in that file are NOT shown; they're listed in out/new-activities.md for you to decide.
-// DRYLAND only skips names that clearly aren't swimming or skating (fitness classes, gym sports);
-// even those are listed at the bottom of the audit so nothing disappears silently.
-const ACT = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'activities.json'), 'utf8'));
-// Names are compared after normalising: reservation notes removed (kept separately), case, dashes, spacing.
-const RESV = /\*?\s*reservations?\s+(not\s+)?required\.?\s*$/i;
-const canon = name => name.replace(RESV, '').toLowerCase().replace(/[–—]/g, '-').replace(/\s*-\s*/g, ' - ')
-  .replace(/pick[\s-]*up/g, 'pick-up').replace(/(\d+)\s*\+/g, '$1+').replace(/\s+/g, ' ').trim();
+// "January 1 to 31", "December 28 to January 3": a line that is only a date range, without weekdays
+const RANGE = /^(january|february|march|april|may|june|july|august|september|october|november|december) (\d{1,2}) to (?:(january|february|march|april|may|june|july|august|september|october|november|december) )?(\d{1,2}):?$/i;
+const bareRange = line => { const m = line.trim().match(RANGE); if (!m) return null; const out = [], to = mdToIso(m[3] || m[1], m[4]);
+  for (let d = mdToIso(m[1], m[2]); d <= to; d = addDays(d, 1)) out.push(d); return out; };
+const NOTE = /\s*\((?:reservations?[^)]*|play free)\)/ig;
+// "All drop-in skating, cancelled" leaves hockey, ringette and figure skating on; "... skating and ice sports" doesn't.
+const scopeOf = quote => { const m = [...quote.matchAll(/all drop-in (skating|ice sports)( and ice sports)?/ig)].at(-1); return m && !m[2] ? m[1].toLowerCase() : null; };
+const inScope = (quote, s) => { const k = scopeOf(quote); return !k || classify(s.src.row).types.includes('skate') === (k === 'skating'); };
+
+// ---- activity names: scripts/classify.mjs decides what each one is (corrections: config/activities.json).
+// Names it leaves out on purpose (hot tubs, ball hockey) or that aren't swimming or skating are listed in the audit.
+const RESV = /\*?\s*[-–—]?\s*reservations?\s+(not\s+)?required\.?\s*$/i;
 const reserve = name => { const m = name.match(RESV); return m ? (m[1] ? 'not required' : 'required') : null; };
-const actFor = name => Object.entries(ACT).find(([k]) => !k.startsWith('_') && canon(k) === canon(name))?.[1];
-const DRYLAND = /weight|cardio|pilates|qigong|step and|strength|tai chi|yoga|zumba(?!.*aqua)|fitness|pickleball|badminton|basketball|volleyball|soccer|squash|racquetball|rock ?wall|bootcamp|spin|stretch|walking|dance|table tennis|gym|hiit|trx|cycling|core conditioning|chair exercise|drums alive|groove method|^tmc$|20-20-20|kinderplay/i;
+const actFor = name => { const c = classify(name); return c && { ...c, show: !c.skip, label: c.short }; };
+const isOther = act => act?.types?.some(t => t.endsWith('other'));
 const guessKind = (name, cap) => /swim|pool|aqua|wave|diving|slide|tot dock/i.test(name) ? 'pool' : /skat|shinny|hockey|ringette|ice|arena/i.test(name) ? 'rink' : /swim|aqua/i.test(cap) ? 'pool?' : /skat|arena/i.test(cap) ? 'rink?' : '?';
 
 const MONTHS = ['january','february','march','april','may','june','july','august','september','october','november','december'];
@@ -71,20 +75,28 @@ const SOURCE = manifest._source || null;
 // ottrec leaves out the City's "Play Free" marks. Until it has them, use the City's published rule: Saturdays, or
 // Sundays at arenas with no Saturday public or family skate; not wave swims, nor adult-only sessions.
 const FREE_BY_RULE = SOURCE?.name === 'ottrec' && !/play free/i.test(fs.readFileSync(path.join(dir, '_ottrec.json'), 'utf8'));
+// The pages saved from the City mark public, preschool, family and therapeutic-pool sessions. They never mark hockey, ringette,
+// figure skating or aquafit, and mark lane swims at some pools but not others, so those are left unmarked rather than guessed.
+const canFree = s => { const c = classify(s.src.row); return c.types.some(t => ['public', 'preschool', 'therapy', 'skate'].includes(t)) &&
+  c.ages.some(a => 'kt'.includes(a)) && !c.women && !/wave swim|aqua therapy|chronic|alternate/.test(s.type); };
 function markFree(sessions) {
   const day = s => weekdayOf(s.date);
   const satSkate = sessions.some(s => s.kind === 'rink' && day(s) === 'saturday' && /public|family/.test(s.type));
-  for (const s of sessions) s.free = !/wave|adult|18\+/.test(s.type) && (day(s) === 'saturday' || (day(s) === 'sunday' && s.kind === 'rink' && !satSkate));
+  for (const s of sessions) s.free = canFree(s) && (day(s) === 'saturday' || (day(s) === 'sunday' && s.kind === 'rink' && !satSkate));
 }
 
-const problems = [], warnings = [], stale = [], pending = new Map(), skipped = new Map(), facilities = [];
+// If a facility has something unreadable, its last good schedule is kept and the others go ahead.
+const SESS = path.join(ROOT, 'data', 'sessions.json');
+const before = fs.existsSync(SESS) ? JSON.parse(fs.readFileSync(SESS, 'utf8')) : { facilities: [] };
+const allProblems = [], unapplied = [];
+let problems = []; const warnings = [], stale = [], pending = new Map(), skipped = new Map(), facilities = [];
 const OVR_PATH = path.join(ROOT, 'config', 'overrides.json');
 const OVR = fs.existsSync(OVR_PATH) ? JSON.parse(fs.readFileSync(OVR_PATH, 'utf8')).overrides : [];
-const pendingNote = (name, code, ex) => { const k = canon(name); const e = pending.get(k) || { name, kind: guessKind(name, ''), where: new Set(), example: ex, variants: new Set([name]) }; e.where.add(code); pending.set(k, e); };
 for (const f of cfg.facilities.filter(f => !f.exclude)) {
   const slug = new URL(f.url).pathname.split('/').filter(Boolean).at(-1);
   const m = manifest[slug];
-  if (!m) { problems.push(`${f.code}: no snapshot saved in ${dir}`); continue; }
+  if (!m) { warnings.push(`${f.code}: no snapshot saved in ${dir}, so it's left out`); continue; }
+  problems = [];
   await page.goto('file://' + path.join(dir, slug + '.html'));
   const pageText = await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' '));
   const notices = await page.evaluate(() => {
@@ -110,7 +122,7 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
       rows: [...t.rows].map(r => [...r.cells].map(c => c.innerText.replace(/\s+/g, ' ').trim())) };
   }));
 
-  const sessions = [], coverage = [];
+  const sessions = [], coverage = [], gaps = [];   // gaps: times on the page we couldn't read, shown there as a notice
   tables.forEach((t, ti) => {
     const [head, ...body] = t.rows;
     if (!head || head.length < 2) return;
@@ -137,11 +149,11 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
       const name = row[0];
       const act = actFor(name);
       // a table counts as published swim/skate coverage if it has a row you want (or haven't decided on yet)
-      const gk = guessKind(name, t.caption); if ((gk === 'pool' || gk === 'rink') && !DRYLAND.test(name) && act?.show !== false) kinds.add(gk);
+      const gk = guessKind(name, t.caption); if ((gk === 'pool' || gk === 'rink') && act?.show) kinds.add(gk);
       const note = (map, extra) => { const k = canon(name); const e = map.get(k) || { name: name.replace(RESV, '').trim(), kind: guessKind(name, t.caption), where: new Set(), example: '', variants: new Set() };
         e.where.add(f.code); e.variants.add(name); if (!e.example) e.example = row.slice(1).find(c => c && !/^n\/?a$/i.test(c)) || ''; map.set(k, e); };
-      if (!act) { (DRYLAND.test(name) ? note(skipped) : note(pending)); return; }
-      if (!act.show) { note(skipped); return; }
+      if (!act?.show) { note(skipped); return; }
+      if (isOther(act)) note(pending);
       const ty = [null, act.kind, name];
       kinds.add(ty[1]);
       row.slice(1).forEach((cell, ci) => {
@@ -149,11 +161,13 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
         const free = /play free/i.test(cell);
         const note = cell.replace(/play free/ig, '').trim();
         for (const piece of note.split(/\s*,\s*/).filter(Boolean)) {
-          let tr; try { tr = parseRange(piece); } catch (e) { problems.push(`${f.code} "${t.caption}" ${name} / ${head[ci + 1]}: ${e.message}`); continue; }
+          let tr; try { tr = parseRange(piece); } catch (e) {
+            gaps.push({ dates: cols[ci].filter(d => d >= snapDate), row: name, piece, cell });
+            warnings.push(`${f.code} ${name} / ${head[ci + 1]}: left out, ${e.message}`); continue; }
           // plausibility: flag (never silently fix) times that look like typos on the City's page
           const suspect = tr.start < 360 || tr.start >= 1320 ? `City lists "${piece}"; looks like a typo, so call to confirm` : null;
           if (suspect) warnings.push(`${f.code} ${name} / ${head[ci + 1]}: ${suspect}`);
-          for (const date of cols[ci]) sessions.push({ date, kind: ty[1], type: canon(name), reserve: reserve(name), label: act.label || name, style: act.style || 'other', ...tr, free, suspect,
+          for (const date of cols[ci]) sessions.push({ date, kind: ty[1], type: canon(name), reserve: reserve(name), label: act.label, ...tr, free, suspect,
             src: { table: t.caption, row: name, col: head[ci + 1], cell } });
         }
       });
@@ -184,36 +198,47 @@ for (const f of cfg.facilities.filter(f => !f.exclude)) {
     if (missing.length) { stale.push(o); continue; }
     // The quoted date text must actually cover o.date: "Monday, December 21", "Thursday, December 24 to Saturday, December 26",
     // "Thursday, December 31 and Friday, January 1", "until Sunday, December 13". Weekday names are checked too.
+    let bad = null;
     const ds = [...o.dateQuote.matchAll(/(monday|tuesday|wednesday|thursday|friday|saturday|sunday),?\s+(\w+)\s+(\d{1,2})/gi)].map(x => {
-      const iso = mdToIso(x[2], x[3]); if (weekdayOf(iso) !== x[1].toLowerCase()) problems.push(`${f.code} override: "${x[0]}" but ${iso} is a ${weekdayOf(iso)}`); return iso; });
-    const covers = /until/i.test(o.dateQuote) ? (snapDate <= o.date && o.date <= ds[0])
+      const iso = mdToIso(x[2], x[3]); if (weekdayOf(iso) !== x[1].toLowerCase()) bad = `"${x[0]}" but ${iso} is a ${weekdayOf(iso)}`; return iso; });
+    if (bad) { unapplied.push(`${f.code} ${o.action} ${o.date}: ${bad} (the notice still shows on the page)`); continue; }
+    const covers = bareRange(o.dateQuote) ? bareRange(o.dateQuote).includes(o.date) : /until/i.test(o.dateQuote) ? (snapDate <= o.date && o.date <= ds[0])
       : / to /i.test(o.dateQuote) && ds.length === 2 ? (ds[0] <= o.date && o.date <= ds[1]) : ds.includes(o.date);
-    if (!ds.length || !covers) { problems.push(`${f.code} override: "${o.dateQuote}" doesn't cover ${o.date}`); continue; }
+    if (!covers) { problems.push(`${f.code} override: "${o.dateQuote}" doesn't cover ${o.date}`); continue; }
     const act = o.activity && actFor(o.activity);
-    let tr = {}; if (o.time) try { tr = parseRange(o.time); } catch (e) { problems.push(`${f.code} override ${o.date}: ${e.message}`); continue; }
+    let tr = {}; if (o.time) try { tr = parseRange(o.time.replace(NOTE, '')); } catch (e) { unapplied.push(`${f.code} ${o.action} ${o.date} ${o.activity}: ${e.message} (the notice still shows on the page)`); continue; }
     if (o.action === 'add') {
-      if (!act) { pendingNote(o.activity, f.code, o.time); continue; }
-      if (!act.show) continue;
-      kept.push({ date: o.date, kind: act.kind, type: canon(o.activity), reserve: null, label: act.label || o.activity, style: act.style || 'other', ...tr,
-        free: !!o.free, src: { table: 'notice on page (not in a table)', row: o.activity, col: o.dateQuote, cell: o.quote } });
+      if (!act?.show) continue;
+      kept.push({ date: o.date, kind: act.kind, type: canon(o.activity), reserve: /reservations? required/i.test(o.time || '') ? 'required' : null, label: act.label, ...tr,
+        free: !!o.free || /play free/i.test(o.activity), src: { table: 'notice on page (not in a table)', row: o.activity, col: o.dateQuote, cell: o.quote } });
       if (!coverage.some(c => c.kind === act.kind && c.from <= o.date && o.date <= c.to)) coverage.push({ kind: act.kind, from: o.date, to: o.date, table: 'notice: ' + o.quote, span: 1, closedDates: [], partial: true });
     } else if (o.action === 'cancel-all') {
       const kinds = o.kind === 'all' ? ['pool', 'rink'] : [o.kind];
-      for (let i = kept.length - 1; i >= 0; i--) if (kept[i].date === o.date && kinds.includes(kept[i].kind)) kept.splice(i, 1);
-      for (const k of kinds) if (coverage.some(c => c.kind === k)) coverage.push({ kind: k, from: o.date, to: o.date, table: 'notice: ' + o.quote, dated: true, span: 1, closedDates: [o.date], note: o.note });
+      for (let i = kept.length - 1; i >= 0; i--) if (kept[i].date === o.date && kinds.includes(kept[i].kind) && inScope(o.quote, kept[i])) kept.splice(i, 1);
+      if (!scopeOf(o.quote)) for (const k of kinds) if (coverage.some(c => c.kind === k)) coverage.push({ kind: k, from: o.date, to: o.date, table: 'notice: ' + o.quote, dated: true, span: 1, closedDates: [o.date], note: o.note });
     } else if (o.action === 'cancel') {
       const hit = s => s.date === o.date && s.type === canon(o.activity) && (!o.time || s.start === tr.start);
-      if (!kept.some(hit)) { if (act?.show) problems.push(`${f.code} override cancel ${o.date} ${o.activity} ${o.time || ''}: no such session in the tables`); }
+      if (!kept.some(hit)) { if (act?.show) unapplied.push(`${f.code} cancel ${o.date} ${o.activity} ${o.time || ''}: no such session in the tables (the notice still shows on the page)`); continue; }
       else for (let i = kept.length - 1; i >= 0; i--) if (hit(kept[i])) kept.splice(i, 1);
     }
     used.push(o);
   }
-  facilities.push({ ...f, snapshot: { dir: path.relative(ROOT, dir), file: slug + '.html', ...m }, coverage, notices, overrides: used, sessions: kept });
+  // When this facility was last read, if that's older than the rest (pull.mjs kept it), or if we keep it ourselves
+  const old = m.carried ? { since: m.scrapedAt, why: m.carried } : null;
+  if (problems.length) {
+    allProblems.push(...problems);
+    const p = before.facilities.find(x => x.code === f.code && fs.existsSync(path.join(ROOT, x.snapshot.dir, x.snapshot.file)));
+    if (p) { facilities.push({ ...p, ...f, old: { since: p.old?.since || p.snapshot.scrapedAt || path.basename(p.snapshot.dir), why: problems.join('; ') } }); continue; }
+  }
+  facilities.push({ ...f, ...(old || problems.length ? { old: old || { since: null, why: problems.join('; ') } } : {}), snapshot: { dir: path.relative(ROOT, dir), file: slug + '.html', ...m }, coverage, notices, gaps, overrides: used, sessions: kept });
 }
 await browser.close();
 
 fs.mkdirSync(path.join(ROOT, 'out'), { recursive: true });
-fs.writeFileSync(path.join(ROOT, 'data', 'sessions.json'), JSON.stringify({ snapshot: snapDate, source: SOURCE && { name: SOURCE.name, attribution: SOURCE.attribution, freeByRule: FREE_BY_RULE }, facilities }, null, 1));
+// one session per line: small enough to commit, and git diffs stay readable
+const source = SOURCE && { name: SOURCE.name, attribution: SOURCE.attribution, freeByRule: FREE_BY_RULE };
+const facLines = f => { const { sessions, ...rest } = f; return `${JSON.stringify(rest).slice(0, -1)},\n"sessions":[\n${sessions.map(s => JSON.stringify(s)).join(',\n')}\n]}`; };
+fs.writeFileSync(SESS, `{"snapshot":"${snapDate}","source":${JSON.stringify(source)},\n"facilities":[\n${facilities.map(facLines).join(',\n')}\n]}\n`);
 
 // ---- suggested overrides: read the notices outside the tables and propose overrides in the same
 // quoted format as config/overrides.json. Nothing is applied until accepted (npm run accept).
@@ -229,8 +254,15 @@ const already = o => OVR.some(x => !stale.includes(x) && x.facility === o.facili
 for (const f of facilities) {
   for (const block of f.notices) {
     const lines = block.split(' | ');
-    let dateLine = null, dates = [], adding = false, noHead = false, prev = null;
+    let part = null, dateLine = null, dates = [], adding = false, noHead = false, prev = null;
     for (const line of lines) {
+      // "Winter Break hours | Community Centre | <dates>, closed | Pool | ...": which part of the building the next lines are about
+      if (/^(pool|arena|rink|ice)s?:?$/i.test(line)) { part = /pool/i.test(line) ? 'pool' : 'rink'; prev = line; continue; }
+      if (/^(community centre|fitness|gym|weight|hall|library|office|customer)[a-z ]*:?$/i.test(line)) { part = 'other'; prev = line; continue; }
+      if (line === 'City notice' || (/hours|changes?|added|cancellations?|closures?$/i.test(line) && line.length < 40 && !/\d/.test(line))) part = null;
+      if (bareRange(line)) { dateLine = line; dates = bareRange(line); prev = line; continue; }
+      if (/^(until|starting|january|february|march|april|may|june|july|august|september|october|november|december)\b/i.test(line) && !datesIn(line).length) { dateLine = null; prev = line; continue; }
+      if (part === 'other') { prev = line; continue; }
       // ottrec drops the City's heading (e.g. "Holiday skates added"), so what a bare list means has to be worked out below
       if (line === 'City notice') { noHead = true; adding = false; prev = line; continue; }
       if (/added/i.test(line) && !DATE_RE.test(line)) { adding = true; noHead = false; prev = line; DATE_RE.lastIndex = 0; continue; }
@@ -241,7 +273,7 @@ for (const f of facilities) {
       // "Thursday, December 24 to Saturday, December 26, closed" / "Friday, January 1, closed"
       if (ds.length && /,\s*closed\.?$/i.test(line)) {
         const dq = line.replace(/,\s*closed\.?$/i, '');
-        for (const d of ds) push({ facility: f.code, action: 'cancel-all', date: d, kind: 'all', dateQuote: dq, quote: line, suggested: true });
+        for (const d of ds) push({ facility: f.code, action: 'cancel-all', date: d, kind: part || 'all', dateQuote: dq, quote: line, suggested: true });
         prev = line; continue;
       }
       if (ds.length) { dateLine = line; dates = ds; prev = line; continue; }
@@ -251,10 +283,14 @@ for (const f of facilities) {
         prev = line; continue;
       }
       if (!dateLine) { prev = line; continue; }
+      if (/^the (facility|building) is closed/i.test(line)) {
+        for (const d of dates) push({ facility: f.code, action: 'cancel-all', date: d, kind: 'all', dateQuote: dateLine, quote: line, suggested: true });
+        prev = line; continue;
+      }
       const quote = `${prev} ${line}`;
       // "All drop-in skating and ice sports, cancelled." / "All drop-in skating, cancelled"
-      if (/^all drop-in (skating|swim)/i.test(line) && /cancell?ed/i.test(line)) {
-        for (const d of dates) push({ facility: f.code, action: 'cancel-all', date: d, kind: /skat/i.test(line) ? 'rink' : 'pool', dateQuote: dateLine, quote, suggested: true });
+      if (/^all drop-in (skating|swim|ice sports)/i.test(line) && /cancell?ed/i.test(line)) {
+        for (const d of dates) push({ facility: f.code, action: 'cancel-all', date: d, kind: /skat|ice sports/i.test(line) ? 'rink' : 'pool', dateQuote: dateLine, quote, suggested: true });
         prev = line; continue;
       }
       // "Hockey 60+, cancelled" / "Aquafit, 9:30 to 10:30 am, cancelled" / added: "Family Skate, noon to 12:50 pm"
@@ -266,14 +302,14 @@ for (const f of facilities) {
             if (m[3]) push({ facility: f.code, action: 'cancel', date: d, activity: m[1].trim(), ...(m[2] ? { time: m[2].trim() } : {}), dateQuote: dateLine, quote, suggested: true });
             else if (noHead && m[2]) {
               // Not in the tables: it can only be an added session. In the tables: could be a cancellation, so don't guess.
-              let t; try { t = parseRange(m[2]); } catch { continue; }
+              let t; try { t = parseRange(m[2].replace(NOTE, '')); } catch { continue; }
               const listed = f.sessions.some(s => s.date === d && s.kind === act.kind && s.start === t.start && !s.src.table.startsWith('notice'));
               if (listed) console.log(`${f.code} ${d}: notice lists "${line}", which is already in the tables, without saying if it's added or cancelled; tables kept, notice shown on the web page`);
               else push({ facility: f.code, action: 'add', date: d, activity: m[1].trim(), time: m[2].trim(), dateQuote: dateLine, quote, suggested: true });
             }
             else if (adding && m[2]) push({ facility: f.code, action: 'add', date: d, activity: m[1].trim(), time: m[2].trim(), dateQuote: dateLine, quote, suggested: true });
           }
-        } else if (!act && (m[3] || adding || (noHead && m[2])) && guessKind(m[1], '') !== '?') pendingNote(m[1].trim(), f.code, line);
+        }
       }
       prev = line;
     }
@@ -283,22 +319,24 @@ fs.writeFileSync(path.join(ROOT, 'out', 'suggested-overrides.json'), JSON.string
 
 // ---- history + diff against the previous snapshot (only dates from this snapshot onward matter)
 const HIST = path.join(ROOT, 'data', 'history'); fs.mkdirSync(HIST, { recursive: true });
-fs.writeFileSync(path.join(HIST, snapDate + '.json'), JSON.stringify({ snapshot: snapDate, source: SOURCE && { name: SOURCE.name, attribution: SOURCE.attribution, freeByRule: FREE_BY_RULE }, facilities }, null, 1));
+const histLines = f => `{"code":"${f.code}","coverage":${JSON.stringify(f.coverage.map(({ kind, to, table }) => ({ kind, to, table })))},"notices":${JSON.stringify(f.notices)},\n"sessions":[\n${
+  f.sessions.filter(s => s.date >= snapDate && s.date <= addDays(snapDate, 62)).map(({ date, kind, label, start, end, free }) => JSON.stringify({ date, kind, label, start, end, ...(free ? { free } : {}) })).join(',\n')}\n]}`;
+fs.writeFileSync(path.join(HIST, snapDate + '.json'), `{"snapshot":"${snapDate}","source":${JSON.stringify(source)},\n"facilities":[\n${facilities.map(histLines).join(',\n')}\n]}\n`);
 const prevFile = fs.readdirSync(HIST).filter(x => x.endsWith('.json') && x < snapDate + '.json').sort().at(-1);
 let changes = null;
 if (prevFile) {
   const prevData = JSON.parse(fs.readFileSync(path.join(HIST, prevFile), 'utf8'));
   const keyOf = (f, x) => `${x.date} ${f.code} ${x.kind} ${x.label} ${x.start}-${x.end}${x.free ? ' free' : ''}`;
   const show = (code, x) => `${weekdayOf(x.date).slice(0, 3)} ${x.date} · ${code} · ${x.label} ${fmtMin2(x.start)}–${fmtMin2(x.end)}${x.free ? ' ★' : ''}`;
-  const index = d => new Map(d.facilities.flatMap(f => f.sessions.filter(x => x.date >= snapDate).map(x => [keyOf(f, x), show(f.code, x)])));
-  const before = index(prevData), after = index({ facilities });
+  const index = d => new Map(d.facilities.flatMap(f => f.sessions.filter(x => x.date >= snapDate && x.date <= addDays(snapDate, 62)).map(x => [keyOf(f, x), show(f.code, x)])));
+  const was = index(prevData), after = index({ facilities });
   const covKey = d => new Set(d.facilities.flatMap(f => f.coverage.filter(c => c.to >= snapDate && !c.table.startsWith('notice')).map(c => `${f.code} ${c.kind}: "${c.table}"`)));
   const cb = covKey(prevData), ca = covKey({ facilities });
   const noticesKey = d => new Set(d.facilities.flatMap(f => (f.notices || []).map(n => `${f.code}: ${n}`)));
   const nb = noticesKey(prevData), na2 = noticesKey({ facilities });
   changes = { since: prevFile.replace('.json', ''),
-    added: [...after].filter(([k]) => !before.has(k)).map(([, v]) => v).sort(),
-    removed: [...before].filter(([k]) => !after.has(k)).map(([, v]) => v).sort(),
+    added: [...after].filter(([k]) => !was.has(k)).map(([, v]) => v).sort(),
+    removed: [...was].filter(([k]) => !after.has(k)).map(([, v]) => v).sort(),
     newTables: [...ca].filter(k => !cb.has(k)), goneTables: [...cb].filter(k => !ca.has(k)),
     newNotices: [...na2].filter(k => !nb.has(k)), goneNotices: [...nb].filter(k => !na2.has(k)) };
   let cm = `# Changes since ${changes.since} (for dates from ${snapDate})\n\n`;
@@ -312,8 +350,8 @@ if (prevFile) {
 const fmtMin = m => `${pad(Math.floor(m / 60))}:${pad(m % 60)}`;
 let md = `# Audit: ${snapDate}\n\nEvery session on the sheet, with the table cell it came from.\n\n`;
 if (warnings.length) md += `## Suspicious times (shown on the sheet with ?)\n${warnings.map(p => '- ' + p).join('\n')}\n\n`;
-if (problems.length) md += `## PROBLEMS (fix before trusting the sheet)\n${problems.map(p => '- ' + p).join('\n')}\n\n`;
-if (pending.size) md += `## NEW activity names awaiting your decision (not on the sheet)\n${[...pending.values()].map(e => `- "${e.name}" (${e.kind}) at ${[...e.where].join(', ')}, e.g. ${e.example}`).join('\n')}\n\n`;
+if (allProblems.length) md += `## PROBLEMS (these places keep their last good schedule)\n${allProblems.map(p => '- ' + p).join('\n')}\n\n`;
+if (pending.size) md += `## Activity names no rule covers (shown under "Other"; add a rule or a correction)\n${[...pending.values()].map(e => `- "${e.name}" (${e.kind}) at ${[...e.where].join(', ')}, e.g. ${e.example}`).join('\n')}\n\n`;
 for (const f of facilities) {
   md += `## ${f.code} — ${f.name}\nSource: ${f.snapshot.finalUrl || f.snapshot.url}\nSaved: ${f.snapshot.savedAt} · file ${f.snapshot.dir}/${f.snapshot.file} · sha256 ${f.snapshot.sha256.slice(0, 12)}…\n\n`;
   if (f.notices.length) md += `Notices on the page outside the tables (applied only via config/overrides.json):\n${f.notices.map(n => '- ' + n).join('\n')}\n${f.overrides.length ? `Applied overrides:\n${f.overrides.map(o => `- ${o.action} ${o.date} ${o.activity || o.kind} ${o.time || ''} ← "${o.quote}"`).join('\n')}\n` : ''}\n`;
@@ -326,12 +364,11 @@ for (const f of facilities) {
 md += `## Activities skipped (your "no", or clearly not swim/skate)\n${[...skipped.values()].map(e => `- "${e.name}" at ${[...e.where].join(', ')}`).join('\n')}\n`;
 fs.writeFileSync(path.join(ROOT, 'out', 'audit.md'), md);
 let na = `# Activity names found on ${snapDate}\n\n`;
-na += `## New: decide yes/no (add to config/activities.json)\n${pending.size ? [...pending.values()].map(e => `- **${e.name}** — ${e.kind}, at ${[...e.where].join(', ')}; e.g. "${e.example}"${e.variants.size > 1 ? `; written as: ${[...e.variants].map(v => '"' + v + '"').join(', ')}` : ''}`).join('\n') : '- none'}\n\n`;
-na += `## Already decided\n${Object.entries(ACT).filter(([k]) => !k.startsWith('_')).map(([k, v]) => `- ${v.show ? 'SHOW' : 'hide'}: ${k} (${v.decided || ''})`).join('\n')}\n\n`;
+na += `## No rule covers these: shown under "Other" (add a rule to scripts/classify.mjs or a correction to config/activities.json)\n${pending.size ? [...pending.values()].map(e => `- **${e.name}** — ${e.kind}, at ${[...e.where].join(', ')}; e.g. "${e.example}"${e.variants.size > 1 ? `; written as: ${[...e.variants].map(v => '"' + v + '"').join(', ')}` : ''}`).join('\n') : '- none'}\n\n`;
 na += `## Skipped as not swimming/skating (tell me if any should count)\n${[...skipped.values()].filter(e => !actFor(e.name)).map(e => `- ${e.name} (${[...e.where].join(', ')})`).join('\n') || '- none'}\n`;
 fs.writeFileSync(path.join(ROOT, 'out', 'new-activities.md'), na);
-fs.writeFileSync(path.join(ROOT, 'out', 'pending-activities.json'), JSON.stringify([...pending.values()].map(e => ({ name: e.name, kind: e.kind, where: [...e.where], example: e.example })), null, 1));
 
+const gh = process.env.GITHUB_ACTIONS ? '::warning::' : '';
 const n = facilities.reduce((a, f) => a + f.sessions.length, 0);
 console.log(`${facilities.length} facilities, ${n} dated sessions -> data/sessions.json, out/audit.md`);
 if (suggested.length) console.log(`\n${suggested.length} SUGGESTED overrides from notices on the pages (not applied; review out/suggested-overrides.json, then \`npm run accept\`):\n  ` +
@@ -341,6 +378,9 @@ if (stale.length) console.log(`\n${stale.length} overrides no longer apply: thei
   stale.map(o => `${o.facility} ${o.action} ${o.date} ${o.activity || o.kind}  ← "${o.quote}"`).join('\n  '));
 if (changes) { const c = changes;
   console.log(`\nChanges since ${c.since}: +${c.added.length} / -${c.removed.length} sessions, ${c.newTables.length} new tables, ${c.newNotices.length} new notices (see out/changes.md)`); }
-if (pending.size) console.log(`\n${pending.size} NEW activity names need a yes/no (see out/new-activities.md):\n  ` + [...pending.values()].map(e => `${e.name} (${[...e.where].join(', ')})`).join('\n  '));
+if (pending.size) console.log(`\n${gh}${pending.size} activity names no rule covers, shown under "Other" (see out/new-activities.md): ` + [...pending.values()].map(e => `${e.name} (${[...e.where].join(', ')})`).join(', '));
+if (unapplied.length) console.log(`\n${unapplied.length} cancellations not matched to a session:\n  ` + unapplied.join('\n  '));
 if (warnings.length) console.log(`\n${warnings.length} SUSPICIOUS times (printed with ?):\n  ` + warnings.join('\n  '));
-if (problems.length) { console.error(`\n${problems.length} PROBLEMS:\n  ` + problems.join('\n  ')); process.exitCode = 1; }
+const broken = facilities.filter(f => f.old && allProblems.some(p => p.startsWith(f.code + ' ')));
+if (allProblems.length) console.error(`\n${gh}${allProblems.length} PROBLEMS at ${broken.map(f => f.short).join(', ')}, which keep their last good schedule: ` + allProblems.slice(0, 20).join(' | '));
+if (broken.length > facilities.length / 3) { console.error('Too many places have problems: has the format changed?'); process.exitCode = 1; }

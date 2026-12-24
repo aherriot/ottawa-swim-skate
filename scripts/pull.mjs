@@ -6,10 +6,13 @@
 // Downloads only if the dataset changed (ETag). <date> is the day ottrec read the City's site, so if ottrec
 // stops updating, the schedules correctly show as getting old.
 // Usage: node scripts/pull.mjs [--file saved.json --today YYYY-MM-DD]   (--file: for testing)
+// A facility that appears in the data with swimming or skating and isn't in config/facilities.json is added to it.
+// A facility ottrec couldn't read keeps its last saved schedule (_manifest.json "carried" says why) and the rest go ahead.
 // Exit codes: 0 saved or nothing newer, 3 couldn't get usable data (the last snapshot is left alone).
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { classify } from './classify.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const URL_ = 'https://data.ottrec.ca/export/latest.json';
@@ -40,27 +43,46 @@ const { data, etag } = got;
 for (const k of ['facility', 'activity', 'html', 'attribution', 'error']) if (!Array.isArray(data[k])) fail(`"${k}" list missing: has the format changed?`);
 if (!data.attribution.length) fail('no attribution text, which has to be shown with the data');
 
-const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'facilities.json'), 'utf8'));
+const cfgFile = path.join(ROOT, 'config', 'facilities.json');
+const cfg = JSON.parse(fs.readFileSync(cfgFile, 'utf8'));
 const slugOf = u => new URL(u).pathname.split('/').filter(Boolean).at(-1);
-const mine = cfg.facilities.filter(f => !f.exclude).map(f => {
-  const fac = data.facility.find(x => slugOf(x.url) === slugOf(f.url));
-  if (!fac) fail(`${f.name} isn't in the data (has its address on ottawa.ca changed? see config/facilities.json)`);
-  return { f, fac, rows: data.activity.filter(a => a.facilityUrl === fac.url), errors: data.error.filter(e => e.facilityUrl === fac.url).map(e => e.error) };
-});
+const warn = msg => console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : 'WARNING '}${msg}`);
 
-// ---- is it usable, and newer than what we have?
-const DAY = 864e5, newest = mine.map(m => m.fac.scrapedAt).sort().at(-1);
-if (!/^\d{4}-\d{2}-\d{2}$/.test(newest || '')) fail('no scrape date: has the format changed?');
-for (const m of mine) {
-  if (!m.fac.scrapedAt || new Date(newest) - new Date(m.fac.scrapedAt) > 2 * DAY) fail(`${m.f.name} was last read ${m.fac.scrapedAt}, others ${newest}`);
-  if (!m.rows.length && m.errors.length) fail(`${m.f.name} has no schedules, only errors: ${m.errors.join('; ')}`);
-  m.errors.forEach(e => console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : 'WARNING '}ottrec reports a problem on ${m.f.name}: ${e}`));
+// ---- facilities we don't have yet
+const wanted = new Set(data.activity.filter(a => classify(a.rawActivity)?.types).map(a => a.facilityUrl));
+const added = data.facility.filter(x => wanted.has(x.url) && !cfg.facilities.some(f => slugOf(f.url) === slugOf(x.url)));
+for (const x of added) {
+  const words = x.name.normalize('NFD').replace(/[^A-Za-z ]/g, '').toUpperCase().split(/\s+/).filter(Boolean), used = new Set(cfg.facilities.map(f => f.code));
+  let code = (words.map(w => w[0]).join('') + words[0].slice(1)).slice(0, 3); for (let i = 2; used.has(code); i++) code = code.slice(0, 2) + i;
+  cfg.facilities.push({ code, name: x.name.replace(/ - /g, ' – '), short: x.name.replace(/ (recreation|community|sports|leisure) (complex|centre)\b.*| and arena$/i, ''), sector: x.sector, area: x.region,
+    address: x.address.replace(/,? Ottawa ON /, ', ').replace(/, Canada$/, ''), url: x.url });
+  warn(`new place: ${x.name} (${x.sector}, ${x.region}) added to config/facilities.json as ${code}; check its short name`);
 }
+
+const DAY = 864e5, newest = data.facility.map(f => f.scrapedAt).filter(Boolean).sort().at(-1);
+if (!/^\d{4}-\d{2}-\d{2}$/.test(newest || '')) fail('no scrape date: has the format changed?');
+const lastRows = lastDate && fs.existsSync(path.join(snapRoot, lastDate, '_ottrec.json')) ? JSON.parse(fs.readFileSync(path.join(snapRoot, lastDate, '_ottrec.json'), 'utf8')) : {};
+const wantedCfg = cfg.facilities.filter(f => !f.exclude), mine = [], carried = [];
+for (const f of wantedCfg) {
+  const slug = slugOf(f.url), fac = data.facility.find(x => slugOf(x.url) === slug);
+  const rows = fac ? data.activity.filter(a => a.facilityUrl === fac.url) : [], errors = fac ? data.error.filter(e => e.facilityUrl === fac.url).map(e => e.error) : [];
+  const why = !fac ? 'not in the data (has its address on ottawa.ca changed?)' : !fac.scrapedAt || new Date(newest) - new Date(fac.scrapedAt) > 2 * DAY ? `last read ${fac.scrapedAt}, others ${newest}`
+    : !rows.length && errors.length ? `no schedules, only errors: ${errors.join('; ')}` : null;
+  if (!why) { errors.forEach(e => warn(`ottrec reports a problem on ${f.name}: ${e}`)); mine.push({ f, fac, rows, errors }); continue; }
+  const file = lastDate && path.join(snapRoot, lastDate, slug + '.html');
+  if (file && last[slug] && fs.existsSync(file)) {   // read now: the folder is rewritten below if it's the same day
+    warn(`${f.name}: ${why}. Keeping its schedule from ${last[slug].scrapedAt || lastDate}`);
+    carried.push({ f, slug, html: fs.readFileSync(file, 'utf8'), rows: lastRows[f.code] || [], entry: { ...last[slug], carried: why } });
+  } else warn(`${f.name}: ${why}, and there's no earlier schedule to keep. Left out for now`);
+}
+if (mine.length < wantedCfg.length * 2 / 3) fail(`only ${mine.length} of ${wantedCfg.length} facilities are usable`);
 if (!mine.some(m => m.rows.length)) fail('no schedules at all for your facilities');
 const snap = newest > today ? today : newest;   // scrape dates are in UTC, so late evening reads as tomorrow
 if (lastDate && (snap < lastDate || (snap === lastDate && !last._source))) {
   console.log(`ottrec: data is from ${snap}; keeping the ${lastDate} snapshot`); process.exit(0);
 }
+
+if (added.length) fs.writeFileSync(cfgFile, JSON.stringify(cfg, null, 1));
 
 // ---- rebuild each facility's page
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -97,7 +119,8 @@ for (const { f, fac, rows } of mine) {
   fs.writeFileSync(path.join(dir, slug + '.html'), html);
   manifest[slug] = { url: f.url, scrapedAt: fac.scrapedAt, savedAt: new Date().toISOString(), sha256: crypto.createHash('sha256').update(html).digest('hex') };
 }
+for (const c of carried) { fs.writeFileSync(path.join(dir, c.slug + '.html'), c.html); manifest[c.slug] = c.entry; }
 const keep = ({ rawSchedule, rawActivity, rawDay, rawTime, startDate, endDate, weekday, startTime, endTime }) => ({ rawSchedule, rawActivity, rawDay, rawTime, startDate, endDate, weekday, startTime, endTime });
-fs.writeFileSync(path.join(dir, '_ottrec.json'), '{\n' + mine.map(m => `${JSON.stringify(m.f.code)}: [\n${m.rows.map(r => JSON.stringify(keep(r))).join(',\n')}\n]`).join(',\n') + '\n}\n');
+fs.writeFileSync(path.join(dir, '_ottrec.json'), '{\n' + [...mine, ...carried].map(m => `${JSON.stringify(m.f.code)}: [\n${m.rows.map(r => JSON.stringify(keep(r))).join(',\n')}\n]`).join(',\n') + '\n}\n');
 fs.writeFileSync(path.join(dir, '_manifest.json'), JSON.stringify(manifest, null, 1));
-console.log(`ottrec: saved ${mine.length} facilities (${mine.reduce((n, m) => n + m.rows.length, 0)} table entries) to snapshots/${snap}`);
+console.log(`ottrec: saved ${mine.length} facilities${carried.length ? ` and kept ${carried.length} from before` : ''} (${mine.reduce((n, m) => n + m.rows.length, 0)} table entries) to snapshots/${snap}`);

@@ -230,6 +230,1034 @@
    "dateQuote": "Friday, January 1",
    "quote": "Friday, January 1 All drop-in skating and ice sports, cancelled",
    "accepted": "2026-12-23 from snapshot 2026-12-23"
+  },
+  {
+   "facility": "JCA",
+   "action": "add",
+   "date": "2026-12-29",
+   "activity": "Stick and puck - preschool to youth (3 to 17 years)",
+   "time": "2 to 2:50 pm (reservations required)",
+   "dateQuote": "Tuesday, December 29",
+   "quote": "Public Skate, 1 to 1:50 pm Stick and puck - preschool to youth (3 to 17 years), 2 to 2:50 pm (reservations required)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "CRP",
+   "action": "add",
+   "date": "2026-12-29",
+   "activity": "Stick and puck - preschool to youth (3 to 17 years)",
+   "time": "12:30 to 1:20 pm (reservations required)",
+   "dateQuote": "Tuesday, December 29",
+   "quote": "Tuesday, December 29 Stick and puck - preschool to youth (3 to 17 years), 12:30 to 1:20 pm (reservations required)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "BGA",
+   "action": "cancel-all",
+   "date": "2026-12-24",
+   "kind": "all",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "BGA",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "BGA",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "BGA",
+   "action": "cancel-all",
+   "date": "2026-12-31",
+   "kind": "all",
+   "dateQuote": "Thursday, December 31 and Friday, January 1",
+   "quote": "Thursday, December 31 and Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "BGA",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Thursday, December 31 and Friday, January 1",
+   "quote": "Thursday, December 31 and Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "BGA",
+   "action": "add",
+   "date": "2026-12-28",
+   "activity": "Family Skate",
+   "time": "1 to 1:50 pm",
+   "dateQuote": "Tuesday, December 22 and Monday, December 28",
+   "quote": "Tuesday, December 22 and Monday, December 28 Family Skate, 1 to 1:50 pm",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "BGA",
+   "action": "add",
+   "date": "2026-12-28",
+   "activity": "Public Skate",
+   "time": "2 to 2:50 pm",
+   "dateQuote": "Tuesday, December 22 and Monday, December 28",
+   "quote": "Family Skate, 1 to 1:50 pm Public Skate, 2 to 2:50 pm",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "BMR",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "Friday, December 25 and Saturday, December 26",
+   "quote": "Friday, December 25 and Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "BMR",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "Friday, December 25 and Saturday, December 26",
+   "quote": "Friday, December 25 and Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "BMR",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "BPA",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "rink",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26 All drop-in skating, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "CRC",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "pool",
+   "dateQuote": "Friday, December 25 and Saturday, December 26",
+   "quote": "Friday, December 25 and Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "CRC",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "pool",
+   "dateQuote": "Friday, December 25 and Saturday, December 26",
+   "quote": "Friday, December 25 and Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "CRC",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "pool",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "CFC",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "Friday, December 25",
+   "quote": "Friday, December 25, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "CFC",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "DAK",
+   "action": "cancel-all",
+   "date": "2026-12-24",
+   "kind": "all",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "DAK",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "DAK",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "Thursday, December 24 to Saturday, December 26",
+   "quote": "Thursday, December 24 to Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "DAK",
+   "action": "cancel-all",
+   "date": "2026-12-31",
+   "kind": "all",
+   "dateQuote": "Thursday, December 31 and Friday, January 1",
+   "quote": "Thursday, December 31 and Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "DAK",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Thursday, December 31 and Friday, January 1",
+   "quote": "Thursday, December 31 and Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "Friday, December 25 and Saturday, December 26",
+   "quote": "Friday, December 25 and Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "Friday, December 25 and Saturday, December 26",
+   "quote": "Friday, December 25 and Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Thursday, January 1",
+   "quote": "Thursday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-02",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-03",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-04",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-05",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-06",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-07",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-08",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-09",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-10",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-11",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-12",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-13",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-14",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-15",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-16",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-17",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-18",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-19",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-20",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-21",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-22",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-23",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-24",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-25",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-26",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-27",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-28",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-29",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-30",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FDR",
+   "action": "cancel-all",
+   "date": "2027-01-31",
+   "kind": "pool",
+   "dateQuote": "January 1 to 31",
+   "quote": "The pool and sauna are closed.",
+   "note": "pool closed (City notice)",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FBA",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "rink",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "FBA",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "rink",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "HDC",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "rink",
+   "dateQuote": "Friday, December 25",
+   "quote": "Friday, December 25 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "HDC",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "rink",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26 All drop-in skating, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "HDC",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "rink",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "HDC",
+   "action": "add",
+   "date": "2026-12-27",
+   "activity": "Family Skate",
+   "time": "1 to 1:50 pm",
+   "dateQuote": "Sunday, December 27",
+   "quote": "Sunday, December 27 Family Skate, 1 to 1:50 pm",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "HDC",
+   "action": "add",
+   "date": "2026-12-27",
+   "activity": "Public Skate",
+   "time": "2 to 2:50 pm",
+   "dateQuote": "Sunday, December 27",
+   "quote": "Family Skate, 1 to 1:50 pm Public Skate, 2 to 2:50 pm",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JDA",
+   "action": "cancel-all",
+   "date": "2026-12-24",
+   "kind": "rink",
+   "dateQuote": "December 24 to 26",
+   "quote": "December 24 to 26 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JDA",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "rink",
+   "dateQuote": "December 24 to 26",
+   "quote": "December 24 to 26 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JDA",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "rink",
+   "dateQuote": "December 24 to 26",
+   "quote": "December 24 to 26 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JDA",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "rink",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JPC",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JDR",
+   "action": "cancel-all",
+   "date": "2026-12-24",
+   "kind": "rink",
+   "dateQuote": "Thursday, December 24",
+   "quote": "Thursday, December 24 All drop-in ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JDR",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "Friday, December 25 and Saturday, December 26",
+   "quote": "Friday, December 25 and Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JDR",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "Friday, December 25 and Saturday, December 26",
+   "quote": "Friday, December 25 and Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JDR",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JDR",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "Friday, December 25",
+   "quote": "The facility is closed and all programs cancelled.",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JDR",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Friday, January 1",
+   "quote": "The facility is closed and all programs cancelled.",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JTC",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "Friday, December 25",
+   "quote": "Friday, December 25, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JTC",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "LKA",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "rink",
+   "dateQuote": "Friday, December 25",
+   "quote": "Friday, December 25 All drop-in skating and ice sports, cancelled.",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "LKA",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "rink",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "LKA",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "rink",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "MCC",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "rink",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26 All drop-in skating, cancelled.",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "MCC",
+   "action": "add",
+   "date": "2026-12-31",
+   "activity": "Family Skate",
+   "time": "1 to 1:50 pm",
+   "dateQuote": "Thursday, December 31",
+   "quote": "Thursday, December 31 Family Skate, 1 to 1:50 pm",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "MCC",
+   "action": "add",
+   "date": "2026-12-31",
+   "activity": "Public Skate",
+   "time": "2 to 2:50 pm",
+   "dateQuote": "Thursday, December 31",
+   "quote": "Family Skate, 1 to 1:50 pm Public Skate, 2 to 2:50 pm",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "MAA",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "rink",
+   "dateQuote": "Friday, December 25",
+   "quote": "Friday, December 25 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "MAA",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "rink",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "MAA",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "rink",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "MRC",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "Friday, December 25 and Saturday, December 26",
+   "quote": "Friday, December 25 and Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "MRC",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "Friday, December 25 and Saturday, December 26",
+   "quote": "Friday, December 25 and Saturday, December 26, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "MRC",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "NSE",
+   "action": "cancel",
+   "date": "2026-12-29",
+   "activity": "Pick up Hockey 18+",
+   "time": "noon to 1 pm",
+   "dateQuote": "Tuesday December 29",
+   "quote": "Tuesday December 29 Pick up Hockey 18+, noon to 1 pm, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "NSE",
+   "action": "cancel",
+   "date": "2026-12-29",
+   "activity": "Public Skating",
+   "time": "1 to 2 pm",
+   "dateQuote": "Tuesday December 29",
+   "quote": "Pick up Hockey 18+, noon to 1 pm, cancelled Public Skating, 1 to 2 pm, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "NSE",
+   "action": "cancel",
+   "date": "2026-12-31",
+   "activity": "Pick up Hockey 18+",
+   "time": "7 to 8 am",
+   "dateQuote": "Thursday December 31",
+   "quote": "Thursday December 31 Pick up Hockey 18+, 7 to 8 am, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "OCC",
+   "action": "add",
+   "date": "2027-01-02",
+   "activity": "Family Skate (Play Free)",
+   "time": "noon to 12:50 pm",
+   "dateQuote": "Saturday, January 2",
+   "quote": "Saturday, January 2 Family Skate (Play Free), noon to 12:50 pm",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "OCC",
+   "action": "add",
+   "date": "2027-01-02",
+   "activity": "Public Skate (Play Free)",
+   "time": "1 to 1:50 pm",
+   "dateQuote": "Saturday, January 2",
+   "quote": "Family Skate (Play Free), noon to 12:50 pm Public Skate (Play Free), 1 to 1:50 pm",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "RFR",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "Friday, December 25",
+   "quote": "Friday, December 25, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "RFR",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "RMC",
+   "action": "cancel-all",
+   "date": "2026-12-24",
+   "kind": "rink",
+   "dateQuote": "Thursday, December 24",
+   "quote": "Thursday, December 24 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "RMC",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "rink",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26 All drop-in skating, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "RMC",
+   "action": "add",
+   "date": "2026-12-28",
+   "activity": "Family Skate",
+   "time": "11 to 11:50 am",
+   "dateQuote": "Monday, December 28",
+   "quote": "Monday, December 28 Family Skate, 11 to 11:50 am",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "RMC",
+   "action": "add",
+   "date": "2026-12-28",
+   "activity": "Public Skate",
+   "time": "noon to 12:50 pm",
+   "dateQuote": "Monday, December 28",
+   "quote": "Family Skate, 11 to 11:50 am Public Skate, noon to 12:50 pm",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "RMC",
+   "action": "add",
+   "date": "2026-12-30",
+   "activity": "Public Skate",
+   "time": "4 to 4:50 pm",
+   "dateQuote": "Wednesday, December 30",
+   "quote": "Wednesday, December 30 Public Skate, 4 to 4:50 pm",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "SHA",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "rink",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "SWP",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Friday, January 1",
+   "quote": "Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "TBA",
+   "action": "cancel-all",
+   "date": "2026-12-24",
+   "kind": "rink",
+   "dateQuote": "Thursday, December 24",
+   "quote": "Thursday, December 24 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "TBA",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "rink",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26 All drop-in skating, cancelled",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "WBS",
+   "action": "cancel-all",
+   "date": "2026-12-24",
+   "kind": "all",
+   "dateQuote": "Thursday, December 24 and Friday, December 25",
+   "quote": "Thursday, December 24 and Friday, December 25, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "WBS",
+   "action": "cancel-all",
+   "date": "2026-12-25",
+   "kind": "all",
+   "dateQuote": "Thursday, December 24 and Friday, December 25",
+   "quote": "Thursday, December 24 and Friday, December 25, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "WBS",
+   "action": "cancel-all",
+   "date": "2026-12-31",
+   "kind": "all",
+   "dateQuote": "Thursday, December 31 and Friday, January 1",
+   "quote": "Thursday, December 31 and Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "WBS",
+   "action": "cancel-all",
+   "date": "2027-01-01",
+   "kind": "all",
+   "dateQuote": "Thursday, December 31 and Friday, January 1",
+   "quote": "Thursday, December 31 and Friday, January 1, closed",
+   "accepted": "2026-12-24 from snapshot 2026-12-24"
   }
  ]
 }

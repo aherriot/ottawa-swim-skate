@@ -1,4 +1,5 @@
-// Independent check of data/sessions.json against the raw saved HTML, sharing no code with parse.mjs.
+// Independent check of data/sessions.json against the raw saved HTML, sharing no code with parse.mjs
+// (only scripts/classify.mjs, which decides what counts as swimming or skating).
 // For every session in the date window it confirms:
 //   1. the quoted cell text, row name and column header all occur in the snapshot's raw HTML
 //      (tags stripped, whitespace collapsed), and the overrides' quotes do too;
@@ -7,6 +8,7 @@
 // Usage: node scripts/verify.mjs [--from YYYY-MM-DD] [--to YYYY-MM-DD]
 import fs from 'node:fs';
 import path from 'node:path';
+import { classify } from './classify.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const arg = (k, d) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : d; };
@@ -46,13 +48,14 @@ for (const f of data.facilities) {
   }
 }
 // Snapshots from ottrec also carry ottrec's own reading of each date and time: ours must agree with it.
-const twin = path.join(ROOT, data.facilities[0].snapshot.dir, '_ottrec.json');
-if (fs.existsSync(twin)) {
-  const theirs = JSON.parse(fs.readFileSync(twin, 'utf8')); let n = 0;
+// (Each place is checked against its own snapshot: one that couldn't be read lately keeps an older one.)
+const twins = {}; const twinOf = f => twins[f.snapshot.dir] ??= (p => fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {})(path.join(ROOT, f.snapshot.dir, '_ottrec.json'));
+if (data.facilities.some(f => twinOf(f)[f.code])) {
+  let n = 0;
   const hhmm = m => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
-  for (const f of data.facilities) for (const s of f.sessions.filter(s => s.date >= FROM && s.date <= TO && !s.src.table.startsWith('notice'))) {
+  for (const f of data.facilities.filter(f => twinOf(f)[f.code])) for (const s of f.sessions.filter(s => s.date >= FROM && s.date <= TO && !s.src.table.startsWith('notice'))) {
     n++;
-    if (!theirs[f.code].some(a => norm(a.rawSchedule) === norm(s.src.table) && norm(a.rawActivity) === norm(s.src.row) && norm(a.rawDay) === norm(s.src.col)
+    if (!twinOf(f)[f.code].some(a => norm(a.rawSchedule) === norm(s.src.table) && norm(a.rawActivity) === norm(s.src.row) && norm(a.rawDay) === norm(s.src.col)
       && a.startTime === hhmm(s.start) && a.endTime === hhmm(s.end)
       && (a.weekday === s.date || (a.weekday === WD[new Date(s.date + 'T12:00:00Z').getUTCDay()] && a.startDate <= s.date && s.date <= a.endDate))))
       fails.push(`${f.code} ${s.date} ${s.label} ${hhmm(s.start)}-${hhmm(s.end)}: ottrec reads this cell differently ("${s.src.cell}", ${s.src.col})`);
@@ -67,11 +70,9 @@ fails.slice(0, 40).forEach(x => console.log('  FAIL', x));
 // code), work out which dates each cell covers, count the time slots each wanted activity should
 // produce per facility/date, apply the quoted overrides, and compare with data/sessions.json.
 const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'facilities.json'), 'utf8'));
-const ACT = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'activities.json'), 'utf8'));
-const OVR = JSON.parse(fs.readFileSync(path.join(ROOT, 'config', 'overrides.json'), 'utf8')).overrides;
 const simple = n => n.replace(/\*?\s*reservations?\s+(not\s+)?required\.?\s*$/i, '').toLowerCase()
   .replace(/[–—-]/g, ' ').replace(/pick\s*up/g, 'pickup').replace(/(\d)\s*\+/g, '$1+').replace(/\s+/g, ' ').trim();
-const actOf = n => Object.entries(ACT).find(([k]) => !k.startsWith('_') && simple(k) === simple(n))?.[1];
+const actOf = n => { const c = classify(n); return c && { ...c, show: !c.skip }; };
 const MONTHS = ['january','february','march','april','may','june','july','august','september','october','november','december'];
 const snap = data.snapshot;
 const toIso = (mon, d) => { const m = MONTHS.indexOf(mon.toLowerCase()); const y0 = +snap.slice(0, 4);
@@ -80,10 +81,10 @@ const toIso = (mon, d) => { const m = MONTHS.indexOf(mon.toLowerCase()); const y
 const txt = h => h.replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&[#\w]+;/g, e => ENT[e] ?? ' ').replace(/\s+/g, ' ').trim();
 const addD = (d, n) => new Date(new Date(d + 'T12:00:00Z').getTime() + n * 864e5).toISOString().slice(0, 10);
 
-const expected = new Map(), missing = [];
+let gapN = 0; const expected = new Map(), missing = [];
 const bump = (k, n) => expected.set(k, (expected.get(k) || 0) + n);
 for (const f of CFG.facilities.filter(f => !f.exclude)) {
-  const fd = data.facilities.find(x => x.code === f.code); if (!fd) { missing.push(`${f.code}: not in sessions.json at all`); continue; }
+  const fd = data.facilities.find(x => x.code === f.code); if (!fd) { console.log(`   (${f.code} ${f.name} has no saved schedule, so it isn't in the data)`); continue; }
   const html = fs.readFileSync(path.join(ROOT, fd.snapshot.dir, fd.snapshot.file), 'utf8');
   const tables = [...html.matchAll(/<table[\s\S]*?<\/table>/gi)].map(m => m[0]).map(t => ({
     caption: txt((t.match(/<caption[^>]*>([\s\S]*?)<\/caption>/i) || [, ''])[1]),
@@ -110,9 +111,14 @@ for (const f of CFG.facilities.filter(f => !f.exclude)) {
       for (const d of t.cols[ci] || []) if (d >= FROM && d <= TO && (t.isDated || !datedCovers(a.kind, d))) bump(`${f.code}|${d}|${a.kind}|${simple(r[0])}`, n);
     });
   }
-  // quoted overrides
-  for (const o of OVR.filter(o => o.facility === f.code && o.date >= FROM && o.date <= TO)) {
-    if (o.action === 'cancel-all') for (const k of [...expected.keys()]) { const [c, d, kind] = k.split('|'); if (c === f.code && d === o.date && (o.kind === 'all' || o.kind === kind)) expected.set(k, 0); }
+  // times on the page that can't be read (no am/pm, say): parse.mjs leaves them out and the page says so
+  for (const g of fd.gaps || []) for (const d of g.dates) { const k = `${f.code}|${d}|${actOf(g.row).kind}|${simple(g.row)}`; if (d >= FROM && d <= TO && expected.has(k)) { bump(k, -1); gapN++; } }
+  // quoted overrides (the ones parse.mjs applied to this place; it lists any it couldn't match to a session)
+  for (const o of fd.overrides.filter(o => o.date >= FROM && o.date <= TO)) {
+    if (o.action === 'cancel-all') for (const k of [...expected.keys()]) { const [c, d, kind, name] = k.split('|');
+      // "all drop-in skating" is not hockey and other ice sports, unless it says so
+      const only = o.quote.match(/all drop-in (skating|ice sports)(?! and ice)[^|]*$/i)?.[1].toLowerCase();
+      if (c === f.code && d === o.date && (o.kind === 'all' || o.kind === kind) && (!only || (only === 'skating') === actOf(name).types.includes('skate'))) expected.set(k, 0); }
     if (o.action === 'add' && actOf(o.activity)?.show) bump(`${f.code}|${o.date}|${actOf(o.activity).kind}|${simple(o.activity)}`, 1);
     if (o.action === 'cancel' && actOf(o.activity)?.show) { const k = `${f.code}|${o.date}|${actOf(o.activity).kind}|${simple(o.activity)}`; if (expected.has(k)) expected.set(k, o.time ? expected.get(k) - 1 : 0); }
   }
@@ -125,6 +131,6 @@ for (const k of new Set([...expected.keys(), ...actual.keys()])) {
   if (e !== a) missing.push(`${k.replace(/\|/g, ' ')}: page has ${e}, sheet data has ${a}`);
 }
 const totalExp = [...expected.values()].reduce((a, b) => a + b, 0);
-console.log(`2. Nothing missing: snapshot implies ${totalExp} sessions between ${FROM} and ${TO}; data has ${checked}: ${missing.length} mismatches`);
+console.log(`2. Nothing missing: snapshot implies ${totalExp} sessions between ${FROM} and ${TO}; data has ${checked}: ${missing.length} mismatches${gapN ? ` (${gapN} unreadable times left out)` : ''}`);
 missing.slice(0, 40).forEach(x => console.log('  MISSING/EXTRA', x));
 process.exitCode = fails.length || missing.length ? 1 : 0;

@@ -1,5 +1,5 @@
 {
- "_comment": "Facilities to snapshot. Approved by you 2026-12-11. exclude:true = not fetched or shown.",
+ "_comment": "Every City facility with drop-in swimming or skating. scripts/pull.mjs adds new ones by itself; edit short, sector (West/Central/East/South) or area (neighbourhood) freely. exclude:true = not fetched or shown. Pinecrest is in West by choice (the dataset says South).",
  "facilities": [
   {
    "code": "KLC",
@@ -7,7 +7,8 @@
    "area": "Kanata",
    "address": "70 Aird Place, K2L 4C9",
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
-   "short": "Kanata Leisure"
+   "short": "Kanata Leisure",
+   "sector": "West"
   },
   {
    "code": "JCA",
@@ -15,7 +16,8 @@
    "area": "Kanata",
    "address": "10 McKitrick Drive, K2L 1T7",
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
-   "short": "Jack Charron"
+   "short": "Jack Charron",
+   "sector": "West"
   },
   {
    "code": "TGR",
@@ -23,23 +25,26 @@
    "area": "Kanata",
    "address": "100 Charlie Rogers Place, K2V 1A2",
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
-   "short": "Tony Graham"
+   "short": "Tony Graham",
+   "sector": "West"
   },
   {
    "code": "RRC",
    "name": "Richcraft Recreation Complex – Kanata",
-   "area": "Kanata North",
+   "area": "Kanata",
    "address": "4101 Innovation Drive, K2K 0J3",
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
-   "short": "Richcraft"
+   "short": "Richcraft",
+   "sector": "West"
   },
   {
    "code": "MLA",
    "name": "John G. Mlacak Centre",
-   "area": "Kanata North",
+   "area": "Kanata",
    "address": "2500 Campeau Drive, K2K 2W3",
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
-   "short": "Mlacak"
+   "short": "Mlacak",
+   "sector": "West"
   },
   {
    "code": "GRC",
@@ -47,7 +52,8 @@
    "area": "Stittsville",
    "address": "1500 Shea Road, K2S 0B2",
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
-   "short": "Goulbourn"
+   "short": "Goulbourn",
+   "sector": "West"
   },
   {
    "code": "JLA",
@@ -55,7 +61,8 @@
    "area": "Stittsville",
    "address": "10 Warner-Colpitts Lane, K2H 6N4",
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
-   "short": "Johnny Leroux"
+   "short": "Johnny Leroux",
+   "sector": "West"
   },
   {
    "code": "CRP",
@@ -63,7 +70,8 @@
    "area": "Carp",
    "address": "3832 Carp Road, K0A 1L0",
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
-   "short": "Carp"
+   "short": "Carp",
+   "sector": "West"
   },
   {
    "code": "BCA",
@@ -71,17 +79,305 @@
    "area": "Bells Corners",
    "address": "50 Cassidy Road, K2H 6N4",
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
-   "short": "Bell Centennial"
+   "short": "Bell Centennial",
+   "sector": "West"
   },
   {
    "code": "PRC",
    "name": "Pinecrest Recreation Complex",
-   "area": "Pinecrest",
+   "area": "Nepean",
    "address": "2250 Torquay Avenue, K2C 1J3",
    "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/pinecrest-recreation-complex",
-   "exclude": true,
-   "excluded_why": "you said 2026-12-11: drop Pinecrest",
-   "short": "Pinecrest"
+   "short": "Pinecrest",
+   "sector": "West"
+  },
+  {
+   "code": "BGA",
+   "name": "Bernard Grandmaître Arena",
+   "short": "Grandmaître",
+   "sector": "Central",
+   "area": "Vanier",
+   "address": "309 McArthur Road, K1L 6P1",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena"
+  },
+  {
+   "code": "BMR",
+   "name": "Bob MacQuarrie Recreation Complex – Orléans",
+   "short": "Bob MacQuarrie",
+   "sector": "East",
+   "area": "Orléans",
+   "address": "1490 Youville Drive, K1C 2X8",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans"
+  },
+  {
+   "code": "BPA",
+   "name": "Brewer Pool and Arena",
+   "short": "Brewer",
+   "sector": "Central",
+   "area": "Old Ottawa South",
+   "address": "100 Brewer Way, K1S 5T1",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/brewer-pool-and-arena"
+  },
+  {
+   "code": "CRC",
+   "name": "Canterbury Recreation Complex",
+   "short": "Canterbury",
+   "sector": "Central",
+   "area": "Alta Vista",
+   "address": "2185 Arch Street, K1G 2H5",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/canterbury-recreation-complex"
+  },
+  {
+   "code": "CFC",
+   "name": "Champagne Fitness Centre",
+   "short": "Champagne",
+   "sector": "Central",
+   "area": "Lowertown",
+   "address": "321 King Edward Avenue, K1N 7M5",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/champagne-fitness-centre"
+  },
+  {
+   "code": "DAK",
+   "name": "Deborah Anne Kirwan Pool",
+   "short": "Kirwan",
+   "sector": "Central",
+   "area": "South Keys",
+   "address": "1300 Kitchener Avenue, K1V 6W2",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/deborah-anne-kirwan-pool"
+  },
+  {
+   "code": "EAA",
+   "name": "Earl Armstrong Arena",
+   "short": "Earl Armstrong",
+   "sector": "East",
+   "area": "Gloucester",
+   "address": "2020 Ogilvie Road, K1J 7N8",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/earl-armstrong-arena"
+  },
+  {
+   "code": "FDR",
+   "name": "François Dupuis Recreation Centre",
+   "short": "François Dupuis",
+   "sector": "East",
+   "area": "Orléans",
+   "address": "2263 Portobello Boulevard, K4A 0X3",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/francois-dupuis-recreation-centre"
+  },
+  {
+   "code": "FBA",
+   "name": "Fred Barrett Arena",
+   "short": "Fred Barrett",
+   "sector": "South",
+   "area": "South Keys",
+   "address": "3280 Leitrim Road, K1T 3Z4",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena"
+  },
+  {
+   "code": "HDC",
+   "name": "Howard Darwin Centennial Arena",
+   "short": "Howard Darwin",
+   "sector": "South",
+   "area": "Nepean",
+   "address": "1765 Merivale Road, K2G 1E1",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena"
+  },
+  {
+   "code": "JDA",
+   "name": "J.A. Dulude Arena",
+   "short": "Dulude",
+   "sector": "Central",
+   "area": "Carlington",
+   "address": "941 Clyde Avenue, K2C 4B2",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ja-dulude-arena"
+  },
+  {
+   "code": "JPC",
+   "name": "Jack Purcell Community Centre",
+   "short": "Jack Purcell",
+   "sector": "Central",
+   "area": "Centretown",
+   "address": "320 Jack Purcell Lane, K2P 2J5",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-purcell-community-centre"
+  },
+  {
+   "code": "JDR",
+   "name": "Jim Durrell Recreation Centre",
+   "short": "Jim Durrell",
+   "sector": "Central",
+   "area": "Alta Vista",
+   "address": "1265 Walkley Road, K1V 6P9",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre"
+  },
+  {
+   "code": "JTC",
+   "name": "Jim Tubman Chevrolet Rink",
+   "short": "Jim Tubman",
+   "sector": "Central",
+   "area": "Alta Vista",
+   "address": "2185 Arch Street, K1G 2H5",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-tubman-chevrolet-rink"
+  },
+  {
+   "code": "LKA",
+   "name": "Lois Kemp Arena (Blackburn)",
+   "short": "Lois Kemp",
+   "sector": "East",
+   "area": "Blackburn Hamlet",
+   "address": "200 Glen Park Drive, K1B 5A3",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/lois-kemp-arena-blackburn"
+  },
+  {
+   "code": "LCC",
+   "name": "Lowertown Community Centre and Pool",
+   "short": "Lowertown",
+   "sector": "Central",
+   "area": "Lowertown",
+   "address": "40 Cobourg Street, K1N 8Z6",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/lowertown-community-centre-and-pool"
+  },
+  {
+   "code": "MCC",
+   "name": "Manotick Community Centre and Mike O'Neil Arena",
+   "short": "Manotick",
+   "sector": "South",
+   "area": "Manotick",
+   "address": "5572 Doctor Leach Drive, K4M 1L7",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/manotick-community-centre-and-mike-oneil-arena"
+  },
+  {
+   "code": "MAA",
+   "name": "McNabb Arena and Community Centre",
+   "short": "McNabb",
+   "sector": "Central",
+   "area": "Centretown",
+   "address": "180 Percy Street, K1R 6E5",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/mcnabb-arena-and-community-centre"
+  },
+  {
+   "code": "MRC",
+   "name": "Minto Recreation Complex – Barrhaven",
+   "short": "Minto Barrhaven",
+   "sector": "South",
+   "area": "Barrhaven",
+   "address": "3500 Cambrian Road, K2J 0V1",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven"
+  },
+  {
+   "code": "NMC",
+   "name": "Navan Memorial Centre",
+   "short": "Navan",
+   "sector": "East",
+   "area": "Navan",
+   "address": "1295 Colonial Road, K4B 1N1",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/navan-memorial-centre"
+  },
+  {
+   "code": "NSE",
+   "name": "Nepean Sportsplex",
+   "short": "Sportsplex",
+   "sector": "South",
+   "area": "Nepean",
+   "address": "1701 Woodroffe Avenue, K2G 1W2",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/nepean-sportsplex"
+  },
+  {
+   "code": "OCC",
+   "name": "Osgoode Community Centre and Stuart Holmes Arena",
+   "short": "Osgoode",
+   "sector": "South",
+   "area": "Osgoode",
+   "address": "5660 Osgoode Main Street, K0A 2W0",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/osgoode-community-centre-and-stuart-holmes-arena"
+  },
+  {
+   "code": "PR2",
+   "name": "Plant Recreation Centre",
+   "short": "Plant",
+   "sector": "Central",
+   "area": "Centretown",
+   "address": "930 Somerset Street West, K1R 6R9",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/plant-recreation-centre"
+  },
+  {
+   "code": "RKC",
+   "name": "R.J. Kennedy Community Centre and Arena",
+   "short": "R.J. Kennedy",
+   "sector": "East",
+   "area": "Cumberland",
+   "address": "1115 Dunning Road, K4C 1P6",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/rj-kennedy-community-centre-and-arena"
+  },
+  {
+   "code": "RFR",
+   "name": "Ray Friel Recreation Complex",
+   "short": "Ray Friel",
+   "sector": "East",
+   "area": "Orléans",
+   "address": "1585 Tenth Line Road, K1E 3E8",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ray-friel-recreation-complex"
+  },
+  {
+   "code": "RMC",
+   "name": "Richmond Memorial Community Centre",
+   "short": "Richmond",
+   "sector": "West",
+   "area": "Richmond",
+   "address": "6095 Perth Street, K0A 2Z0",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richmond-memorial-community-centre"
+  },
+  {
+   "code": "SHA",
+   "name": "Sandy Hill Arena",
+   "short": "Sandy Hill",
+   "sector": "Central",
+   "area": "Sandy Hill",
+   "address": "60 Mann Avenue, K1N 6Y5",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena"
+  },
+  {
+   "code": "SCC",
+   "name": "Sawmill Creek Community Centre and Pool",
+   "short": "Sawmill Creek",
+   "sector": "South",
+   "area": "South Keys",
+   "address": "3380 D'Aoust Avenue, K1T 1R5",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sawmill-creek-community-centre-and-pool"
+  },
+  {
+   "code": "SWP",
+   "name": "Splash Wave Pool",
+   "short": "Splash",
+   "sector": "East",
+   "area": "Gloucester",
+   "address": "2040 Ogilvie Road, K1J 7N8",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/splash-wave-pool"
+  },
+  {
+   "code": "SLC",
+   "name": "St. Laurent Complex",
+   "short": "St. Laurent",
+   "sector": "Central",
+   "area": "Vanier",
+   "address": "525 Côté Street, K1K 0Z8",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex"
+  },
+  {
+   "code": "TBA",
+   "name": "Tom Brown Arena",
+   "short": "Tom Brown",
+   "sector": "Central",
+   "area": "Hintonburg",
+   "address": "141 Bayview Station Road, K1Y 4M3",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena"
+  },
+  {
+   "code": "WBS",
+   "name": "Walter Baker Sports Centre",
+   "short": "Walter Baker",
+   "sector": "South",
+   "area": "Barrhaven",
+   "address": "100 Malvern Drive, K2J 2G5",
+   "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/walter-baker-sports-centre"
   }
  ],
  "extra_pages": [

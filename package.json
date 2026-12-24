@@ -11,8 +11,7 @@
     "verify": "node scripts/verify.mjs",
     "accept": "node scripts/accept.mjs",
     "web": "node scripts/web.mjs",
-    "update": "scripts/update.sh",
-    "autodecide": "node scripts/autodecide.mjs"
+    "update": "scripts/update.sh"
   },
   "keywords": [],
   "author": "",
