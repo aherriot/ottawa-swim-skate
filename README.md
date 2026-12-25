@@ -115,6 +115,7 @@ Barlow Condensed in `fonts/` (SIL Open Font License), which fits the pages the s
 - First visit: a setup screen asks where (areas, then single places), what (activity types) and who (ages). Afterwards the bar has a
   button per picked activity, plus ages, ★ Free only, Hide finished and places; "+ More", ages and places reopen the setup screen.
   Remembered on that device. Areas are saved as "West, except ...", so new places show up. Filters saved by the old Kanata-area page are carried over.
+- Light / same as device / dark switch at the top right, beside Print. Follows the device until one is picked; remembered on that device. Printing is always light.
 - Day strip with session counts (yellow dot = something free that day); tap to jump. `#d-2026-12-21` links to a day.
 - Tap a session for the address, directions, the City page, and the exact table cell it came from.
 - Shows how old the saved schedules are, with a warning after 5 days.

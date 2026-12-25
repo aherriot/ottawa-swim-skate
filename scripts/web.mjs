@@ -123,6 +123,20 @@ const html = `<!DOCTYPE html>
 <meta name="theme-color" content="#0c1416" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Swim & Skate">
+<script>
+// Light or dark, if picked; otherwise follow the device. Runs before the first paint so the page never flashes the wrong one.
+{ const KEY = 'swimskate-theme', root = document.documentElement, bars = [...document.querySelectorAll('meta[name=theme-color]')].map(m => [m, m.content]);
+ const read = () => { try { const t = localStorage.getItem(KEY); return t === 'light' || t === 'dark' ? t : 'system'; } catch (e) { return 'system'; } };
+ const show = t => { if (t === 'system') delete root.dataset.theme; else root.dataset.theme = t;
+  for (const [m, own] of bars) m.content = t === 'system' ? own : bars[t === 'dark' ? 1 : 0][1];   // the phone's browser bar
+  const r = document.querySelector('#theme input[value=' + t + ']'); if (r) r.checked = true; };
+ show(read());
+ addEventListener('DOMContentLoaded', () => { show(read());
+  document.getElementById('theme').addEventListener('change', e => { const t = e.target.value; show(t);
+   try { if (t === 'system') localStorage.removeItem(KEY); else localStorage.setItem(KEY, t); } catch (e) {} }); });
+ addEventListener('storage', e => { if (e.key === KEY || e.key === null) show(read()); });   // other open tabs
+}
+</script>
 <style>
 ${[['Regular',400],['Medium',500],['SemiBold',600],['Bold',700]].map(([n, w]) => `@font-face{font-family:"Barlow Condensed";font-weight:${w};font-display:swap;src:url("fonts/BarlowCondensed-${n}.ttf") format("truetype")}`).join('\n')}
 :root{color-scheme:light dark;
@@ -134,6 +148,7 @@ ${[['Regular',400],['Medium',500],['SemiBold',600],['Bold',700]].map(([n, w]) =>
  --body:"Avenir Next Condensed","Barlow Condensed","Arial Narrow",system-ui,sans-serif;
  --disp:"DIN Condensed","Barlow Condensed","Avenir Next Condensed","Arial Narrow",sans-serif;
  --pad:max(18px,env(safe-area-inset-left))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:var(--sp,150px);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:500 17px/1.35 var(--body);overflow-x:clip;font-synthesis:none}
@@ -154,6 +169,16 @@ h1{margin:0;color:var(--brand);font:700 clamp(44px,10vw,76px)/.86 var(--disp);te
 .pbtn{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 13px;border:1.5px solid var(--ink);border-radius:2px;background:none;font-weight:700;font-size:14px;letter-spacing:.07em;text-transform:uppercase;cursor:pointer}
 .pbtn:hover{background:var(--ink);color:var(--paper)}
 .pbtn svg{width:16px;height:16px}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+@media(max-width:699px){.tools{width:100%;justify-content:space-between}.pn{display:none}}
+.theme{display:flex;margin:0;padding:0;border:1.5px solid var(--ink);border-radius:2px}
+.theme label{position:relative;display:grid;place-items:center;width:36px;height:31px;color:var(--mute);cursor:pointer}
+.theme label+label{border-left:1px solid var(--hair)}
+.theme label:hover{background:var(--wash);color:var(--ink)}
+.theme label:has(:checked){background:var(--ink);color:var(--paper)}
+.theme label:has(:focus-visible){outline:2px solid var(--accent);outline-offset:2px;z-index:1}
+.theme input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.theme svg{width:17px;height:17px}
 .stale{margin:0 0 10px;border:2px solid var(--accent);color:var(--accent);padding:6px 10px;font-weight:700}
 
 /* sticky controls */
@@ -298,7 +323,7 @@ details.s.free[open] summary{background:var(--hl)}
 
 #sheet{position:absolute;left:-10000px;top:0;color-scheme:light}
 @page{size:letter;margin:.5in}
-@media print{:root{color-scheme:light}html,body{background:#fff}body>:not(#sheet){display:none!important}#sheet{position:static}}
+@media print{:root,:root[data-theme]{color-scheme:light}html,body{background:#fff}body>:not(#sheet){display:none!important}#sheet{position:static}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
@@ -309,7 +334,12 @@ details.s.free[open] summary{background:var(--hl)}
   <p class="sub">City of Ottawa drop-ins<br><span id="where"></span></p>
  </div>
  <div class="meta"><span id="saved"></span>
-  <span class="print"><span class="pn" id="pnote"></span><button class="pbtn" id="print" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2"/><path d="M6 14h12v7H6z"/></svg>Print</button></span></div>
+  <div class="tools"><span class="print"><span class="pn" id="pnote"></span><button class="pbtn" id="print" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2"/><path d="M6 14h12v7H6z"/></svg>Print</button></span>
+   <fieldset class="theme" id="theme" aria-label="Colour theme">
+    <label title="Light"><input type="radio" name="theme" value="light" aria-label="Light" autocomplete="off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></label>
+    <label title="Same as device"><input type="radio" name="theme" value="system" aria-label="Same as device" autocomplete="off" checked><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12"/><path d="M8 20h8M12 16v4"/></svg></label>
+    <label title="Dark"><input type="radio" name="theme" value="dark" aria-label="Dark" autocomplete="off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></label>
+   </fieldset></div></div>
  <div class="stale hidden" id="stale"></div>
 </div></header>
 <div class="bar"><div class="wrap">
