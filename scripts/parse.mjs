@@ -8,6 +8,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { chromium } from 'playwright';
 import { classify, canon } from './classify.mjs';
+import { offered } from './booking.mjs';
 import { plainDates } from './dates.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -28,8 +29,8 @@ const inScope = (quote, s) => { const k = scopeOf(quote); return !k || classify(
 const RESV = /\*?\s*[-–—]?\s*reservations?\s+(not\s+)?required\.?\s*$/i;
 const reserve = name => { const m = name.match(RESV); return m ? (m[1] ? 'not required' : 'required') : null; };
 const actFor = name => { const c = classify(name); return c && { ...c, show: !c.skip, label: c.short }; };
-// Booking. reserve: "required" (the City says so), "booking" (the City has a "Reserve a spot" button above that schedule and doesn't
-// say it's optional; ottrec works this out), "not required" or null. book: the City's booking page for that session.
+// Booking. reserve: "required" (the City says so), "booking" (the City has a "Reserve a spot" button above that schedule, and the
+// booking page it opens lists this activity: see booking.mjs), "not required" or null. book: the City's booking page for that session.
 const readRows = d => { const p = path.join(d, '_ottrec.json'); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')) : {}; };
 const ROWS = readRows(dir);
 // Goulbourn, Pinecrest and Minto have one booking page for the pool and one for the arena
@@ -44,6 +45,7 @@ function addBooking({ code, book: known }, sessions) {
     if (!s.reserve && (links || was?.reserve === 'booking')) s.reserve = 'booking';
     if (s.reserve !== 'required' && s.reserve !== 'booking') continue;
     const book = pickLink(links || (was?.book ? [was.book] : rows.filter(r => classify(r.rawActivity)?.kind === s.kind).flatMap(r => r.links)), s.kind) || known?.[s.kind];
+    if (s.reserve === 'booking' && !offered(book, s.src.row)) { s.reserve = null; continue; }   // the button is for something else, like the gym
     if (book) s.book = book;
   }
 }

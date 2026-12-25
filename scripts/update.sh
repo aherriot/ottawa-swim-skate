@@ -18,6 +18,7 @@ echo "== update $FROM to $TO ($(date))"
 if [ $FETCH = 1 ]; then
   if [ $SCRAPE = 1 ]; then node scripts/fetch.mjs --unattended --force; else node scripts/pull.mjs; fi
 fi
+[ $FETCH = 0 ] || node scripts/booking.mjs      # what the City's booking pages offer; keeps the last list if one can't be read
 node scripts/parse.mjs || true                 # first pass only collects notices
 node scripts/accept.mjs                        # apply every suggested override, drop ones whose notice is gone (each still quote-checked by parse)
 node scripts/parse.mjs                         # must be clean

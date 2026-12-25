@@ -361,7 +361,7 @@ details.s.free[open] summary{background:var(--hl)}
  <section class="places"><h2>Your places</h2><div class="pgrid" id="places"></div></section>
  <section class="about"><h2>About</h2><div class="cols">
   <p><b>★ Free</b> is the City's Play Free: “free drop-in activities for children and youth (aged 17 and under), and accompanying adults.” Saturdays, or Sundays at arenas with no Saturday public or family skate. Wave swim is not included.${data.source?.freeByRule ? ' Sessions are marked free using that rule, so check the City page for exceptions.' : ''}</p>
-  <p><b>Reserve</b> means the City requires a reservation, or has a booking page for that schedule and doesn't say it's optional. Tap the session for the link.</p>
+  <p><b>Reserve</b> means the City says reservations are required. <b>Can reserve</b> means the City's booking page lists that activity, but its schedule doesn't say whether you have to. Tap the session for the link.</p>
   <p>Built from the City's facility pages as saved on the date at the top. Hot tubs and saunas are left out. Schedules change, so check the facility page before you go. Tap any session for directions and the City page.</p>
  </div>${creditHtml}</section>
 </main>
@@ -454,11 +454,11 @@ const row = (s, now, isToday) => { const p = PLACE[s.f];
   '<span class="ic" aria-label="' + (s.k === 'pool' ? 'Swim' : 'Skate') + '">' + ICON[s.k] + '</span>' +
   '<span class="tm">' + span(s) + '</span>' +
   '<span class="what"><b>' + esc(s.l) + '</b>' + (on ? '<span class="nowtag">Now</span>' : '') + '<span class="pl">' + esc(p.s) + '</span></span>' +
-  '<span class="badges">' + (s.q ? '<span class="q" title="' + esc(s.q) + '">Check</span>' : '') + (s.r ? '<span class="rs">Reserve</span>' : '') + (s.fr ? '<span class="fr">★ Free</span>' : '') + '</span>' +
+  '<span class="badges">' + (s.q ? '<span class="q" title="' + esc(s.q) + '">Check</span>' : '') + (s.r ? '<span class="rs">' + (s.r === 1 ? 'Reserve' : 'Can reserve') + '</span>' : '') + (s.fr ? '<span class="fr">★ Free</span>' : '') + '</span>' +
   '</summary><div class="more">' +
   (s.q ? '<p style="color:var(--accent);font-weight:600">' + esc(s.q) + '.</p>' : '') +
   '<p><b>' + esc(p.n) + '</b><br>' + esc(p.ad) + '</p>' +
-  (s.r && !past ? '<p>' + (s.r === 1 ? 'Reservations required.' : 'The City takes reservations for this session.') + (book ? ' Pick the activity and time on its booking page.' : ' See the City page to book.') + '</p>' : '') +
+  (s.r && !past ? '<p>' + (s.r === 1 ? 'Reservations required.' : 'You can reserve this one online. The City doesn\\'t say whether you have to.') + (book ? ' Pick the activity and time on its booking page.' : ' See the City page to book.') + '</p>' : '') +
   '<div class="links">' + (book && !past ? '<a class="rsv" href="' + esc(book) + '" target="_blank" rel="noopener">Reserve a spot</a>' : '') + '<a href="' + esc(mapUrl(p)) + '" target="_blank" rel="noopener">Directions</a>' + (p.u ? '<a href="' + esc(p.u) + '" target="_blank" rel="noopener">City page</a>' : '') + '</div>' +
   '</div></details>'; };
 

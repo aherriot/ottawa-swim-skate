@@ -7,6 +7,7 @@
 //   3. the session's start time is literally written in the cell text.
 // Usage: node scripts/verify.mjs [--from YYYY-MM-DD] [--to YYYY-MM-DD]
 import fs from 'node:fs';
+import { offered } from './booking.mjs';
 import path from 'node:path';
 import { classify } from './classify.mjs';
 
@@ -60,7 +61,9 @@ if (data.facilities.some(f => twinOf(f)[f.code])) {
       && (a.weekday === s.date || (a.weekday === WD[new Date(s.date + 'T12:00:00Z').getUTCDay()] && a.startDate <= s.date && s.date <= a.endDate))))
       fails.push(`${f.code} ${s.date} ${s.label} ${hhmm(s.start)}-${hhmm(s.end)}: ottrec reads this cell differently ("${s.src.cell}", ${s.src.col})`);
     const row = twinOf(f)[f.code].find(a => norm(a.rawSchedule) === norm(s.src.table) && norm(a.rawActivity) === norm(s.src.row));
-    if (row && !!row.resv !== ['required', 'booking'].includes(s.reserve)) fails.push(`${f.code} ${s.date} ${s.label}: reservation is "${s.reserve}", ottrec says ${!!row.resv}`);
+    if (row && ['required', 'booking'].includes(s.reserve) && !row.resv) fails.push(`${f.code} ${s.date} ${s.label}: reservation is "${s.reserve}", ottrec says there's none`);
+    if (s.reserve !== 'required' && /[^t] required\W*$/i.test(s.src.row)) fails.push(`${f.code} ${s.date} ${s.label}: the City says reservations are required, we don't`);
+    if (s.reserve === 'booking' && !offered(s.book, s.src.row)) fails.push(`${f.code} ${s.date} ${s.label}: labelled as taking reservations, but ${s.book} doesn't list it`);
     if (s.book && row?.links && !row.links.includes(s.book)) fails.push(`${f.code} ${s.date} ${s.label}: booking link ${s.book} isn't one of the City's for it`);
   }
   console.log(`0. Same dates, times and reservations as ottrec's own parsing: compared ${n} sessions`);
