@@ -1,0 +1,267 @@
+{
+ "_source": {
+  "name": "ottrec",
+  "url": "https://data.ottrec.ca/export/latest.json",
+  "etag": "W/\"JL5ZCSSFD4RHZZWUKRJSYHMN4PMYC7K5\"",
+  "attribution": [
+   "Compiled data © Patrick Gaskin. https://github.com/ottrec/scraper",
+   "Facility information and schedules © City of Ottawa. https://ottawa.ca/en/recreation-and-parks/facilities/place-listing",
+   "Address data © Patrick Gaskin."
+  ],
+  "errors": [
+   "FDR: group \"Drop-in schedule - Winter Break\": warning: failed to parse blank time range \"\\u00a0\" (this is probably a typo)"
+  ]
+ },
+ "kanata-leisure-centre-and-wave-pool": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/kanata-leisure-centre-and-wave-pool",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.047Z",
+  "sha256": "de859f2318aed9ac8436387c441da57b7fcb2baec4bcbdf161411519c6ca2845"
+ },
+ "jack-charron-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-charron-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.047Z",
+  "sha256": "7961ad3ed307131ce6398a217f411c4a677740a0fac5dc2c958a5e55705a7205"
+ },
+ "tony-graham-recreation-complex-kanata": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tony-graham-recreation-complex-kanata",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.048Z",
+  "sha256": "2314a1efb3dde73a6b293ed39f7a05f8870bcbcc0f8ae880f88896d14dcff36c"
+ },
+ "richcraft-recreation-complex-kanata": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richcraft-recreation-complex-kanata",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.049Z",
+  "sha256": "9f7b65503b3fcff2e4f6f6d8630f7888a4b406e72157949c58d7bb3dc9d1387f"
+ },
+ "john-g-mlacak-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/john-g-mlacak-centre",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.050Z",
+  "sha256": "1893e0f2de22bdce72a0ec265511f551f4cf463f327b21f2a6a009c4258183ec"
+ },
+ "cardelrec-recreation-complex-goulbourn": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/cardelrec-recreation-complex-goulbourn",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.051Z",
+  "sha256": "17874d146b525caba3a31c0960f0b042dbb55a2979012177f8a11b83264b4db0"
+ },
+ "johnny-leroux-stittsville-community-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/johnny-leroux-stittsville-community-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.052Z",
+  "sha256": "e26fccf137cc0821f84af632c4baa991e1fe64bbbd301f6fedda07775aa13277"
+ },
+ "w-erskine-johnston-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/w-erskine-johnston-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.052Z",
+  "sha256": "9c946c68222bd18c89b831e3a6bcec6eb04cf37458c63a163860d0de2901ffec"
+ },
+ "bell-centennial-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bell-centennial-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.052Z",
+  "sha256": "2ce49fe46a0f6188ee1d8a40fdf1eaa567c214f007ed1e88514630b508624e90"
+ },
+ "pinecrest-recreation-complex": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/pinecrest-recreation-complex",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.054Z",
+  "sha256": "98061193cb19783385f3ea5aebd015edbbfad81ccde43fb96f5653281b2137b0"
+ },
+ "bernard-grandmaitre-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bernard-grandmaitre-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.054Z",
+  "sha256": "4663491a177017ec6533bae820487626b5f6b006a952979fe6f515f120eb6ad9"
+ },
+ "bob-macquarrie-recreation-complex-orleans": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/bob-macquarrie-recreation-complex-orleans",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.056Z",
+  "sha256": "d84a0604a1d70cb6a88577b07960756e0e28c960788ab3a970ed8e7645bbeac9"
+ },
+ "brewer-pool-and-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/brewer-pool-and-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.057Z",
+  "sha256": "2359427f6f12e462e990c3b9786289f45c18a44a227dc52b3f5f222764c486c9"
+ },
+ "canterbury-recreation-complex": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/canterbury-recreation-complex",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.057Z",
+  "sha256": "c6cc5731c947572d9d9de8ffd44acca450efa1b031ae2814e41350b5608058e2"
+ },
+ "champagne-fitness-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/champagne-fitness-centre",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.058Z",
+  "sha256": "15721e8498203a073fa75006a2afb6fd1e85d8b81bfc80210947877093948859"
+ },
+ "deborah-anne-kirwan-pool": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/deborah-anne-kirwan-pool",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.059Z",
+  "sha256": "4c78da16af65c5627ca22ad351b5a035f02a777ce217093d353b2da07f1b0502"
+ },
+ "earl-armstrong-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/earl-armstrong-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.059Z",
+  "sha256": "b3e78400d178f1cf073bc8abb7c5572f3a56c7348213b54b2e2ce47500b1f404"
+ },
+ "francois-dupuis-recreation-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/francois-dupuis-recreation-centre",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.060Z",
+  "sha256": "86ab3b5d9ce12944a9b927990b2dd7f6a2861ab1712c1610851756c64e420799"
+ },
+ "fred-barrett-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/fred-barrett-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.061Z",
+  "sha256": "f17dbe63e789b29ec8e991e929d60ca31d1b6de46adb05f0199846e1c3d4c864"
+ },
+ "howard-darwin-centennial-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/howard-darwin-centennial-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.061Z",
+  "sha256": "c2332dff6de8e9f9533ad6355fc8274eb6f08a169d828c3b254a1ef8cba547a2"
+ },
+ "ja-dulude-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ja-dulude-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.061Z",
+  "sha256": "74f3e58c51a3b86118dd7e795ebc6300adac98f2e80c29845543a857b0d0ad96"
+ },
+ "jack-purcell-community-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jack-purcell-community-centre",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.062Z",
+  "sha256": "00aa3f3dcca921754d4cc8a478d7bbdcc77316b52598a05fb989a4c3cc4438fb"
+ },
+ "jim-durrell-recreation-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-durrell-recreation-centre",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.062Z",
+  "sha256": "bfccad839c5796556820493c9d90f935e8b3c63d72066edaa8cbb0322ddfe2c6"
+ },
+ "jim-tubman-chevrolet-rink": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/jim-tubman-chevrolet-rink",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.063Z",
+  "sha256": "aad2c446a13ff8395b1e0d18dc04376765618936ce13c6a9c0b89894680d4bd1"
+ },
+ "lois-kemp-arena-blackburn": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/lois-kemp-arena-blackburn",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.063Z",
+  "sha256": "3967ca1fbb0c467baf67584a30662c1fb3bbf8530ce02040edd4dbbcea19421a"
+ },
+ "lowertown-community-centre-and-pool": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/lowertown-community-centre-and-pool",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.064Z",
+  "sha256": "b143afce7a7463a0186bdbc31731cf95780703dd8700795d5a2a585e2ed6f528"
+ },
+ "manotick-community-centre-and-mike-oneil-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/manotick-community-centre-and-mike-oneil-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.064Z",
+  "sha256": "8712c555a2b5e0f457f952a759cdd934a702125e83c2d64d669138c0158965f1"
+ },
+ "mcnabb-arena-and-community-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/mcnabb-arena-and-community-centre",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.065Z",
+  "sha256": "2a0c01d7740ff2569ed93f93bfcdebe6c6fa2f4ebe2eedc10493b840677eba78"
+ },
+ "minto-recreation-complex-barrhaven": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/minto-recreation-complex-barrhaven",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.066Z",
+  "sha256": "0ca92d20900fd02723f63fbf7e8f4a58c098fa04232d7f6fd17b1c7ffbd12e95"
+ },
+ "navan-memorial-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/navan-memorial-centre",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.066Z",
+  "sha256": "cb700019f7d4d4a80f842a786a476f9e6d22934f42d934cffce717e59fba7511"
+ },
+ "nepean-sportsplex": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/nepean-sportsplex",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.068Z",
+  "sha256": "4326aba09fc9c1fa5cec8a32527821419f597ca8c25ad016f3f5c76e17b63bed"
+ },
+ "osgoode-community-centre-and-stuart-holmes-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/osgoode-community-centre-and-stuart-holmes-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.068Z",
+  "sha256": "33dd7624b993d54e1f7afbc1a45066eabca858ae7b648e1cd57d27870328b8ac"
+ },
+ "plant-recreation-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/plant-recreation-centre",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.068Z",
+  "sha256": "8d9260e647597e8c4f0623ebe7b3158fba6d9a388f1d8d5f92044b1ede114535"
+ },
+ "rj-kennedy-community-centre-and-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/rj-kennedy-community-centre-and-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.068Z",
+  "sha256": "fccf8be1110a761c6e7dcd791bb6e70383e7244d0d2fcca0489575eeedcfa841"
+ },
+ "ray-friel-recreation-complex": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/ray-friel-recreation-complex",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.070Z",
+  "sha256": "d175b7c910929d151928197f4c76d3f08a9c2b748ab6d9ac9e08f1d2786f5cf5"
+ },
+ "richmond-memorial-community-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/richmond-memorial-community-centre",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.070Z",
+  "sha256": "2edd659d05a74f042cf03ebe9601815a86d36ed633d81651ab103a6124a6b4af"
+ },
+ "sandy-hill-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sandy-hill-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.070Z",
+  "sha256": "a3cfc8360b5be85e43392eb451c6fdcc7e2231b8daf3693cbb73766d92652060"
+ },
+ "sawmill-creek-community-centre-and-pool": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/sawmill-creek-community-centre-and-pool",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.071Z",
+  "sha256": "b170ad3d8b213b9e652ae5377cfa907ba8a6cbef52600eaa99b72906a26a8de3"
+ },
+ "splash-wave-pool": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/splash-wave-pool",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.071Z",
+  "sha256": "96f33a38e1eacf928224e6a20fcbb517b7dd5c8ec74bcca1d0130b29d08152f0"
+ },
+ "st-laurent-complex": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/st-laurent-complex",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.073Z",
+  "sha256": "d17e75b4f8f91591ee1756dc88ea5ef99f3aceb387286a6c958aeaa961c949fb"
+ },
+ "tom-brown-arena": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/tom-brown-arena",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.073Z",
+  "sha256": "8bd83f3d54de11de7f184c5d681b2778ae55753731f99a03cb00de161ff7281d"
+ },
+ "walter-baker-sports-centre": {
+  "url": "https://ottawa.ca/en/recreation-and-parks/facilities/place-listing/walter-baker-sports-centre",
+  "scrapedAt": "2026-12-25",
+  "savedAt": "2026-12-25T17:13:20.074Z",
+  "sha256": "ff8815de39516b2c6f1f088b990dab059329c2fae0552f1ee1e04d0d2ec601c4"
+ }
+}
