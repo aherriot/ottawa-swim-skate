@@ -865,15 +865,6 @@
   {
    "facility": "JDA",
    "action": "cancel-all",
-   "date": "2026-12-26",
-   "kind": "rink",
-   "dateQuote": "December 24 to 26",
-   "quote": "December 24 to 26 All drop-in skating and ice sports, cancelled",
-   "accepted": "2026-12-24 from snapshot 2026-12-24"
-  },
-  {
-   "facility": "JDA",
-   "action": "cancel-all",
    "date": "2027-01-01",
    "kind": "rink",
    "dateQuote": "Friday, January 1",
@@ -902,15 +893,6 @@
    "facility": "JDR",
    "action": "cancel-all",
    "date": "2026-12-25",
-   "kind": "all",
-   "dateQuote": "Friday, December 25 and Saturday, December 26",
-   "quote": "Friday, December 25 and Saturday, December 26, closed",
-   "accepted": "2026-12-24 from snapshot 2026-12-24"
-  },
-  {
-   "facility": "JDR",
-   "action": "cancel-all",
-   "date": "2026-12-26",
    "kind": "all",
    "dateQuote": "Friday, December 25 and Saturday, December 26",
    "quote": "Friday, December 25 and Saturday, December 26, closed",
@@ -1384,6 +1366,24 @@
    "dateQuote": "December 25 and 26",
    "quote": "December 25 and 26, closed",
    "accepted": "2026-12-24 from snapshot 2026-12-24"
+  },
+  {
+   "facility": "JDA",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "rink",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-26 from snapshot 2026-12-26"
+  },
+  {
+   "facility": "JDR",
+   "action": "cancel-all",
+   "date": "2026-12-26",
+   "kind": "all",
+   "dateQuote": "Saturday, December 26",
+   "quote": "Saturday, December 26, closed",
+   "accepted": "2026-12-26 from snapshot 2026-12-26"
   }
  ]
 }
