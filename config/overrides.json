@@ -1384,6 +1384,15 @@
    "dateQuote": "Saturday, December 26",
    "quote": "Saturday, December 26, closed",
    "accepted": "2026-12-26 from snapshot 2026-12-26"
+  },
+  {
+   "facility": "BGA",
+   "action": "cancel-all",
+   "date": "2027-03-30",
+   "kind": "rink",
+   "dateQuote": "Tuesday, March 30",
+   "quote": "Tuesday, March 30 All drop-in ice sports, cancelled",
+   "accepted": "2026-12-30 from snapshot 2026-12-30"
   }
  ]
 }
