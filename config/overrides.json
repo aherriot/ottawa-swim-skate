@@ -1393,6 +1393,90 @@
    "dateQuote": "Tuesday, March 30",
    "quote": "Tuesday, March 30 All drop-in ice sports, cancelled",
    "accepted": "2026-12-30 from snapshot 2026-12-30"
+  },
+  {
+   "facility": "MLA",
+   "action": "cancel-all",
+   "date": "2026-12-31",
+   "kind": "rink",
+   "dateQuote": "Thursday, December 31",
+   "quote": "Thursday, December 31 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-31 from snapshot 2026-12-31"
+  },
+  {
+   "facility": "EAA",
+   "action": "cancel-all",
+   "date": "2026-12-31",
+   "kind": "rink",
+   "dateQuote": "Thursday, December 31",
+   "quote": "Thursday, December 31 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-31 from snapshot 2026-12-31"
+  },
+  {
+   "facility": "JDA",
+   "action": "cancel-all",
+   "date": "2026-12-31",
+   "kind": "rink",
+   "dateQuote": "Thursday, December 31",
+   "quote": "Thursday, December 31 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-31 from snapshot 2026-12-31"
+  },
+  {
+   "facility": "JDR",
+   "action": "cancel-all",
+   "date": "2026-12-31",
+   "kind": "rink",
+   "dateQuote": "Thursday, December 31",
+   "quote": "Thursday, December 31 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-31 from snapshot 2026-12-31"
+  },
+  {
+   "facility": "NMC",
+   "action": "cancel-all",
+   "date": "2026-12-31",
+   "kind": "rink",
+   "dateQuote": "Thursday, December 31",
+   "quote": "Thursday, December 31 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-31 from snapshot 2026-12-31"
+  },
+  {
+   "facility": "NSE",
+   "action": "cancel",
+   "date": "2027-01-16",
+   "activity": "Lane Swim",
+   "time": "11 am to 3 pm",
+   "dateQuote": "Saturday, January 16",
+   "quote": "Saturday, January 16 Lane Swim, 11 am to 3 pm, cancelled",
+   "accepted": "2026-12-31 from snapshot 2026-12-31"
+  },
+  {
+   "facility": "NSE",
+   "action": "cancel",
+   "date": "2027-01-17",
+   "activity": "Lane Swim",
+   "time": "11 am to 3 pm",
+   "dateQuote": "Sunday, January 17",
+   "quote": "Sunday, January 17 Lane Swim, 11 am to 3 pm, cancelled",
+   "accepted": "2026-12-31 from snapshot 2026-12-31"
+  },
+  {
+   "facility": "NSE",
+   "action": "cancel",
+   "date": "2027-01-23",
+   "activity": "Lane Swim",
+   "time": "11 am to 3 pm",
+   "dateQuote": "Saturday, January 23",
+   "quote": "Saturday, January 23 Lane Swim, 11 am to 3 pm, cancelled",
+   "accepted": "2026-12-31 from snapshot 2026-12-31"
+  },
+  {
+   "facility": "RMC",
+   "action": "cancel-all",
+   "date": "2026-12-31",
+   "kind": "rink",
+   "dateQuote": "Thursday, December 31",
+   "quote": "Thursday, December 31 All drop-in skating and ice sports, cancelled",
+   "accepted": "2026-12-31 from snapshot 2026-12-31"
   }
  ]
 }
